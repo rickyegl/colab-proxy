@@ -1,0 +1,82 @@
+steps=1889280 sps=1658 rollout=0.8s update=0.1s eps=5614 clear=0.175 prog=958 ent=1.97 levels_cleared=3
+steps=2396160 sps=1631 rollout=0.8s update=0.1s eps=7232 clear=0.135 prog=1353 ent=1.52 levels_cleared=3
+steps=2887680 sps=1624 rollout=0.8s update=0.1s eps=8742 clear=0.105 prog=1195 ent=2.10 levels_cleared=3
+steps=3394560 sps=1665 rollout=0.8s update=0.1s eps=10228 clear=0.220 prog=1652 ent=2.15 levels_cleared=3
+steps=3901440 sps=1625 rollout=0.8s update=0.1s eps=11785 clear=0.310 prog=2019 ent=1.08 levels_cleared=5
+steps=4408320 sps=1659 rollout=0.8s update=0.1s eps=13309 clear=0.335 prog=2181 ent=1.72 levels_cleared=4
+steps=4899840 sps=1637 rollout=0.8s update=0.1s eps=14802 clear=0.295 prog=1922 ent=1.48 levels_cleared=4
+steps=5406720 sps=1635 rollout=0.8s update=0.1s eps=16475 clear=0.180 prog=1339 ent=2.18 levels_cleared=3
+steps=5928960 sps=1670 rollout=0.8s update=0.1s eps=18006 clear=0.170 prog=1274 ent=1.57 levels_cleared=3
+steps=6420480 sps=1622 rollout=0.8s update=0.1s eps=19528 clear=0.065 prog=627 ent=3.02 levels_cleared=3
+steps=6958080 sps=1652 rollout=0.8s update=0.1s eps=21320 clear=0.145 prog=1189 ent=1.93 levels_cleared=4
+steps=7464960 sps=1682 rollout=0.8s update=0.1s eps=22776 clear=0.300 prog=1481 ent=2.00 levels_cleared=5
+steps=8002560 sps=1602 rollout=0.8s update=0.1s eps=24381 clear=0.310 prog=1417 ent=1.65 levels_cleared=5
+steps=8509440 sps=1615 rollout=0.8s update=0.1s eps=26033 clear=0.315 prog=1475 ent=1.48 levels_cleared=4
+steps=9016320 sps=1653 rollout=0.8s update=0.1s eps=27837 clear=0.360 prog=1810 ent=1.63 levels_cleared=4
+steps=9507840 sps=1649 rollout=0.8s update=0.1s eps=29482 clear=0.265 prog=1323 ent=1.87 levels_cleared=4
+steps=10014720 sps=1613 rollout=0.8s update=0.1s eps=31182 clear=0.360 prog=1692 ent=1.07 levels_cleared=5
+steps=10506240 sps=1554 rollout=0.9s update=0.1s eps=32691 clear=0.350 prog=1473 ent=1.69 levels_cleared=4
+steps=11013120 sps=1607 rollout=0.8s update=0.1s eps=34274 clear=0.370 prog=1849 ent=1.73 levels_cleared=5
+steps=11504640 sps=1603 rollout=0.8s update=0.1s eps=35822 clear=0.250 prog=1379 ent=1.66 levels_cleared=5
+steps=12026880 sps=1664 rollout=0.8s update=0.1s eps=37488 clear=0.310 prog=1490 ent=2.11 levels_cleared=4
+steps=12518400 sps=1596 rollout=0.8s update=0.1s eps=39030 clear=0.305 prog=1440 ent=1.30 levels_cleared=5
+steps=13025280 sps=1574 rollout=0.9s update=0.1s eps=40685 clear=0.350 prog=1520 ent=1.56 levels_cleared=4
+steps=13578240 sps=1740 rollout=0.8s update=0.1s eps=42259 clear=0.335 prog=1695 ent=1.31 levels_cleared=5
+steps=14085120 sps=1677 rollout=0.8s update=0.1s eps=43407 clear=0.215 prog=1689 ent=1.25 levels_cleared=5
+steps=14576640 sps=1678 rollout=0.8s update=0.1s eps=44369 clear=0.245 prog=1981 ent=1.26 levels_cleared=5
+steps=15083520 sps=1649 rollout=0.8s update=0.1s eps=45233 clear=0.225 prog=2206 ent=1.36 levels_cleared=4
+steps=15575040 sps=1658 rollout=0.8s update=0.1s eps=45990 clear=0.195 prog=2074 ent=1.51 levels_cleared=4
+steps=16081920 sps=1652 rollout=0.8s update=0.1s eps=46744 clear=0.205 prog=2595 ent=1.03 levels_cleared=5
+steps=16573440 sps=1607 rollout=0.8s update=0.1s eps=47489 clear=0.170 prog=2156 ent=1.04 levels_cleared=4
+steps=17080320 sps=1593 rollout=0.8s update=0.1s eps=48160 clear=0.210 prog=2644 ent=0.98 levels_cleared=4
+steps=17571840 sps=1637 rollout=0.8s update=0.1s eps=48764 clear=0.140 prog=1923 ent=0.58 levels_cleared=5
+steps=18078720 sps=1626 rollout=0.8s update=0.1s eps=49427 clear=0.170 prog=2001 ent=1.07 levels_cleared=4
+steps=18570240 sps=1693 rollout=0.8s update=0.1s eps=49989 clear=0.180 prog=1401 ent=1.11 levels_cleared=5
+steps=19092480 sps=1552 rollout=0.9s update=0.1s eps=50541 clear=0.135 prog=1953 ent=1.11 levels_cleared=4
+steps=19584000 sps=1645 rollout=0.8s update=0.1s eps=50981 clear=0.185 prog=2041 ent=0.91 levels_cleared=5
+steps=20090880 sps=1654 rollout=0.8s update=0.1s eps=51482 clear=0.195 prog=1693 ent=1.11 levels_cleared=5
+steps=20597760 sps=1566 rollout=0.9s update=0.1s eps=51960 clear=0.175 prog=1333 ent=1.07 levels_cleared=5
+steps=21089280 sps=1664 rollout=0.8s update=0.1s eps=52445 clear=0.160 prog=1583 ent=1.07 levels_cleared=2
+steps=21596160 sps=1696 rollout=0.8s update=0.1s eps=52978 clear=0.180 prog=1653 ent=0.94 levels_cleared=2
+steps=22087680 sps=1568 rollout=0.9s update=0.1s eps=53469 clear=0.225 prog=1711 ent=1.09 levels_cleared=2
+steps=22594560 sps=1638 rollout=0.8s update=0.1s eps=53985 clear=0.175 prog=1604 ent=1.18 levels_cleared=3
+steps=23101440 sps=1650 rollout=0.8s update=0.1s eps=54480 clear=0.170 prog=1686 ent=1.08 levels_cleared=3
+steps=23654400 sps=1633 rollout=0.8s update=0.1s eps=55046 clear=0.235 prog=1918 ent=0.92 levels_cleared=2
+steps=24161280 sps=1639 rollout=0.8s update=0.1s eps=55596 clear=0.170 prog=2350 ent=0.87 levels_cleared=3
+steps=24668160 sps=1668 rollout=0.8s update=0.1s eps=56085 clear=0.180 prog=2653 ent=0.76 levels_cleared=2
+steps=25190400 sps=1655 rollout=0.8s update=0.1s eps=56587 clear=0.185 prog=1818 ent=0.90 levels_cleared=2
+steps=25697280 sps=1654 rollout=0.8s update=0.1s eps=57113 clear=0.180 prog=1849 ent=0.76 levels_cleared=3
+steps=26204160 sps=1659 rollout=0.8s update=0.1s eps=57536 clear=0.220 prog=2258 ent=0.82 levels_cleared=3
+steps=26695680 sps=1642 rollout=0.8s update=0.1s eps=58045 clear=0.095 prog=1345 ent=0.82 levels_cleared=2
+steps=27233280 sps=1585 rollout=0.8s update=0.1s eps=58566 clear=0.155 prog=1911 ent=0.68 levels_cleared=1
+steps=27724800 sps=1691 rollout=0.8s update=0.1s eps=59010 clear=0.205 prog=2245 ent=0.95 levels_cleared=1
+steps=28231680 sps=1637 rollout=0.8s update=0.1s eps=59484 clear=0.230 prog=2469 ent=1.00 levels_cleared=1
+steps=28738560 sps=1624 rollout=0.8s update=0.1s eps=59972 clear=0.230 prog=2239 ent=0.91 levels_cleared=2
+steps=29230080 sps=1633 rollout=0.8s update=0.1s eps=60449 clear=0.145 prog=1729 ent=0.88 levels_cleared=2
+steps=29736960 sps=1519 rollout=0.9s update=0.1s eps=60890 clear=0.150 prog=1843 ent=0.98 levels_cleared=2
+steps=30243840 sps=1630 rollout=0.8s update=0.1s eps=61341 clear=0.095 prog=1944 ent=0.85 levels_cleared=1
+steps=30735360 sps=1654 rollout=0.8s update=0.1s eps=61764 clear=0.195 prog=2368 ent=0.89 levels_cleared=2
+steps=31288320 sps=1586 rollout=0.8s update=0.1s eps=62242 clear=0.130 prog=1589 ent=0.92 levels_cleared=3
+steps=31795200 sps=1670 rollout=0.8s update=0.1s eps=62681 clear=0.160 prog=1977 ent=0.90 levels_cleared=1
+steps=32302080 sps=1645 rollout=0.8s update=0.1s eps=63175 clear=0.165 prog=2238 ent=0.86 levels_cleared=1
+steps=32793600 sps=1652 rollout=0.8s update=0.1s eps=63582 clear=0.205 prog=2454 ent=0.92 levels_cleared=1
+steps=33300480 sps=1697 rollout=0.8s update=0.1s eps=64033 clear=0.160 prog=2146 ent=0.80 levels_cleared=1
+steps=33868800 sps=1654 rollout=0.8s update=0.1s eps=64511 clear=0.235 prog=2381 ent=0.86 levels_cleared=1
+past 19:08, asking training to stop
+-rw-r--r-- 1 root root 5765457 Dec 18 19:10 /content/res.tgz
+[colab] Downloaded '/content/res.tgz' to '/home/runner/work/_temp/work/20261218T134616Z-f36b/out/res.tgz'
+{"clear_rate": 0.041666666666666664, "progress": 451.0, "levels": 16, "episodes": 48, "mean_progress_px": 451.0, "levels_cleared": ["L008"]}
+[colab] Downloaded '/content/runs/eval_val.json' to '/home/runner/work/_temp/work/20261218T134616Z-f36b/out/eval_val.json'
+total 5652
+drwxr-xr-x 2 runner runner    4096 Dec 18 19:11 .
+drwxr-xr-x 5 runner runner    4096 Dec 18 13:46 ..
+-rw-r--r-- 1 runner runner   10348 Dec 18 19:11 eval_val.json
+-rw-r--r-- 1 runner runner 5765457 Dec 18 19:10 res.tgz
+stopping l4 at 19:11:28
+[colab] Stopping session 'l4'...
+[colab] Session terminated.
+[colab] No active sessions found on server.
+Current balance: 167.23 compute units
+Usage rate: 0.00/hr
+Active assignments: 0
+[proxy] exit code 0 after 19497s

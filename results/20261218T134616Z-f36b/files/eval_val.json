@@ -1,0 +1,595 @@
+{
+ "summary": {
+  "split": "val",
+  "overall": {
+   "clear_rate": 0.041666666666666664,
+   "progress": 451.0,
+   "levels": 16,
+   "episodes": 48,
+   "mean_progress_px": 451.0,
+   "levels_cleared": [
+    "L008"
+   ]
+  },
+  "levels": {
+   "smw/L004": {
+    "clear_rate": 0.0,
+    "progress": 973.6666666666666,
+    "frames_to_clear": null,
+    "episodes": 3
+   },
+   "smw/L008": {
+    "clear_rate": 0.6666666666666666,
+    "progress": 737.3333333333334,
+    "frames_to_clear": 865.0,
+    "episodes": 3
+   },
+   "smw/L00C": {
+    "clear_rate": 0.0,
+    "progress": 337.3333333333333,
+    "frames_to_clear": null,
+    "episodes": 3
+   },
+   "smw/L010": {
+    "clear_rate": 0.0,
+    "progress": 367.0,
+    "frames_to_clear": null,
+    "episodes": 3
+   },
+   "smw/L015": {
+    "clear_rate": 0.0,
+    "progress": 802.6666666666666,
+    "frames_to_clear": null,
+    "episodes": 3
+   },
+   "smw/L01A": {
+    "clear_rate": 0.0,
+    "progress": 314.6666666666667,
+    "frames_to_clear": null,
+    "episodes": 3
+   },
+   "smw/L01F": {
+    "clear_rate": 0.0,
+    "progress": 258.0,
+    "frames_to_clear": null,
+    "episodes": 3
+   },
+   "smw/L023": {
+    "clear_rate": 0.0,
+    "progress": 342.0,
+    "frames_to_clear": null,
+    "episodes": 3
+   },
+   "smw/L103": {
+    "clear_rate": 0.0,
+    "progress": 316.6666666666667,
+    "frames_to_clear": null,
+    "episodes": 3
+   },
+   "smw/L109": {
+    "clear_rate": 0.0,
+    "progress": 387.0,
+    "frames_to_clear": null,
+    "episodes": 3
+   },
+   "smw/L10E": {
+    "clear_rate": 0.0,
+    "progress": 771.6666666666666,
+    "frames_to_clear": null,
+    "episodes": 3
+   },
+   "smw/L113": {
+    "clear_rate": 0.0,
+    "progress": 180.33333333333334,
+    "frames_to_clear": null,
+    "episodes": 3
+   },
+   "smw/L117": {
+    "clear_rate": 0.0,
+    "progress": 84.66666666666667,
+    "frames_to_clear": null,
+    "episodes": 3
+   },
+   "smw/L11B": {
+    "clear_rate": 0.0,
+    "progress": 401.3333333333333,
+    "frames_to_clear": null,
+    "episodes": 3
+   },
+   "smw/L11F": {
+    "clear_rate": 0.0,
+    "progress": 284.0,
+    "frames_to_clear": null,
+    "episodes": 3
+   },
+   "smw/L123": {
+    "clear_rate": 0.0,
+    "progress": 657.6666666666666,
+    "frames_to_clear": null,
+    "episodes": 3
+   }
+  }
+ },
+ "episodes": [
+  {
+   "game": "smw",
+   "level": "L004",
+   "seed": 12345,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 763,
+   "steps": 186,
+   "progress": 1249.0
+  },
+  {
+   "game": "smw",
+   "level": "L004",
+   "seed": 13345,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 348,
+   "steps": 80,
+   "progress": 438.0
+  },
+  {
+   "game": "smw",
+   "level": "L004",
+   "seed": 14345,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 2646,
+   "steps": 642,
+   "progress": 1234.0
+  },
+  {
+   "game": "smw",
+   "level": "L008",
+   "seed": 12346,
+   "cleared": true,
+   "outcome": "clear",
+   "frames": 899,
+   "steps": 223,
+   "progress": 736.0
+  },
+  {
+   "game": "smw",
+   "level": "L008",
+   "seed": 13346,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 8291,
+   "steps": 2075,
+   "progress": 740.0
+  },
+  {
+   "game": "smw",
+   "level": "L008",
+   "seed": 14346,
+   "cleared": true,
+   "outcome": "clear",
+   "frames": 831,
+   "steps": 200,
+   "progress": 736.0
+  },
+  {
+   "game": "smw",
+   "level": "L00C",
+   "seed": 12347,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 630,
+   "steps": 152,
+   "progress": 338.0
+  },
+  {
+   "game": "smw",
+   "level": "L00C",
+   "seed": 13347,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 630,
+   "steps": 153,
+   "progress": 337.0
+  },
+  {
+   "game": "smw",
+   "level": "L00C",
+   "seed": 14347,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 629,
+   "steps": 157,
+   "progress": 337.0
+  },
+  {
+   "game": "smw",
+   "level": "L010",
+   "seed": 12348,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 238,
+   "steps": 54,
+   "progress": 403.0
+  },
+  {
+   "game": "smw",
+   "level": "L010",
+   "seed": 13348,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 216,
+   "steps": 49,
+   "progress": 421.0
+  },
+  {
+   "game": "smw",
+   "level": "L010",
+   "seed": 14348,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 151,
+   "steps": 35,
+   "progress": 277.0
+  },
+  {
+   "game": "smw",
+   "level": "L015",
+   "seed": 12349,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 2759,
+   "steps": 687,
+   "progress": 1325.0
+  },
+  {
+   "game": "smw",
+   "level": "L015",
+   "seed": 13349,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 378,
+   "steps": 91,
+   "progress": 527.0
+  },
+  {
+   "game": "smw",
+   "level": "L015",
+   "seed": 14349,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 299,
+   "steps": 69,
+   "progress": 556.0
+  },
+  {
+   "game": "smw",
+   "level": "L01A",
+   "seed": 12350,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 262,
+   "steps": 66,
+   "progress": 326.0
+  },
+  {
+   "game": "smw",
+   "level": "L01A",
+   "seed": 13350,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 368,
+   "steps": 83,
+   "progress": 311.0
+  },
+  {
+   "game": "smw",
+   "level": "L01A",
+   "seed": 14350,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 573,
+   "steps": 138,
+   "progress": 307.0
+  },
+  {
+   "game": "smw",
+   "level": "L01F",
+   "seed": 12351,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 165,
+   "steps": 39,
+   "progress": 229.0
+  },
+  {
+   "game": "smw",
+   "level": "L01F",
+   "seed": 13351,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 169,
+   "steps": 42,
+   "progress": 267.0
+  },
+  {
+   "game": "smw",
+   "level": "L01F",
+   "seed": 14351,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 166,
+   "steps": 38,
+   "progress": 278.0
+  },
+  {
+   "game": "smw",
+   "level": "L023",
+   "seed": 12352,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 2362,
+   "steps": 594,
+   "progress": 304.0
+  },
+  {
+   "game": "smw",
+   "level": "L023",
+   "seed": 13352,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 1686,
+   "steps": 411,
+   "progress": 289.0
+  },
+  {
+   "game": "smw",
+   "level": "L023",
+   "seed": 14352,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 194,
+   "steps": 43,
+   "progress": 433.0
+  },
+  {
+   "game": "smw",
+   "level": "L103",
+   "seed": 12353,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 701,
+   "steps": 171,
+   "progress": 311.0
+  },
+  {
+   "game": "smw",
+   "level": "L103",
+   "seed": 13353,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 1353,
+   "steps": 339,
+   "progress": 359.0
+  },
+  {
+   "game": "smw",
+   "level": "L103",
+   "seed": 14353,
+   "cleared": false,
+   "outcome": "time_up",
+   "frames": 9000,
+   "steps": 2238,
+   "progress": 280.0
+  },
+  {
+   "game": "smw",
+   "level": "L109",
+   "seed": 12354,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 562,
+   "steps": 141,
+   "progress": 482.0
+  },
+  {
+   "game": "smw",
+   "level": "L109",
+   "seed": 13354,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 297,
+   "steps": 70,
+   "progress": 337.0
+  },
+  {
+   "game": "smw",
+   "level": "L109",
+   "seed": 14354,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 256,
+   "steps": 61,
+   "progress": 342.0
+  },
+  {
+   "game": "smw",
+   "level": "L10E",
+   "seed": 12355,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 543,
+   "steps": 131,
+   "progress": 819.0
+  },
+  {
+   "game": "smw",
+   "level": "L10E",
+   "seed": 13355,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 2078,
+   "steps": 519,
+   "progress": 818.0
+  },
+  {
+   "game": "smw",
+   "level": "L10E",
+   "seed": 14355,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 715,
+   "steps": 178,
+   "progress": 678.0
+  },
+  {
+   "game": "smw",
+   "level": "L113",
+   "seed": 12356,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 85,
+   "steps": 17,
+   "progress": 139.0
+  },
+  {
+   "game": "smw",
+   "level": "L113",
+   "seed": 13356,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 167,
+   "steps": 40,
+   "progress": 274.0
+  },
+  {
+   "game": "smw",
+   "level": "L113",
+   "seed": 14356,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 87,
+   "steps": 17,
+   "progress": 128.0
+  },
+  {
+   "game": "smw",
+   "level": "L117",
+   "seed": 12357,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 78,
+   "steps": 14,
+   "progress": 100.0
+  },
+  {
+   "game": "smw",
+   "level": "L117",
+   "seed": 13357,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 73,
+   "steps": 14,
+   "progress": 68.0
+  },
+  {
+   "game": "smw",
+   "level": "L117",
+   "seed": 14357,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 85,
+   "steps": 14,
+   "progress": 86.0
+  },
+  {
+   "game": "smw",
+   "level": "L11B",
+   "seed": 12358,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 159,
+   "steps": 32,
+   "progress": 146.0
+  },
+  {
+   "game": "smw",
+   "level": "L11B",
+   "seed": 13358,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 8264,
+   "steps": 2077,
+   "progress": 740.0
+  },
+  {
+   "game": "smw",
+   "level": "L11B",
+   "seed": 14358,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 318,
+   "steps": 72,
+   "progress": 318.0
+  },
+  {
+   "game": "smw",
+   "level": "L11F",
+   "seed": 12359,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 419,
+   "steps": 102,
+   "progress": 325.0
+  },
+  {
+   "game": "smw",
+   "level": "L11F",
+   "seed": 13359,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 100,
+   "steps": 24,
+   "progress": 192.0
+  },
+  {
+   "game": "smw",
+   "level": "L11F",
+   "seed": 14359,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 385,
+   "steps": 93,
+   "progress": 335.0
+  },
+  {
+   "game": "smw",
+   "level": "L123",
+   "seed": 12360,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 493,
+   "steps": 118,
+   "progress": 528.0
+  },
+  {
+   "game": "smw",
+   "level": "L123",
+   "seed": 13360,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 804,
+   "steps": 199,
+   "progress": 1026.0
+  },
+  {
+   "game": "smw",
+   "level": "L123",
+   "seed": 14360,
+   "cleared": false,
+   "outcome": "life_lost",
+   "frames": 238,
+   "steps": 57,
+   "progress": 419.0
+  }
+ ]
+}
