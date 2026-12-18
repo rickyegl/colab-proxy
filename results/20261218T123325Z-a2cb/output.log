@@ -1,0 +1,7 @@
+total 58604
+drwxr-xr-x 2 runner runner     4096 Dec 18 12:34 .
+drwxr-xr-x 5 runner runner     4096 Dec 18 12:34 ..
+-rw-r--r-- 1 runner runner 60000000 Dec 18 12:34 blob.bin
+5e309513356d045711552078cc2ad67af7554059e267edfca756759b8ad12993  /home/runner/work/_temp/work/20261218T123325Z-a2cb/xfer_out/blob.bin
+[proxy] exit code 0 after 0s
+[proxy] transfer ready: 60000000 bytes on branch xfer/20261218T123325Z-a2cb-out
