@@ -1,1 +1,20 @@
-{}
+{
+  "l4": {
+    "name": "l4",
+    "token": "",
+    "url": "https://8080-gpu-l4-s-ut-asso1b0-2itvrdiz5xu6z-b.asia-south1.prod.r.colab.dev",
+    "endpoint": "gpu-l4-s-ut-asso1b0-2itvrdiz5xu6z",
+    "token_expires_at": null,
+    "variant": "GPU",
+    "accelerator": "L4",
+    "machine_shape": "STANDARD",
+    "kernel_id": "cacb59ec-967b-4983-a67b-022021626143",
+    "session_id": "f7a0e1de-c06991c37f8ca90039e4c92e",
+    "last_execution": [
+      "stdin",
+      null,
+      "2026-12-18 11:22:37"
+    ],
+    "running": null
+  }
+}

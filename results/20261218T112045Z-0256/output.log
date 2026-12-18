@@ -1,0 +1,34 @@
++ colab new -s l4 --gpu L4
+[colab] Creating session 'l4'...
+[colab] Session READY.
++ colab status -s l4
+[l4] gpu-l4-s-ut-asso1b0-2itvrdiz5xu6z | Hardware: L4 | Shape: Standard | Variant: GPU | Status: IDLE
++ colab ssh -s l4 -- nvidia-smi
+Fri Dec 18 11:22:34 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.82.07              Driver Version: 580.82.07      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L4                      Off |   00000000:00:03.0 Off |                    0 |
+| N/A   41C    P8             13W /   72W |       0MiB /  23034MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
++ echo 'import torch; print(torch.__version__, torch.cuda.is_available(), torch.cuda.get_device_name(0))'
++ colab exec -s l4
+2.14.1+cu130 True NVIDIA L4
++ colab usage
+Current balance: 183.58 compute units
+Usage rate: 2.73/hr
+Active assignments: 1
+[proxy] exit code 0 after 84s
