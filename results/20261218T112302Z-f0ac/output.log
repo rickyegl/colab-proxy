@@ -1,0 +1,5 @@
+[l4] gpu-l4-s-ut-asso1b0-2itvrdiz5xu6z | Hardware: L4 | Shape: Standard | Variant: GPU
+[l4] gpu-l4-s-ut-asso1b0-2itvrdiz5xu6z | Hardware: L4 | Shape: Standard | Variant: GPU | Status: IDLE
+  Last Execution: stdin at 2026-12-18 11:22:37
+kernel still has torch: True
+[proxy] exit code 0 after 16s
