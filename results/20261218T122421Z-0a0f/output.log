@@ -1,0 +1,48 @@
+++ git rev-parse --show-toplevel
++ root=/home/runner/work/colab-proxy/colab-proxy
++ mkdir -p rom
++ unzip -q -o '/home/runner/work/colab-proxy/colab-proxy/roms/Super Mario World (USA).zip' -d rom
++ sha256sum 'rom/Super Mario World (USA).sfc'
+0838e531fe22c077528febe14cb3ff7c492f1f5fa8de354192bdff7137c27f5b  rom/Super Mario World (USA).sfc
++ colab new -s l4 --gpu L4
+[colab] Creating session 'l4'...
+[colab] Session READY.
++ colab ssh -s l4 -- 'mkdir -p /content/xfer'
++ colab upload -s l4 mm.tgz /content/xfer/mm.tgz
+[colab] Uploaded 'mm.tgz' to '/content/xfer/mm.tgz'
++ colab upload -s l4 setup.sh /content/xfer/setup.sh
+[colab] Uploaded 'setup.sh' to '/content/xfer/setup.sh'
++ colab upload -s l4 'rom/Super Mario World (USA).sfc' /content/xfer/smw.sfc
+[colab] Uploaded 'rom/Super Mario World (USA).sfc' to '/content/xfer/smw.sfc'
++ colab ssh -s l4 -- 'sha256sum /content/xfer/*; ls -la /content/xfer'
+718a4b45d7b88fbcc350a023a83abe62ba9a1bad9e459782545d006140c56bd4  /content/xfer/mm.tgz
+b91ecb957799283be3c9c2dee818359880ec6ef593dc7a6e4cd2e466f9db1f21  /content/xfer/setup.sh
+0838e531fe22c077528febe14cb3ff7c492f1f5fa8de354192bdff7137c27f5b  /content/xfer/smw.sfc
+total 9764
+drwxr-xr-x 2 root root    4096 Dec 18 12:27 .
+drwxr-xr-x 1 root root    4096 Dec 18 12:26 ..
+-rw-r--r-- 1 root root 9458822 Dec 18 12:27 mm.tgz
+-rw-r--r-- 1 root root    1056 Dec 18 12:27 setup.sh
+-rw-r--r-- 1 root root  524288 Dec 18 12:27 smw.sfc
++ colab ssh -s l4 -- 'bash /content/xfer/setup.sh /content/xfer/smw.sfc 290'
+cpus: 12
+               total        used        free      shared  buff/cache   available
+Mem:              52           1          48           0           3          51
+NVIDIA L4, 23034 MiB
+torch 2.14.1+cu130 True
+env ok
+started training for 290 minutes
+steps=153600 sps=1077 rollout=0.6s update=0.8s eps=475 clear=0.035 prog=543 ent=3.29 levels_cleared=2
+steps=168960 sps=1069 rollout=0.6s update=0.8s eps=507 clear=0.040 prog=548 ent=3.36 levels_cleared=2
+steps=184320 sps=1012 rollout=0.7s update=0.8s eps=558 clear=0.035 prog=541 ent=3.29 levels_cleared=2
+steps=199680 sps=1062 rollout=0.6s update=0.8s eps=605 clear=0.030 prog=519 ent=3.30 levels_cleared=2
+steps=215040 sps=1073 rollout=0.6s update=0.8s eps=657 clear=0.025 prog=481 ent=3.24 levels_cleared=2
+steps=230400 sps=1061 rollout=0.6s update=0.8s eps=706 clear=0.020 prog=499 ent=3.14 levels_cleared=4
++ colab ssh -s l4 -- 'pgrep -af train.py | head -3'
+926 python3 train.py --out /content/runs/smw-l4 --total 1e9 --minutes 290
+2094 bash -c cd /content 2>/dev/null; pgrep -af train.py | head -3
++ colab usage
+Current balance: 182.31 compute units
+Usage rate: 2.73/hr
+Active assignments: 1
+[proxy] exit code 0 after 438s
