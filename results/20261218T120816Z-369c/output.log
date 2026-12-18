@@ -1,0 +1,55 @@
++ colab new -s l4 --gpu L4
+[colab] Creating session 'l4'...
+[colab] Session READY.
++ colab drivemount -s l4 /content/drive
+[colab] Mounting Google Drive to '/content/drive' on l4...
+
+[colab] Intercepted Drive Auth Request. Connecting to https://colab.research.google.com...
+
+[colab] REQUIRED: Google Drive Authorization needed.
+Please visit:
+
+https://accounts.google.com/o/oauth2/v2/auth?access_type=offline&client_id=947318989803-rvmefmc9rok273go8589cmo21dkvjb2q.apps.googleusercontent.com&enable_granular_consent=true&login_hint=zelityxd%40gmail.com&prompt=consent&redirect_uri=https%3A%2F%2Fcolab.research.google.com%2Ftun%2Fm%2Fauthorize-for-drive-credentials-ephem&response_type=none+gsession&scope=email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fclient_channel+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdocs.test+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive.activity.readonly+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive.photos.readonly+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fexperimentsandconfigs+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fpeopleapi.readonly&state=%7B%22token%22%3A%22LEOZHrEd4Q-DU4TbTIF_PEPrl9Y%3A1797595795822%22%2C%22endpoint%22%3A%22gpu-l4-s-ut-ass1a0-bn2gwl98a6wq%22%2C%22scopes%22%3A%5B%22email%22%2C%22https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fclient_channel%22%2C%22https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdocs.test%22%2C%22https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive%22%2C%22https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive.activity.readonly%22%2C%22https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive.photos.readonly%22%2C%22https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fexperimentsandconfigs%22%2C%22https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fpeopleapi.readonly%22%5D%7D
+
+Press Enter after you have granted access... [colab] Authorizing VM...
+[colab] Drive credentials could not be propagated (HTTP 400).
+[colab] If the browser showed an account chooser, re-run the command
+[colab] and select the account reported by `colab whoami`. Approving
+[colab] Drive access as a different Google account makes propagation fail
+[colab] even though the consent itself succeeded.
+[0;31m---------------------------------------------------------------------------[0m[0;31mValueError[0m                                Traceback (most recent call last)[0;32m/tmp/ipykernel_426/1408506528.py[0m in [0;36m<cell line: 0>[0;34m()[0m
+[1;32m      1[0m [0;32mfrom[0m [0mgoogle[0m[0;34m.[0m[0mcolab[0m [0;32mimport[0m [0mdrive[0m[0;34m[0m[0;34m[0m[0m
+[0;32m----> 2[0;31m [0mdrive[0m[0;34m.[0m[0mmount[0m[0;34m([0m[0;34m'/content/drive'[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0m[0;32m/usr/local/lib/python3.13/dist-packages/google/colab/drive.py[0m in [0;36mmount[0;34m(mountpoint, force_remount, timeout_ms, readonly)[0m
+[1;32m     95[0m [0;32mdef[0m [0mmount[0m[0;34m([0m[0mmountpoint[0m[0;34m,[0m [0mforce_remount[0m[0;34m=[0m[0;32mFalse[0m[0;34m,[0m [0mtimeout_ms[0m[0;34m=[0m[0;36m120000[0m[0;34m,[0m [0mreadonly[0m[0;34m=[0m[0;32mFalse[0m[0;34m)[0m[0;34m:[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     96[0m   [0;34m"""Mount your Google Drive at the specified mountpoint path."""[0m[0;34m[0m[0;34m[0m[0m
+[0;32m---> 97[0;31m   return _mount(
+[0m[1;32m     98[0m       [0mmountpoint[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     99[0m       [0mforce_remount[0m[0;34m=[0m[0mforce_remount[0m[0;34m,[0m[0;34m[0m[0;34m[0m[0m
+[0;32m/usr/local/lib/python3.13/dist-packages/google/colab/drive.py[0m in [0;36m_mount[0;34m(mountpoint, force_remount, timeout_ms, ephemeral, readonly)[0m
+[1;32m    270[0m             [0;34m'https://research.google.com/colaboratory/faq.html#drive-timeout'[0m[0;34m[0m[0;34m[0m[0m
+[1;32m    271[0m         )
+[0;32m--> 272[0;31m       [0;32mraise[0m [0mValueError[0m[0;34m([0m[0;34m'mount failed'[0m [0;34m+[0m [0mextra_reason[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0m[1;32m    273[0m     [0;32melif[0m [0mcase[0m [0;34m==[0m [0;36m4[0m[0;34m:[0m[0;34m[0m[0;34m[0m[0m
+[1;32m    274[0m       [0;31m# Terminate the DriveFS binary before killing bash.[0m[0;34m[0m[0;34m[0m[0m
+[0;31mValueError[0m: mount failed
+++ colab ssh -s l4 -- 'ls -1 /content/drive/MyDrive/mariomax/roms/*.sfc 2>/dev/null | head -1; timeout 180 find /content/drive/MyDrive -maxdepth 5 -iname "*.sfc" 2>/dev/null | head -10'
++ found=
++ echo 'ROM search: []'
+ROM search: []
+++ printf '%s\n' ''
+++ grep -i '\.sfc$'
+++ head -1
++ rom=
++ '[' -z '' ']'
++ echo 'NO_ROM_FOUND: stopping l4'
+NO_ROM_FOUND: stopping l4
++ colab ssh -s l4 -- 'ls /content/drive/MyDrive 2>&1 | head -30'
+ls: cannot access '/content/drive/MyDrive': No such file or directory
++ colab stop -s l4
+[colab] Stopping session 'l4'...
+[colab] Session terminated.
++ colab sessions
+[colab] No active sessions found on server.
++ exit 3
+[proxy] exit code 3 after 104s
