@@ -10,6 +10,19 @@ Claude ──push requests/<id>/run.sh──▶ main ──▶ Actions job (sign
 Claude ◀──── outbox branch: results/<id>/ ◀─────────┘  output.log, exit_code, files/
 ```
 
+## Setup from a phone (once)
+
+1. Open <https://codespaces.new/rickyegl/colab-proxy> and tap
+   **Create codespace**. Wait for the terminal at the bottom (a minute or two).
+2. In the terminal, type `bin/phone-setup.sh` and press Enter.
+3. Tap the Google link it prints, approve, copy the code Google shows and
+   paste it into the terminal.
+4. If it then shows a GitHub code: copy it, open
+   <https://github.com/login/device>, paste it and approve.
+5. When it says **Done**, delete the codespace at
+   <https://github.com/codespaces>. The script has already removed the
+   sign-in from it.
+
 ## Setup (once, on your own computer)
 
 Needs macOS, Linux or WSL (the Colab CLI doesn't run on plain Windows), and
@@ -126,4 +139,5 @@ Tips:
 | `bin/redact.py` | strips tokens from output and files |
 | `bin/state.py` | carries named sessions between runs, without tokens |
 | `bin/export-token.sh` | on your computer: sign-in → `gh secret set` |
+| `bin/phone-setup.sh`, `.devcontainer/` | the same in one go, from a Codespace |
 | `client/ask.sh` | sends a request and waits for its result |

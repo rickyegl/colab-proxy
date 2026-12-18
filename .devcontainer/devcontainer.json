@@ -1,0 +1,8 @@
+{
+  "name": "colab-proxy setup",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "postAttachCommand": "echo 'To save your Colab sign-in as the COLAB_CLI_TOKEN secret, run: bin/phone-setup.sh'"
+}
