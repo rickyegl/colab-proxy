@@ -1,0 +1,5 @@
+[xfer] put 3000866 bytes into /tmp/colabx-test via ssh (sha256 1b4dba6eb37d80a4bccfd9f8a8804007c6ed0b67f11c8d938b0b4673a064efc5)
+[xfer]   t/
+[xfer]   t/r.bin
+[xfer]   t/a.txt
+[proxy] exit code 0 after 15s
