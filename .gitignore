@@ -1,0 +1,11 @@
+# Sign-ins never belong in this repo.
+keyring_pass.cfg
+python_keyring/
+token.json
+*token*.json
+credentials*.json
+.colab-cli-oauth-config.json
+sessions.json
+.env
+__pycache__/
+colab-results/

@@ -1,0 +1,55 @@
+name: colab
+
+# Runs Colab CLI commands with the owner's Colab sign-in, which lives only in
+# the COLAB_CLI_TOKEN Actions secret.
+#
+# Two ways in:
+#  - push a folder requests/<id>/ with a run.sh to main (client/ask.sh does it);
+#    results land on the `outbox` branch under results/<id>/
+#  - Actions > colab > Run workflow, with a script typed in (handy from a phone,
+#    e.g. `colab stop --all`)
+
+on:
+  push:
+    branches: [main]
+    paths: ["requests/**"]
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "Bash to run with colab signed in"
+        required: true
+        default: "colab sessions"
+
+# One run at a time, so two requests never race over the same runtime.
+concurrency:
+  group: colab-proxy
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Colab CLI
+        run: bin/install.sh
+
+      # The secret goes to this step only. It is written to the runner's own
+      # file keyring, which disappears with the runner when the job ends.
+      - name: Sign in from secret
+        env:
+          COLAB_CLI_TOKEN: ${{ secrets.COLAB_CLI_TOKEN }}
+        run: bin/restore-auth.sh
+
+      - name: Run pending requests
+        env:
+          DISPATCH_SCRIPT: ${{ github.event.inputs.script }}
+        run: bin/process.sh
+
+      - name: Mark interrupted requests
+        if: ${{ always() }}
+        run: bin/finish.sh
