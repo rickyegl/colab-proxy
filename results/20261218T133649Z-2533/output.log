@@ -1,0 +1,6 @@
+[xfer] got 3000808 bytes via ssh (sha256 954686745d367f7514576e4ff614ca0c11480d8cd31b8ef661068d2519f157fd)
+[xfer]   t/
+[xfer]   t/a.txt
+[xfer]   t/r.bin
+[proxy] exit code 0 after 12s
+[proxy] transfer ready: 3000808 bytes on branch xfer/20261218T133649Z-2533-out
