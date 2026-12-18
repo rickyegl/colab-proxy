@@ -149,7 +149,8 @@ client/colabx -s other -t 60 get /content/big ./back   # another session, 60 min
   C first because a runtime spends compute units.
 - Files go as one tar.gz of up to 2 GB. Between you and the runner it travels
   on a temporary branch `xfer/<id>-in` or `xfer/<id>-out` in 45 MB pieces, and
-  the branch is deleted once read. Between the runner and the runtime it
+  the branch is deleted once read (or by the
+  workflow after 6 hours, where your git can't delete branches). Between the runner and the runtime it
   streams over `colab ssh`, and falls back to the CLI's upload and download in
   24 MB pieces if ssh fails. A sha256 is checked at every hop.
 - A download that contains the Colab sign-in or a runtime token is refused.

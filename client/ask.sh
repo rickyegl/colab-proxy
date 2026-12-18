@@ -67,7 +67,7 @@ fetch_xfer() {
   done
   (cd "$dst" && sha256sum --quiet -c "$tmp/SHA256SUMS") || { echo "transfer check failed for $branch" >&2; return 1; }
   rm -rf "$tmp"
-  git -C "$dir" push -q origin --delete "$branch" 2>/dev/null || echo "(could not delete branch $branch)" >&2
+  git -C "$dir" push -q origin --delete "$branch" 2>/dev/null || echo "(left branch $branch; the workflow deletes it after 6 hours)" >&2
 }
 
 show() {  # $1 = id; returns 0 when the result is final

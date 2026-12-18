@@ -93,6 +93,14 @@ fetch_xfer_branch() {
   rm -rf "$tmp"
 }
 
+# --- delete transfer branches older than 6 hours (a client that can't
+# delete branches itself leaves them behind; the id starts with its time) ---
+cutoff="$(date -u -d '6 hours ago' +%Y%m%dT%H%M%SZ)"
+git -C "$repo" ls-remote --heads origin 'xfer/*' | while read -r _ ref; do
+  b="${ref#refs/heads/}"; t="${b#xfer/}"; t="${t:0:16}"
+  [[ "$t" =~ ^[0-9]{8}T[0-9]{6}Z$ ]] && [[ "$t" < "$cutoff" ]] && git -C "$repo" push -q origin --delete "$b" || true
+done
+
 # --- carry the session list over from the last run ---
 "$py" -I "$here/state.py" load "$outbox/state/sessions.json" </dev/null
 
