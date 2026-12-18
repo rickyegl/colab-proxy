@@ -1,0 +1,71 @@
+#!/usr/bin/env bash
+# scp/ssh-style access to a Colab runtime through the colab workflow, for
+# Claude sessions. Each command is one request (about 30-60 s round trip);
+# exits with the remote command's exit code.
+#
+#   colabx [-s SESSION] [-t MIN] put LOCAL... REMOTE_DIR   copy files/folders up
+#   colabx [-s SESSION] [-t MIN] get REMOTE... LOCAL_DIR   copy files/folders down
+#   colabx [-s SESSION] [-t MIN] sh 'COMMAND'              run a shell command
+#   colabx [-s SESSION] [-t MIN] py FILE.py                run Python in the kernel
+#
+# SESSION defaults to $COLABX_SESSION or l4. Relative remote paths are under
+# /content. Any size (sent in 45 MB pieces on a temporary branch, checked
+# with sha256 at every hop, up to 2 GB a transfer). Never starts or stops a
+# runtime: use client/ask.sh -c 'colab new ...' for that, and ask C first.
+set -euo pipefail
+here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+s="${COLABX_SESSION:-l4}"; limit=30
+while [ $# -gt 0 ]; do
+  case "$1" in
+    -s) s="$2"; shift 2 ;;
+    -t) limit="$2"; shift 2 ;;
+    -h|--help) sed -n 2,15p "$0"; exit 0 ;;
+    *) break ;;
+  esac
+done
+cmd="${1:-}"; shift || true
+q() { printf '%q ' "$@"; }
+work="$(mktemp -d)"; trap 'rm -rf "$work"' EXIT
+export ASK_EXIT_CODE=1
+
+ask() { "$here/ask.sh" -t "$limit" -w "$((limit + 10))" "$@"; }
+
+case "$cmd" in
+put)
+  [ $# -ge 2 ] || { echo "usage: colabx put LOCAL... REMOTE_DIR" >&2; exit 2; }
+  dest="${*: -1}"; set -- "${@:1:$#-1}"
+  tar -cf "$work/payload.tar" --files-from /dev/null
+  for p in "$@"; do
+    p="${p%/}"; [ -e "$p" ] || { echo "no such file: $p" >&2; exit 2; }
+    tar -rf "$work/payload.tar" -C "$(dirname "$p")" "$(basename "$p")"
+  done
+  gzip -n "$work/payload.tar"; mv "$work/payload.tar.gz" "$work/payload.tgz"
+  printf 'xfer put %s %s\n' "$(q "$s")" "$(q "$dest")" > "$work/run.sh"
+  ask -x "$work/payload.tgz" "$work/run.sh"
+  ;;
+get)
+  [ $# -ge 2 ] || { echo "usage: colabx get REMOTE... LOCAL_DIR" >&2; exit 2; }
+  dest="${*: -1}"; set -- "${@:1:$#-1}"
+  printf 'xfer get %s %s\n' "$(q "$s")" "$(q "$@")" > "$work/run.sh"
+  out="$(cd "$work" && ask "$work/run.sh" | tee /dev/stderr)" && rc=0 || rc=$?
+  id="$(printf '%s\n' "$out" | sed -n 's/^== \([0-9A-Za-z-]*\): .*/\1/p' | head -1)"
+  tgz="$work/colab-results/$id/xfer/payload.tgz"
+  if [ "$rc" = 0 ]; then
+    [ -f "$tgz" ] || { echo "[colabx] no transfer came back (see the log above)" >&2; exit 1; }
+    mkdir -p "$dest" && tar -xzf "$tgz" -C "$dest" && echo "[colabx] extracted into $dest" >&2
+  fi
+  exit "$rc"
+  ;;
+sh)
+  [ $# -eq 1 ] || { echo "usage: colabx sh 'COMMAND'" >&2; exit 2; }
+  printf 'colab ssh -s %s -- %s </dev/null\n' "$(q "$s")" "$(q "$1")" > "$work/run.sh"
+  ask "$work/run.sh"
+  ;;
+py)
+  [ $# -eq 1 ] && [ -f "$1" ] || { echo "usage: colabx py FILE.py" >&2; exit 2; }
+  cp "$1" "$work/job.py"
+  printf 'colab exec -s %s -f job.py\n' "$(q "$s")" > "$work/run.sh"
+  ask -f "$work/job.py" "$work/run.sh"
+  ;;
+*) sed -n 2,15p "$0" >&2; exit 2 ;;
+esac

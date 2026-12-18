@@ -129,6 +129,36 @@ Tips:
   (installing the CLI). Private repos get 2,000 free Actions minutes a month
   on GitHub Free.
 
+## Moving files and running commands (for Claude sessions)
+
+`client/colabx` works like scp and ssh against a runtime that is already
+running. Each call is one request, about 30 to 60 seconds there and back, and
+exits with the remote command's exit code.
+
+```sh
+client/colabx put model.py configs/ /content/proj      # files or folders up
+client/colabx get /content/proj/ckpt.pt runs/ ./back   # files or folders down
+client/colabx sh 'nvidia-smi && ls /content/proj'      # a shell command
+client/colabx py job.py                                # Python in the kernel
+client/colabx -s other -t 60 get /content/big ./back   # another session, 60 min limit
+```
+
+- The session is `l4` unless you give `-s` or set `COLABX_SESSION`. Relative
+  remote paths are under `/content`. `colabx` never starts or stops a
+  runtime; do that with `client/ask.sh -c 'colab new -s l4 --gpu L4'`, and ask
+  C first because a runtime spends compute units.
+- Files go as one tar.gz of up to 2 GB. Between you and the runner it travels
+  on a temporary branch `xfer/<id>-in` or `xfer/<id>-out` in 45 MB pieces, and
+  the branch is deleted once read. Between the runner and the runtime it
+  streams over `colab ssh`, and falls back to the CLI's upload and download in
+  24 MB pieces if ssh fails. A sha256 is checked at every hop.
+- A download that contains the Colab sign-in or a runtime token is refused.
+- For small things, `client/ask.sh -f FILE` and `$OUT` are still simpler:
+  results in `$OUT` come back on `outbox` (45 MB a file, 90 MB in all).
+- In your own `run.sh`, the same commands are `xfer put SESSION DIR` (sends
+  `$IN/payload.tgz`, from `ask.sh -x payload.tgz`) and `xfer get SESSION
+  PATH...` (writes `$XFER_OUT/payload.tgz`).
+
 ## Files
 
 | Path | What it does |
@@ -143,3 +173,4 @@ Tips:
 | `bin/export-token.sh` | on your computer: sign-in → `gh secret set` |
 | `bin/phone-setup.sh`, `bin/phone_signin.py`, `.devcontainer/`, `.vscode/` | the same in one go, from a Codespace |
 | `client/ask.sh` | sends a request and waits for its result |
+| `client/colabx`, `bin/xfer.sh` | put, get, sh and py against a running runtime |

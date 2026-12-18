@@ -2,6 +2,8 @@
 
     redact.py stream          copy stdin to stdout, line by line, redacted
     redact.py files PATH...   redact files in place (bytes, so any file type)
+    redact.py check PATH...   exit 1 if a token is in the files, looking inside
+                              gzip files too (for transfers that can't be edited)
 
 The values come from the runner's keyring (the sign-in, refreshed or not) and
 from the CLI's session file (runtime proxy tokens), and are re-read when
@@ -85,10 +87,37 @@ def files(paths):
             print(f"[proxy] redacted a token in {os.path.basename(p)}", file=sys.stderr)
 
 
+def check(paths):
+    import gzip
+
+    vals = secrets()
+    if not vals:
+        return 0
+    keep = max(len(v) for v in vals)
+    for p in paths:
+        with open(p, "rb") as raw:
+            magic = raw.read(2)
+        opener = gzip.open if magic == b"\x1f\x8b" else open
+        tail = b""
+        with opener(p, "rb") as f:
+            while True:
+                block = f.read(1 << 20)
+                if not block:
+                    break
+                buf = tail + block
+                if any(v in buf for v in vals):
+                    print(f"[proxy] a token was found in {os.path.basename(p)}; not sending it", file=sys.stderr)
+                    return 1
+                tail = buf[-keep:]
+    return 0
+
+
 if __name__ == "__main__":
     if sys.argv[1:2] == ["stream"]:
         stream()
     elif sys.argv[1:2] == ["files"]:
         files(sys.argv[2:])
+    elif sys.argv[1:2] == ["check"]:
+        sys.exit(check(sys.argv[2:]))
     else:
         sys.exit(__doc__)

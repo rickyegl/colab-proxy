@@ -1,9 +1,12 @@
 #!/usr/bin/env bash
 # Installs a pinned Colab CLI in a venv and points it at a file keyring.
 set -euo pipefail
-python3 -m venv "$HOME/colab-venv"
-"$HOME/colab-venv/bin/pip" install -q --disable-pip-version-check \
-  "google-colab-cli==0.8.1" "keyrings.alt>=5"
+if ! "$HOME/colab-venv/bin/colab" version >/dev/null 2>&1; then
+  rm -rf "$HOME/colab-venv"
+  python3 -m venv "$HOME/colab-venv"
+  "$HOME/colab-venv/bin/pip" install -q --disable-pip-version-check \
+    "google-colab-cli==0.8.1" "keyrings.alt>=5"
+fi
 echo "$HOME/colab-venv/bin" >> "$GITHUB_PATH"
 # A file keyring in this runner's home directory; the runner is thrown away
 # after the job.
