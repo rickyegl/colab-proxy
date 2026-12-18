@@ -13,6 +13,7 @@ venv="$HOME/colab-venv"
 cleanup() {
   "$venv/bin/colab" logout >/dev/null 2>&1 || true
   rm -rf "$HOME/.local/share/python_keyring" "$HOME/.config/colab-cli"
+  rm -f "$(dirname "$here")/SIGN-IN.md" "$(dirname "$here")/PASTE-CODE-HERE.txt"
   if [ -n "${GH_LOGGED_IN:-}" ]; then
     env -u GITHUB_TOKEN -u GH_TOKEN gh auth logout -h github.com >/dev/null 2>&1 || true
   fi
@@ -28,9 +29,7 @@ export PATH="$venv/bin:$PATH"
 
 echo
 echo "== Step 1 of 2: Colab sign-in"
-echo "Open the link below, pick your Google account, tap Allow, then copy the"
-echo "code Google shows and paste it here."
-colab sessions </dev/tty
+"$venv/bin/python" -I "$here/phone_signin.py" "$(dirname "$here")" </dev/tty
 
 echo
 echo "== Step 2 of 2: save it as the COLAB_CLI_TOKEN secret"
