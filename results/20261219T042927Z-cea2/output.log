@@ -1,0 +1,23 @@
+[colab] No active sessions found on server.
+[colab] Creating session 'l4'...
+[colab] Session READY.
+[colab] Uploaded 'mm.tgz' to '/content/xfer/mm.tgz'
+[colab] Uploaded 'setup.sh' to '/content/xfer/setup.sh'
+[colab] Uploaded 'rom/Super Mario World (USA).sfc' to '/content/xfer/smw.sfc'
+cpus: 12
+               total        used        free      shared  buff/cache   available
+Mem:              52           1          48           0           4          51
+NVIDIA L4, 23034 MiB
+torch 2.14.1+cu130 True
+env ok
+343 states for 46 levels in 23 s -> /content/runs/bank_smw_train.pkl
+started training for 325 minutes
+SETUP_FAILED
+stopping l4 at 04:33:10
+[colab] Stopping session 'l4'...
+[colab] Session terminated.
+[colab] No active sessions found on server.
+Current balance: 167.19 compute units
+Usage rate: 0.00/hr
+Active assignments: 0
+[proxy] exit code 6 after 203s
