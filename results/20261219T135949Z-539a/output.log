@@ -1,0 +1,58 @@
+leg 1 ok; resuming from its checkpoint
+1797707635,102441984,33347,2750,350712,0.115,0.86,1776.5,1303.0,-0.0052,0.0214,1.578,0.0007,0.933,20,17
+1797707636,102445056,33348,2700,350718,0.115,0.86,1790.7,1313.9,-0.0069,0.0146,1.37,0.0013,0.965,20,17
+[colab] No active sessions found on server.
+[colab] Creating session 'l4'...
+[colab] Session READY.
+[colab] Uploaded 'mm.tgz' to '/content/xfer/mm.tgz'
+[colab] Uploaded 'setup.sh' to '/content/xfer/setup.sh'
+[colab] Uploaded 'resume.tgz' to '/content/xfer/resume.tgz'
+[colab] Uploaded 'rom/Super Mario World (USA).sfc' to '/content/xfer/smw.sfc'
+cpus: 12
+               total        used        free      shared  buff/cache   available
+Mem:              52           1          47           0           4          51
+NVIDIA L4, 23034 MiB
+torch 2.14.1+cu130 True
+env ok
+resuming from backup: config.json
+episodes.csv
+last.pt
+log.csv
+343 states for 46 levels in 24 s -> /content/runs/bank_smw_train.pkl
+started training for 40 minutes
+steps=102543360 sps=2368 roll=1.10s upd=0.20s eps=350951 clear=0.110 prog=1722 ent=1.50 ev=0.96 levels_cleared=11 from_start=8
+steps=102558720 sps=2424 roll=1.07s upd=0.20s eps=351007 clear=0.130 prog=1649 ent=1.14 ev=0.92 levels_cleared=13 from_start=8
+steps=102574080 sps=2477 roll=1.04s upd=0.20s eps=351051 clear=0.140 prog=1637 ent=1.44 ev=0.95 levels_cleared=13 from_start=10
+steps=102589440 sps=2395 roll=1.08s upd=0.21s eps=351092 clear=0.140 prog=1646 ent=1.46 ev=0.94 levels_cleared=13 from_start=10
+steps=102604800 sps=2336 roll=1.12s upd=0.20s eps=351144 clear=0.120 prog=1672 ent=1.62 ev=0.94 levels_cleared=13 from_start=10
+steps=102620160 sps=2386 roll=1.09s upd=0.20s eps=351185 clear=0.095 prog=1613 ent=1.36 ev=0.93 levels_cleared=13 from_start=10
+[colab] Downloaded '/content/backup.tgz' to 'backup.tgz.dl'
+steps=102620160 sps=2386 roll=1.09s upd=0.20s eps=351185 clear=0.095 prog=1613 ent=1.36 ev=0.93 levels_cleared=13 from_start=10
+steps=102635520 sps=2399 roll=1.08s upd=0.20s eps=351223 clear=0.100 prog=1636 ent=1.42 ev=0.96 levels_cleared=13 from_start=10
+[colab] Downloaded '/content/backup.tgz' to 'backup.tgz.dl'
+steps=104847360 sps=2458 roll=1.05s upd=0.20s eps=357601 clear=0.105 prog=1591 ent=1.32 ev=0.95 levels_cleared=14 from_start=14
+steps=104862720 sps=2504 roll=1.03s upd=0.20s eps=357635 clear=0.100 prog=1681 ent=1.57 ev=0.93 levels_cleared=14 from_start=14
+[colab] Downloaded '/content/backup.tgz' to 'backup.tgz.dl'
+steps=107243520 sps=2581 roll=1.00s upd=0.19s eps=364372 clear=0.060 prog=1570 ent=1.57 ev=0.92 levels_cleared=17 from_start=16
+steps=107258880 sps=2565 roll=1.01s upd=0.18s eps=364411 clear=0.075 prog=1606 ent=1.85 ev=0.97 levels_cleared=17 from_start=16
+[colab] Downloaded '/content/backup.tgz' to 'backup.tgz.dl'
+steps=108364800 sps=2480 roll=1.05s upd=0.19s eps=367572 clear=0.105 prog=1428 ent=1.35 ev=0.83 levels_cleared=17 from_start=16
+steps=108380160 sps=2466 roll=1.05s upd=0.20s eps=367625 clear=0.110 prog=1462 ent=1.70 ev=0.94 levels_cleared=17 from_start=16
+past deadline, stopping training
+-rw-r--r-- 1 root root 7546202 Dec 19 20:13 /content/res.tgz
+[colab] Downloaded '/content/res.tgz' to '/home/runner/work/_temp/work/20261219T135949Z-539a/out/res.tgz'
+{"clear_rate": 0.16666666666666666, "progress": 826.4791666666667, "levels": 16, "episodes": 48, "mean_progress_px": 826.4791666666666, "levels_cleared": ["L008", "L015", "L11B"]}
+[colab] Downloaded '/content/runs/eval_val.json' to '/home/runner/work/_temp/work/20261219T135949Z-539a/out/eval_val.json'
+total 7392
+drwxr-xr-x 2 runner runner    4096 Dec 19 20:13 .
+drwxr-xr-x 5 runner runner    4096 Dec 19 19:22 ..
+-rw-r--r-- 1 runner runner   10353 Dec 19 20:13 eval_val.json
+-rw-r--r-- 1 runner runner 7546202 Dec 19 20:13 res.tgz
+stopping l4 at 20:13:46
+[colab] Stopping session 'l4'...
+[colab] Session terminated.
+[colab] No active sessions found on server.
+Current balance: 134.86 compute units
+Usage rate: 0.00/hr
+Active assignments: 0
+[proxy] exit code 0 after 3107s
