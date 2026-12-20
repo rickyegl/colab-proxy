@@ -1,0 +1,84 @@
+part 3 (first=0), hard stop at 2026-12-21T01:24:23Z
+[cpu] m-hm-ase1b0-2q97a56h92jly | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+runtime ok
+bank_smw_train.json
+bank_smw_train.pkl
+runner.log
+runner.sh
+smw
+train.log
+[colab] Downloaded '/content/backup.tgz' to 'backup.tgz.dl'
+steps=282009600 sps=2339 roll=0.72s upd=0.59s eps=825350 clear=0.125 prog=1876 ent=1.61 ev=0.93 levels_cleared=22 from_start=21
+steps=282024960 sps=1981 roll=0.87s upd=0.68s eps=825383 clear=0.155 prog=1929 ent=1.66 ev=0.93 levels_cleared=22 from_start=21
+[colab] Downloaded '/content/backup.tgz' to 'backup.tgz.dl'
+steps=283576320 sps=2168 roll=0.83s upd=0.59s eps=828885 clear=0.115 prog=1846 ent=1.44 ev=0.92 levels_cleared=22 from_start=21
+steps=283591680 sps=2229 roll=0.80s upd=0.58s eps=828921 clear=0.110 prog=1824 ent=1.36 ev=0.97 levels_cleared=22 from_start=21
+[colab] Downloaded '/content/backup.tgz' to 'backup.tgz.dl'
+steps=285143040 sps=844 roll=0.88s upd=2.76s eps=832379 clear=0.145 prog=1903 ent=1.36 ev=0.97 levels_cleared=22 from_start=21
+steps=285158400 sps=1909 roll=0.95s upd=0.66s eps=832421 clear=0.140 prog=1838 ent=1.39 ev=0.95 levels_cleared=22 from_start=21
+[colab] Downloaded '/content/backup.tgz' to 'backup.tgz.dl'
+steps=286725120 sps=799 roll=3.25s upd=0.59s eps=836074 clear=0.140 prog=1785 ent=1.34 ev=0.94 levels_cleared=22 from_start=22
+steps=286740480 sps=2138 roll=0.84s upd=0.60s eps=836106 clear=0.140 prog=1874 ent=1.37 ev=0.98 levels_cleared=22 from_start=22
+[colab] Downloaded '/content/backup.tgz' to 'backup.tgz.dl'
+steps=288399360 sps=2136 roll=0.82s upd=0.62s eps=839991 clear=0.175 prog=1927 ent=1.39 ev=0.97 levels_cleared=22 from_start=22
+steps=288414720 sps=2015 roll=0.92s upd=0.61s eps=840020 clear=0.190 prog=2051 ent=1.48 ev=0.95 levels_cleared=22 from_start=22
+[colab] Downloaded '/content/backup.tgz' to 'backup.tgz.dl'
+steps=289966080 sps=2191 roll=0.80s upd=0.60s eps=843645 clear=0.100 prog=1946 ent=1.60 ev=0.96 levels_cleared=22 from_start=22
+steps=289981440 sps=849 roll=0.81s upd=2.80s eps=843678 clear=0.120 prog=1888 ent=1.60 ev=0.97 levels_cleared=22 from_start=22
+[colab] Downloaded '/content/backup.tgz' to 'backup.tgz.dl'
+steps=291624960 sps=2220 roll=0.76s upd=0.62s eps=847556 clear=0.150 prog=1841 ent=1.50 ev=0.96 levels_cleared=22 from_start=22
+steps=291640320 sps=2050 roll=0.88s upd=0.62s eps=847589 clear=0.165 prog=1893 ent=1.45 ev=0.96 levels_cleared=22 from_start=22
+[colab] Downloaded '/content/backup.tgz' to 'backup.tgz.dl'
+steps=293299200 sps=2244 roll=0.83s upd=0.54s eps=851405 clear=0.145 prog=2001 ent=1.42 ev=0.96 levels_cleared=22 from_start=22
+steps=293314560 sps=2187 roll=0.80s upd=0.60s eps=851448 clear=0.130 prog=1938 ent=1.39 ev=0.97 levels_cleared=22 from_start=22
+[colab] Downloaded '/content/backup.tgz' to 'backup.tgz.dl'
+steps=294912000 sps=2081 roll=0.83s upd=0.65s eps=855087 clear=0.165 prog=2174 ent=1.34 ev=0.95 levels_cleared=22 from_start=22
+steps=294927360 sps=2126 roll=0.83s upd=0.61s eps=855126 clear=0.150 prog=2124 ent=1.49 ev=0.87 levels_cleared=22 from_start=22
+[colab] Downloaded '/content/backup.tgz' to 'backup.tgz.dl'
+steps=296586240 sps=2120 roll=0.91s upd=0.54s eps=859054 clear=0.180 prog=1986 ent=1.63 ev=0.94 levels_cleared=22 from_start=22
+steps=296601600 sps=2256 roll=0.78s upd=0.59s eps=859099 clear=0.180 prog=1968 ent=1.56 ev=0.96 levels_cleared=22 from_start=22
+[colab] Downloaded '/content/backup.tgz' to 'backup.tgz.dl'
+steps=298137600 sps=1907 roll=0.92s upd=0.69s eps=862803 clear=0.120 prog=1906 ent=1.53 ev=0.93 levels_cleared=22 from_start=22
+steps=298152960 sps=1644 roll=1.26s upd=0.61s eps=862847 clear=0.110 prog=1858 ent=1.65 ev=0.92 levels_cleared=22 from_start=22
+[colab] Downloaded '/content/backup.tgz' to 'backup.tgz.dl'
+steps=299719680 sps=2189 roll=0.78s upd=0.63s eps=866389 clear=0.105 prog=1903 ent=1.53 ev=0.92 levels_cleared=22 from_start=22
+steps=299735040 sps=796 roll=0.82s upd=3.04s eps=866423 clear=0.100 prog=1883 ent=1.51 ev=0.97 levels_cleared=22 from_start=22
+[colab] Downloaded '/content/backup.tgz' to 'backup.tgz.dl'
+steps=301455360 sps=2097 roll=0.86s upd=0.61s eps=870245 clear=0.085 prog=1880 ent=1.47 ev=0.97 levels_cleared=22 from_start=22
+steps=301470720 sps=2069 roll=0.86s upd=0.63s eps=870277 clear=0.095 prog=1809 ent=1.43 ev=0.97 levels_cleared=22 from_start=22
+[colab] Downloaded '/content/backup.tgz' to 'backup.tgz.dl'
+steps=303068160 sps=2281 roll=0.73s upd=0.61s eps=873785 clear=0.110 prog=1998 ent=1.69 ev=0.97 levels_cleared=23 from_start=23
+steps=303083520 sps=2256 roll=0.79s upd=0.58s eps=873823 clear=0.120 prog=1936 ent=1.68 ev=0.96 levels_cleared=23 from_start=23
+[colab] Downloaded '/content/backup.tgz' to 'backup.tgz.dl'
+steps=304650240 sps=1968 roll=0.88s upd=0.68s eps=877334 clear=0.150 prog=1934 ent=1.62 ev=0.95 levels_cleared=23 from_start=23
+steps=304665600 sps=1967 roll=0.94s upd=0.63s eps=877365 clear=0.120 prog=1799 ent=1.54 ev=0.98 levels_cleared=23 from_start=23
+[colab] Downloaded '/content/backup.tgz' to 'backup.tgz.dl'
+steps=306278400 sps=2099 roll=0.87s upd=0.59s eps=881110 clear=0.110 prog=1810 ent=1.61 ev=0.97 levels_cleared=23 from_start=23
+steps=306293760 sps=2208 roll=0.84s upd=0.55s eps=881144 clear=0.085 prog=1753 ent=1.59 ev=0.96 levels_cleared=23 from_start=23
+[colab] Downloaded '/content/backup.tgz' to 'backup.tgz.dl'
+steps=307891200 sps=802 roll=3.20s upd=0.63s eps=884865 clear=0.120 prog=2022 ent=1.60 ev=0.93 levels_cleared=23 from_start=23
+steps=307906560 sps=2159 roll=0.81s upd=0.62s eps=884898 clear=0.135 prog=2026 ent=1.63 ev=0.97 levels_cleared=23 from_start=23
+[colab] Downloaded '/content/backup.tgz' to 'backup.tgz.dl'
+steps=309534720 sps=1983 roll=0.91s upd=0.64s eps=888778 clear=0.135 prog=2038 ent=1.52 ev=0.97 levels_cleared=23 from_start=23
+steps=309550080 sps=2171 roll=0.84s upd=0.57s eps=888808 clear=0.135 prog=2085 ent=1.51 ev=0.98 levels_cleared=23 from_start=23
+[colab] Downloaded '/content/backup.tgz' to 'backup.tgz.dl'
+steps=311116800 sps=2159 roll=0.86s upd=0.56s eps=892344 clear=0.175 prog=2041 ent=1.71 ev=0.97 levels_cleared=23 from_start=23
+steps=311132160 sps=2328 roll=0.80s upd=0.52s eps=892383 clear=0.175 prog=2013 ent=1.62 ev=0.96 levels_cleared=23 from_start=23
+[colab] Downloaded '/content/backup.tgz' to 'backup.tgz.dl'
+finishing (runner done) at 23:28:47
+-rw-r--r-- 1 root root 15877685 Dec 20 23:28 /content/res.tgz
+[colab] Downloaded '/content/res.tgz' to '/home/runner/work/_temp/work/20261220T140135Z-3857/out/res.tgz'
+[colab] Downloaded '/content/runs/eval_val.json' to '/home/runner/work/_temp/work/20261220T140135Z-3857/out/eval_val.json'
+stopping runtime at 23:29:02
+[colab] Stopping session 'cpu'...
+[colab] Session terminated.
+[colab] No active sessions found on server.
+Current balance: 116.30 compute units
+Usage rate: 0.00/hr
+Active assignments: 0
+total 15528
+drwxr-xr-x 2 runner runner     4096 Dec 20 23:29 .
+drwxr-xr-x 5 runner runner     4096 Dec 20 18:28 ..
+-rw-r--r-- 1 runner runner    10471 Dec 20 23:29 eval_val.json
+-rw-r--r-- 1 runner runner 15877685 Dec 20 23:29 res.tgz
+[proxy] exit code 0 after 18011s
