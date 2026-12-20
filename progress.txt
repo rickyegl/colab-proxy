@@ -1,0 +1,40 @@
+RUNNING
+at 06:46:52 UTC
+time,steps,updates,sps,episodes,clear_rate,life_lost_rate,mean_progress,mean_return,pg_loss,v_loss,entropy,approx_kl,explained_var,levels_cleared,levels_cleared_from_start
+1797742491,222323712,72371,9449,681797,0.15,0.835,1767.8,1622.2,-0.0077,0.0128,1.435,-0.0008,0.962,23,22
+1797742492,222326784,72372,9426,681805,0.14,0.85,1722.0,1577.2,-0.0054,0.0206,1.43,0.0003,0.929,23,22
+1797742492,222329856,72373,9539,681809,0.145,0.845,1736.6,1589.8,-0.0056,0.009,1.435,0.0,0.97,23,22
+steps=222305280 sps=9407 roll=0.20s upd=0.12s eps=681744 clear=0.130 prog=1770 ent=1.29 ev=0.96 levels_cleared=23 from_start=22
+steps=222320640 sps=9267 roll=0.21s upd=0.12s eps=681788 clear=0.135 prog=1762 ent=1.31 ev=0.92 levels_cleared=23 from_start=22
+EVAL
+{
+ "summary": {
+  "split": "val",
+  "overall": {
+   "clear_rate": 0.10416666666666666,
+   "progress": 729.7291666666666,
+   "levels": 16,
+   "episodes": 48,
+   "mean_progress_px": 729.7291666666666,
+   "levels_cleared": [
+    "L008",
+    "L11B"
+   ]
+  },
+  "levels": {
+   "smw/L004": {
+    "clear_rate": 0.0,
+    "progress": 1078.3333333333333,
+    "frames_to_clear": null,
+    "episodes": 3
+   },
+   "smw/L008": {
+    "clear_rate": 1.0,
+    "progress": 738.3333333333334,
+    "frames_to_clear": 915.0,
+    "episodes": 3
+   },
+   "smw/L00C": {
+    "clear_rate": 0.0,
+    "progress": 348.0,
+    "frame
