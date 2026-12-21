@@ -1,0 +1,97 @@
+[colab] Pruned 2 stale local session(s).
+[colab] No active sessions found on server.
+Current balance: 114.93 compute units
+Usage rate: 0.00/hr
+Active assignments: 0
+[colab] Creating session 'cmp-ppo'...
+[colab] Session READY.
+[colab] Uploaded 'mm.tgz' to '/content/xfer/mm.tgz'
+[colab] Uploaded 'setup.sh' to '/content/xfer/setup.sh'
+[colab] Uploaded 'rom/Super Mario World (USA).sfc' to '/content/xfer/smw.sfc'
+ppo cpus: 8 (AMD EPYC 7B12)
+               total        used        free      shared  buff/cache   available
+Mem:              50           1          46           0           3          49
+env ok
+343 states for 46 levels in 24 s -> /content/runs/bank_smw_train.pkl
+ppo command: python train.py --out /content/runs/smw --envs 48 --workers 8 --steps 64 --minibatches 8 --no-amp --total 1e9 --minutes 270 --ckpt-every 300 --seed 0 --state-bank /content/runs/bank_smw_train.pkl
+ppo started for 270 minutes
+steps=92160 sps=2820 roll=0.70s upd=0.39s eps=313 clear=0.025 prog=922 ent=3.19 ev=0.77 levels_cleared=3 from_start=0
+steps=107520 sps=2778 roll=0.68s upd=0.43s eps=329 clear=0.025 prog=923 ent=3.16 ev=0.89 levels_cleared=3 from_start=0
+steps=122880 sps=2868 roll=0.68s upd=0.39s eps=364 clear=0.020 prog=926 ent=3.21 ev=0.90 levels_cleared=3 from_start=0
+[colab] Creating session 'cmp-turbo'...
+[colab] Session READY.
+[colab] Uploaded 'mm.tgz' to '/content/xfer/mm.tgz'
+[colab] Uploaded 'setup.sh' to '/content/xfer/setup.sh'
+[colab] Uploaded 'rom/Super Mario World (USA).sfc' to '/content/xfer/smw.sfc'
+[colab] Uploaded 'trainer_turbo.py' to '/content/xfer/trainer.py'
+turbo cpus: 8 (Intel(R) Xeon(R) CPU @ 2.20GHz)
+               total        used        free      shared  buff/cache   available
+Mem:              50           1          46           0           3          49
+env ok
+343 states for 46 levels in 32 s -> /content/runs/bank_smw_train.pkl
+turbo command: python /content/runs/run_trainer.py --out /content/runs/smw --arch fast --workers 8 --total 1e9 --minutes 270 --ckpt-every 300 --seed 0 --state-bank /content/runs/bank_smw_train.pkl
+turbo started for 270 minutes
+steps=61440 sps=3106 roll=0.76s upd=0.23s eps=227 clear=0.030 prog=822 ent=3.38 ev=-0.01 levels_cleared=2 from_start=1
+steps=92160 sps=3368 roll=0.71s upd=0.20s eps=302 clear=0.040 prog=922 ent=3.31 ev=0.03 levels_cleared=3 from_start=1
+steps=122880 sps=3293 roll=0.73s upd=0.21s eps=355 clear=0.040 prog=847 ent=3.30 ev=0.37 levels_cleared=3 from_start=2
+Current balance: 114.92 compute units
+Usage rate: 0.52/hr
+Active assignments: 2
+cp: cannot stat 'last.pt': No such file or directory
+backup ppo failed
+cp: cannot stat 'last.pt': No such file or directory
+backup turbo failed
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_turbo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_turbo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_turbo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_turbo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_turbo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_turbo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_turbo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_turbo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_turbo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_turbo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_turbo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+backup turbo failed
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_turbo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_turbo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_turbo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_turbo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_turbo.tgz'
+-rw-r--r-- 1 root root 3937798 Dec 21 11:15 /content/res.tgz
+[colab] Downloaded '/content/res.tgz' to '/home/runner/work/_temp/work/20261221T063821Z-b949/out/res_ppo.tgz'
+[colab] Stopping session 'cmp-ppo'...
+[colab] Session terminated.
+ppo finished and stopped at 11:15:38
+-rw-r--r-- 1 root root 4622472 Dec 21 11:16 /content/res.tgz
+[colab] Downloaded '/content/res.tgz' to '/home/runner/work/_temp/work/20261221T063821Z-b949/out/res_turbo.tgz'
+[colab] Stopping session 'cmp-turbo'...
+[colab] Session terminated.
+turbo finished and stopped at 11:16:30
+total 8372
+drwxr-xr-x 2 runner runner    4096 Dec 21 11:16 .
+drwxr-xr-x 5 runner runner    4096 Dec 21 06:38 ..
+-rw-r--r-- 1 runner runner 3937798 Dec 21 11:15 res_ppo.tgz
+-rw-r--r-- 1 runner runner 4622472 Dec 21 11:16 res_turbo.tgz
+[colab] No active sessions found on server.
+Current balance: 112.54 compute units
+Usage rate: 0.00/hr
+Active assignments: 0
+[proxy] exit code 0 after 16967s
