@@ -1,0 +1,58 @@
+[colab] No active sessions found on server.
+[colab] Creating session 'cmp-ppo'...
+[colab] Session READY.
+[colab] Uploaded 'mm.tgz' to '/content/xfer/mm.tgz'
+[colab] Uploaded 'setup.sh' to '/content/xfer/setup.sh'
+[colab] Uploaded 'rom/Super Mario World (USA).sfc' to '/content/xfer/smw.sfc'
+ppo cpus: 8 (AMD EPYC 7B12)
+               total        used        free      shared  buff/cache   available
+Mem:              50           1          46           0           3          49
+env ok
+343 states for 46 levels in 26 s -> /content/runs/bank_smw_train.pkl
+ppo started for 270 minutes
+steps=76800 sps=2739 roll=0.69s upd=0.43s eps=318 clear=0.040 prog=920 ent=3.11 ev=0.78 levels_cleared=3 from_start=2
+steps=92160 sps=2502 roll=0.73s upd=0.49s eps=333 clear=0.035 prog=888 ent=3.20 ev=0.88 levels_cleared=3 from_start=2
+steps=107520 sps=2367 roll=0.86s upd=0.44s eps=356 clear=0.040 prog=883 ent=3.28 ev=0.86 levels_cleared=3 from_start=2
+[colab] Creating session 'cmp-fawr'...
+[colab] Session READY.
+[colab] Uploaded 'mm.tgz' to '/content/xfer/mm.tgz'
+[colab] Uploaded 'setup.sh' to '/content/xfer/setup.sh'
+[colab] Uploaded 'rom/Super Mario World (USA).sfc' to '/content/xfer/smw.sfc'
+[colab] Uploaded 'train_fawr.py' to '/content/xfer/train_fawr.py'
+fawr cpus: 8 (AMD EPYC 7B12)
+               total        used        free      shared  buff/cache   available
+Mem:              50           1          46           0           3          49
+env ok
+fawr started for 270 minutes
+upd=45 on_steps=25920 tot_steps=74924 sps=2118 roll=0.01s upd_t=0.63s eps=112 clean_clear=0.021 clean_prog=433 elite=4090 pref=352 fs_wins=187 ent=2.35 cleared_any=1 cleared_clean=1
+upd=50 on_steps=28800 tot_steps=80735 sps=1961 roll=0.01s upd_t=1.00s eps=121 clean_clear=0.019 clean_prog=432 elite=4340 pref=377 fs_wins=200 ent=2.31 cleared_any=1 cleared_clean=1
+upd=55 on_steps=31680 tot_steps=86235 sps=1208 roll=0.01s upd_t=0.70s eps=134 clean_clear=0.017 clean_prog=417 elite=4740 pref=395 fs_wins=210 ent=2.22 cleared_any=2 cleared_clean=1
+Current balance: 116.30 compute units
+Usage rate: 0.52/hr
+Active assignments: 2
+cp: cannot stat 'last.pt': No such file or directory
+backup ppo failed
+cp: cannot stat 'last.pt': No such file or directory
+backup fawr failed
+remote: 
+remote: Create a pull request for 'progress/smw-cmp' on GitHub by visiting:        
+remote:      https://github.com/rickyegl/colab-proxy/pull/new/progress/smw-cmp        
+remote: 
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_fawr.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_fawr.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_fawr.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_fawr.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_fawr.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_fawr.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_fawr.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_fawr.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_ppo.tgz'
+[colab] Downloaded '/content/backup.tgz' to 'backup_fawr.tgz'

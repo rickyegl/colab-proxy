@@ -1,1 +1,30 @@
-{}
+{
+  "cmp-ppo": {
+    "name": "cmp-ppo",
+    "token": "",
+    "url": "https://8080-m-hm-usc1f0-1xjbx08a031bl-f.us-central1.prod.r.colab.dev",
+    "endpoint": "m-hm-usc1f0-1xjbx08a031bl",
+    "token_expires_at": null,
+    "variant": "DEFAULT",
+    "accelerator": "NONE",
+    "machine_shape": "HIGH_RAM",
+    "kernel_id": null,
+    "session_id": null,
+    "last_execution": null,
+    "running": null
+  },
+  "cmp-fawr": {
+    "name": "cmp-fawr",
+    "token": "",
+    "url": "https://8080-m-hm-euw4b0-2jjne4q75yj03-b.europe-west4.prod.r.colab.dev",
+    "endpoint": "m-hm-euw4b0-2jjne4q75yj03",
+    "token_expires_at": null,
+    "variant": "DEFAULT",
+    "accelerator": "NONE",
+    "machine_shape": "HIGH_RAM",
+    "kernel_id": null,
+    "session_id": null,
+    "last_execution": null,
+    "running": null
+  }
+}
