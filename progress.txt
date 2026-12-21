@@ -1,0 +1,42 @@
+ALL_DONE
+== ppo at 11:15:00 UTC
+steps=31411200 sps=1975 roll=1.02s upd=0.54s eps=119160 clear=0.075 prog=1336 ent=1.15 ev=0.88 levels_cleared=16 from_start=11
+training exited 0 at 11:10:20
+{
+ "summary": {
+  "split": "val",
+  "overall": {
+   "clear_rate": 0.08333333333333333,
+   "progress": 610.6458333333333,
+   "levels": 16,
+   "episodes": 48,
+   "mean_progress_px": 610.6458333333334,
+   "levels_cleared": [
+    "L008",
+    "L11B"
+   ]
+  },
+  "levels": {
+   "smw/L004": {
+    "clear_ratALL_DONE
+== turbo at 11:15:40 UTC
+steps=40734720 sps=3262 roll=0.74s upd=0.20s eps=172376 clear=0.135 prog=1600 ent=1.50 ev=0.95 levels_cleared=22 from_start=14
+training exited 0 at 11:12:59
+{
+ "summary": {
+  "split": "val",
+  "overall": {
+   "clear_rate": 0.10416666666666666,
+   "progress": 775.5416666666667,
+   "levels": 16,
+   "episodes": 48,
+   "mean_progress_px": 775.5416666666666,
+   "levels_cleared": [
+    "L008",
+    "L015",
+    "L11B"
+   ]
+  },
+  "levels": {
+   "smw/L004": {
+  
