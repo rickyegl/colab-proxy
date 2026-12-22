@@ -1,0 +1,42 @@
+FINISHED (runner done)
+ALL_DONE
+at 02:05:00 UTC
+time,steps,updates,sps,episodes,clear_rate,life_lost_rate,mean_progress,mean_return,pg_loss,v_loss,entropy,approx_kl,explained_var,levels_cleared,levels_cleared_from_start
+1797905080,354991104,115557,2959,1010925,0.16,0.795,1921.2,1321.5,0.0008,0.7621,0.834,0.0003,0.966,25,22
+1797905082,354994176,115558,2283,1010936,0.145,0.81,1881.3,1380.0,0.0007,0.7999,0.871,0.0005,0.938,25,22
+1797905083,354997248,115559,2757,1010942,0.145,0.815,1913.7,1404.8,0.0001,0.8455,0.863,0.0004,0.909,25,22
+steps=354969600 sps=2465 roll=0.97s upd=0.28s eps=1010884 clear=0.170 prog=1940 ent=0.83 ev=0.94 levels_cleared=25 from_start=22
+training exited 0 at 02:04:44
+EVAL
+{
+ "summary": {
+  "split": "val",
+  "overall": {
+   "clear_rate": 0.125,
+   "progress": 800.6875,
+   "levels": 16,
+   "episodes": 48,
+   "mean_progress_px": 800.6875,
+   "levels_cleared": [
+    "L008",
+    "L015",
+    "L11B"
+   ]
+  },
+  "levels": {
+   "smw/L004": {
+    "clear_rate": 0.0,
+    "progress": 1264.6666666666667,
+    "frames_to_clear": null,
+    "episodes": 3
+   },
+   "smw/L008": {
+    "clear_rate": 1.0,
+    "progress": 736.0,
+    "frames_to_clear": 2676.0,
+    "episodes": 3
+   },
+   "smw/L00C": {
+    "clear_rate": 0.0,
+    "progress": 343.6666666666667,
+    "frames_to_clear": null,
