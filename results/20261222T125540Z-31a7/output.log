@@ -1,0 +1,18 @@
+{"teach": true, "min": 0.44, "it": 1, "games": 408, "positions": 103035, "new": 103035, "play": 15.3, "upd": 10.8, "pl": 1.4387, "vl": 0.5559, "bl": 1.0888, "lr": 0.001}
+{"teach": true, "min": 0.81, "it": 2, "games": 822, "positions": 205065, "new": 102030, "play": 15.2, "upd": 7.4, "pl": 1.3979, "vl": 0.5142, "bl": 0.9704, "lr": 0.000976764405992296}
+make: 'build/libroot.so' is up to date.
+6325 bash -c cd /content 2>/dev/null; cd /content/root; pkill -f 'cloud/[er][xl][i.][ts]'; pkill -f 'rootbot.train_[er]'; sleep 2; make -s build/libro
+6390 bash cloud/round1.sh /content/runs/r1 1
+6395 python3 -u -m rootbot.train_exit --out /content/runs/r1/teacher --teach 1 --seed 1 --H 128 --L 0 --lr 1e-3 --lr-end 2e-4 --reuse 4 --buffer 15000
+ 12:57:38 up 26 min,  0 user,  load average: 7.31, 7.69, 5.58
+{"teach": true, "min": 0.47, "it": 1, "games": 677, "positions": 164926, "new": 164926, "play": 15.2, "upd": 13.2, "pl": 1.4229, "vl": 0.5507, "bl": 1.0468, "lr": 0.001}
+{"teach": true, "min": 0.92, "it": 2, "games": 1346, "positions": 328639, "new": 163713, "play": 15.2, "upd": 11.8, "pl": 1.3916, "vl": 0.5104, "bl": 0.9545, "lr": 0.000974741621653239}
+make: 'build/libroot.so' is up to date.
+4461 bash -c cd /content 2>/dev/null; cd /content/root; pkill -f 'cloud/[er][xl][i.][ts]'; pkill -f 'rootbot.train_[er]'; sleep 2; make -s build/libro
+4510 bash cloud/round1.sh /content/runs/r1 2
+4515 python3 -u -m rootbot.train_exit --out /content/runs/r1/teacher --teach 1 --seed 2 --H 128 --L 0 --lr 1e-3 --lr-end 2e-4 --reuse 4 --buffer 15000
+ 12:57:22 up 19 min,  0 user,  load average: 7.97, 7.62, 4.94
+Current balance: 111.11 compute units
+Usage rate: 0.52/hr
+Active assignments: 2
+[proxy] exit code 0 after 93s
