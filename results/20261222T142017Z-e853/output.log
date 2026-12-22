@@ -1,0 +1,5 @@
+[root-cpu1] m-hm-ase1a0-2ppq9qyn9b9by | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[root-cpu2] m-hm-ass1b0-r58nlai3iuek | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[colab] Creating session 'root-speed'...
+[colab] Allocation refused (precondition failed). This can mean too many active sessions, or a temporary usage or capacity limit for the requested runtime. Run `colab stop` to free up a session, wait and retry, or try a different accelerator.
+[proxy] exit code 4 after 2s
