@@ -1,0 +1,51 @@
+checked 2026-12-22T21:56:02Z
+Current balance: 107.31 compute units
+Usage rate: 0.26/hr
+Active assignments: 1
+{"name": "league same settings 1/25 time 2 | no search | original 6", "algo": "league", "share": 0.4379, "se": 0.0044}
+{"name": "league tuned settings 1/25 time 2 | no search | original 6", "algo": "league", "share": 0.4751, "se": 0.0044}
+{"name": "league equal samples 3 | no search | original 6", "algo": "league", "share": 0.3761, "se": 0.0044}
+{"name": "league same settings 1/25 time 3 | no search | original 6", "algo": "league", "share": 0.3717, "se": 0.0043}
+{"name": "league tuned settings 1/25 time 3 | no search | original 6", "algo": "league", "share": 0.5669, "se": 0.0043}
+{"name": "league equal samples 4 | no search | original 6", "algo": "league", "share": 0.4298, "se": 0.0042}
+{"name": "league same settings 1/25 time 4 | no search | original 6", "algo": "league", "share": 0.4704, "se": 0.0044}
+{"name": "league tuned settings 1/25 time 4 | no search | original 6", "algo": "league", "share": 0.4662, "se": 0.0045}
+{"name": "league equal samples 5 | no search | original 6", "algo": "league", "share": 0.4284, "se": 0.0043}
+{"name": "league same settings 1/25 time 5 | no search | original 6", "algo": "league", "share": 0.3928, "se": 0.0043}
+{"name": "league tuned settings 1/25 time 5 | no search | original 6", "algo": "league", "share": 0.4821, "se": 0.0046}
+{"name": "league equal samples 6 | no search | original 1", "algo": "league", "share": 0.5494, "se": 0.0042}
+{"name": "league equal samples 6 | no search | original 2", "algo": "league", "share": 0.4564, "se": 0.0044}
+{"name": "league equal samples 6 | no search | original 3", "algo": "league", "share": 0.5494, "se": 0.0041}
+{"name": "league equal samples 6 | no search | original 4", "algo": "league", "share": 0.4508, "se": 0.0042}
+{"name": "league equal samples 6 | no search | original 5", "algo": "league", "share": 0.5252, "se": 0.0042}
+{"name": "league equal samples 6 | no search | original 6", "algo": "league", "share": 0.4152, "se": 0.0046}
+{"name": "league same settings 1/25 time 6 | no search | original 1", "algo": "league", "share": 0.4889, "se": 0.0044}
+{"name": "league same settings 1/25 time 6 | no search | original 2", "algo": "league", "share": 0.419, "se": 0.0045}
+{"name": "league same settings 1/25 time 6 | no search | original 3", "algo": "league", "share": 0.4462, "se": 0.0044}
+{"name": "league same settings 1/25 time 6 | no search | original 4", "algo": "league", "share": 0.4369, "se": 0.0046}
+{"name": "league same settings 1/25 time 6 | no search | original 5", "algo": "league", "share": 0.4507, "se": 0.0045}
+{"name": "league same settings 1/25 time 6 | no search | original 6", "algo": "league", "share": 0.4678, "se": 0.0045}
+{"name": "league tuned settings 1/25 time 6 | no search | original 1", "algo": "league", "share": 0.619, "se": 0.004}
+{"name": "league tuned settings 1/25 time 6 | no search | original 2", "algo": "league", "share": 0.5318, "se": 0.0043}
+{"name": "league tuned settings 1/25 time 6 | no search | original 3", "algo": "league", "share": 0.5427, "se": 0.0042}
+{"name": "league tuned settings 1/25 time 6 | no search | original 4", "algo": "league", "share": 0.533, "se": 0.0045}
+{"name": "league tuned settings 1/25 time 6 | no search | original 5", "algo": "league", "share": 0.5232, "se": 0.0043}
+{"name": "league tuned settings 1/25 time 6 | no search | original 6", "algo": "league", "share": 0.4973, "se": 0.0043}
+{"name": "league original 1 | no search | original 6", "algo": "league", "share": 0.3568, "se": 0.0042}
+{"name": "league original 2 | no search | original 6", "algo": "league", "share": 0.5044, "se": 0.0046}
+{"name": "league original 3 | no search | original 6", "algo": "league", "share": 0.3542, "se": 0.0043}
+{"name": "league original 4 | no search | original 6", "algo": "league", "share": 0.5016, "se": 0.0045}
+{"name": "league original 5 | no search | original 6", "algo": "league", "share": 0.4023, "se": 0.0044}
+{"name": "league original 6 | no search | original 1", "algo": "league", "share": 0.6486, "se": 0.0041}
+{"name": "league original 6 | no search | original 2", "algo": "league", "share": 0.5026, "se": 0.0046}
+{"name": "league original 6 | no search | original 3", "algo": "league", "share": 0.645, "se": 0.0043}
+{"name": "league original 6 | no search | original 4", "algo": "league", "share": 0.4946, "se": 0.0044}
+{"name": "league original 6 | no search | original 5", "algo": "league", "share": 0.5999, "se": 0.0043}
+{"name": "league original 6 | no search | original 6", "algo": "league", "share": 0.4994, "se": 0.004}
+{"name": "league original 6 | no search | original 4", "algo": "league", "share": 0.4946, "se": 0.0044}
+{"name": "league original 6 | no search | original 5", "algo": "league", "share": 0.5999, "se": 0.0043}
+{"name": "league original 6 | no search | original 6", "algo": "league", "share": 0.4994, "se": 0.004}
+ 21:56:02 up  4:54,  0 user,  load average: 0.17, 1.93, 5.09
+stopping (done)
+[colab] Stopping session 'root-speed'...
+[colab] Session terminated.
