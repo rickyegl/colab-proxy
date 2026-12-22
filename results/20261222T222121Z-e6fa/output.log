@@ -1,0 +1,25 @@
+[colab] No active sessions found on server.
+[colab] Creating session 'root-long1'...
+[colab] Session READY.
+8
+Mem:              50           1          47           0           2          49
+model name	: AMD EPYC 7B12
+make: 'build/libroot.so' is up to date.
+{"min": 0.25, "it": 393, "steps": 12877824, "games": 55538, "sps": 858491, "play": 0.31, "win": [0.14, 0.17, 0.45, 0.3], "pl": -0.0111, "vl": 0.4615, "bl": 0.9083, "ent": 0.5518, "kl": 0.0014, "lr": 0.0009850346601009369
+{"min": 0.5, "it": 782, "steps": 25624576, "games": 112167, "sps": 853898, "play": 0.31, "win": [0.13, 0.33, 0.36, 0.3], "pl": -0.0104, "vl": 0.4711, "bl": 0.9385, "ent": 0.5576, "kl": 0.0009, "lr": 0.0009700269765853882
+ 22:22:58 up 8 min,  0 user,  load average: 3.88, 1.16, 0.45
+[colab] Creating session 'root-long2'...
+[colab] Session READY.
+8
+Mem:              50           1          47           0           2          49
+model name	: AMD EPYC 7B12
+make: 'build/libroot.so' is up to date.
+{"min": 0.25, "it": 343, "steps": 11239424, "games": 48121, "sps": 748113, "play": 0.29, "win": [0.1, 0.2, 0.62, 0.35], "pl": -0.0129, "vl": 0.4698, "bl": 0.96, "ent": 0.6805, "kl": 0.0012, "lr": 0.000985013164997101, "v
+{"min": 0.5, "it": 694, "steps": 22740992, "games": 98513, "sps": 757189, "play": 0.29, "win": [0.11, 0.35, 0.42, 0.39], "pl": -0.01, "vl": 0.4845, "bl": 0.9414, "ent": 0.5629, "kl": 0.0016, "lr": 0.0009700866115093231, 
+ 22:24:09 up 5 min,  0 user,  load average: 4.72, 1.49, 0.56
+Current balance: 107.29 compute units
+Usage rate: 0.52/hr
+Active assignments: 2
+[root-long1] m-hm-euw4c0-3w0mhmipem8yu | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[root-long2] m-hm-use4b0-1hw61z6k2qxrk | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[proxy] exit code 0 after 145s
