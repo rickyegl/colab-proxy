@@ -1,0 +1,21 @@
+[root-cpu1] m-hm-ase1a0-2ppq9qyn9b9by | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[colab] Creating session 'root-cpu2'...
+[colab] Session READY.
+8
+Mem:              50           1          47           0           2          49
+model name	: AMD EPYC 7B12
+2.14.1+cpu
+wins M 0.175 E 0.282 A 0.466 V 0.185 none 0.048
+never seen decisions:
+never used actions: 44 45 54 55 65 66 75 76 161 162 163 164 165 289 404 408
+==> /content/runs/root-cpu2/run.txt <==
+{"teach": true, "min": 0.63, "it": 1, "games": 661, "positions": 164153, "new": 164153, "play": 15.3, "upd": 22.2, "pl": 1.413, "vl": 0.5179, "bl": 1.0091, "lr": 0.001}
+{"teach": true, "min": 1.23, "it": 2, "games": 1333, "positions": 329256, "new": 165103, "play": 15.3, "upd": 21.2, "pl": 1.3753, "vl": 0.4965, "bl": 0.9213, "lr": 0.000991660904619429}
+
+==> /content/runs/job.txt <==
+make: 'build/libroot.so' is up to date.
+Mem:              50           3          45           0           2          47
+Current balance: 111.24 compute units
+Usage rate: 0.52/hr
+Active assignments: 2
+[proxy] exit code 0 after 133s
