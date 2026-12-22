@@ -1,0 +1,26 @@
+[root-cpu1] m-hm-ase1a0-2ppq9qyn9b9by | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[colab] Creating session 'root-speed'...
+[colab] Session READY.
+8
+Mem:              50           1          47           0           2          49
+model name	: AMD EPYC 7B12
+1558830 positions, 0 wrong inputs, 56 estimates rounded one step apart, estimate within 6.0e-07
+ok league starts again from its checkpoint
+ok ppo H=64 L=0: after 16 optimiser steps the two differ by 0.001% of the distance moved
+ok ppo H=64 L=2: after 16 optimiser steps the two differ by 0.086% of the distance moved
+ok league H=64 L=0: after 16 optimiser steps the two differ by 0.001% of the distance moved
+ok league H=64 L=2: after 16 optimiser steps the two differ by 0.378% of the distance moved
+ok mirror H=64 L=0: after 16 optimiser steps the two differ by 0.001% of the distance moved
+ok mirror H=64 L=2: after 16 optimiser steps the two differ by 0.001% of the distance moved
+ok teacher H=64 L=0: after 8 optimiser steps the two differ by 0.000% of the distance moved
+ok expert iteration H=64 L=0: after 8 optimiser steps the two differ by 0.001% of the distance moved
+ok teacher H=64 L=2: after 8 optimiser steps the two differ by 0.000% of the distance moved
+ok expert iteration H=64 L=2: after 8 optimiser steps the two differ by 0.037% of the distance moved
+ppo original 1
+ 17:09:41 up 8 min,  0 user,  load average: 4.69, 1.48, 0.58
+[root-cpu1] m-hm-ase1a0-2ppq9qyn9b9by | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[root-speed] m-hm-usc1c0-2h1hy5wnjec4r | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+Current balance: 109.64 compute units
+Usage rate: 0.52/hr
+Active assignments: 2
+[proxy] exit code 0 after 111s

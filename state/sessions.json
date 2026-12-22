@@ -12,5 +12,19 @@
     "session_id": null,
     "last_execution": null,
     "running": null
+  },
+  "root-speed": {
+    "name": "root-speed",
+    "token": "",
+    "url": "https://8080-m-hm-usc1c0-2h1hy5wnjec4r-c.us-central1.prod.r.colab.dev",
+    "endpoint": "m-hm-usc1c0-2h1hy5wnjec4r",
+    "token_expires_at": null,
+    "variant": "DEFAULT",
+    "accelerator": "NONE",
+    "machine_shape": "HIGH_RAM",
+    "kernel_id": null,
+    "session_id": null,
+    "last_execution": null,
+    "running": null
   }
 }
