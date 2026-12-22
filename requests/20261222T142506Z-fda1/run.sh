@@ -1,0 +1,1 @@
+for i in 1 2; do echo "=== $i"; colab ssh -s root-cpu$i -- 'cd /content/runs; du -sh r1 r2; find r1 \( -name "*.pt" -o -name "*.bin" \) -size +1k -printf "%TH:%TM %s %p\n" | sort -k3; echo; tail -n 3 r2/run.txt; pgrep -af "python3 -u|round1.sh" | cut -c1-140; date' </dev/null; done
