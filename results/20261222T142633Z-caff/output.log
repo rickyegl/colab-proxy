@@ -1,0 +1,36 @@
+fatal: not a git repository (or any of the parent directories): .git
+32
+-rw-r--r-- 1 runner runner 45636336 Dec 22 14:27 /tmp/tmp.MeiQYHJ1Z8/seed1.tgz
+35
+-rw-r--r-- 1 runner runner 55846471 Dec 22 14:27 /tmp/tmp.MeiQYHJ1Z8/seed2.tgz
+r2/
+r2/exam.txt
+r2/teacher/
+r2/teacher/last.pt
+r2/teacher/log.jsonl
+r2/teacher/buffer.npz
+r2/teacher/net.bin
+r2/run.txt
+r2/ppo/
+r2/ppo/log.jsonl
+r2/nets/
+r2/nets/teacher.bin
+exam.txt
+nets
+ppo
+run.txt
+teacher
+./run.sh: line 8: /home/runner/work/_temp/work/20261222T142633Z-caff/in/chain.sh: No such file or directory
+29005 bash -c cd /content 2>/dev/null; setsid nohup bash /content/chain.sh > /content/runs/job2.txt 2>&1 < /dev/null & sleep 2; pgrep -af chain.sh; tail -n 2 /content/runs/r2/exam.txt | cut -c1-200
+14:25:39 teacher 0 min | search vs hand-written search: tree:/content/runs/r2/nets/teacher.bin:400:0.3:1:1 vs 3x mcts:400: 43.8% +/- 2.8 (even is 25%), by faction [0.38, 0.3, 0.58, 0.5], ms [2.18 0.68
+14:26:09 teacher 0 min | no search vs teacher with search: policy:/content/runs/r2/nets/teacher.bin:0.3 vs 3x tree:/content/runs/r2/nets/teacher.bin:200:0.3:1:1: 4.0% +/- 1.0 (even is 25%), by faction
+fatal: not a git repository (or any of the parent directories): .git
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File seed2.tgz is 53.26 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+remote: 
+remote: Create a pull request for 'progress/root-r1' on GitHub by visiting:        
+remote:      https://github.com/rickyegl/colab-proxy/pull/new/progress/root-r1        
+remote: 
+pushed 3601f1bcaf17e9088567c997416b2ecdb0b6fc75
+[proxy] exit code 0 after 57s
