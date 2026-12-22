@@ -1,0 +1,6 @@
+[root-cpu1] m-hm-ase1a0-2ppq9qyn9b9by | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[root-cpu2] m-hm-ass1b0-r58nlai3iuek | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+Current balance: 110.38 compute units
+Usage rate: 0.52/hr
+Active assignments: 2
+[proxy] exit code 0 after 1s
