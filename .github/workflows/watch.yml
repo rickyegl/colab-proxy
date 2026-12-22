@@ -1,44 +1,51 @@
 name: watch
 
-# Looks after long jobs on Colab without holding a runner open: every 20 minutes
-# it checks each runtime listed in watch/, publishes its progress and a backup to
-# the branch progress/<session>, and stops the runtime once its job is done or its
-# time is up. It runs only on this schedule and by hand, never for pull requests.
+# Looks after long jobs on Colab: every 15 minutes it checks each runtime listed
+# in watch/, publishes its progress and a backup to the branch
+# progress/<session>, and stops the runtime once its job is done or its time is
+# up. It starts when a file in watch/ changes, keeps going for about five hours,
+# and then starts its own successor, because GitHub's schedule proved unreliable.
+# It ends by itself when none of the listed runtimes is running.
 
 on:
+  push:
+    branches: [main]
+    paths: ["watch/**", "bin/watch.sh", ".github/workflows/watch.yml"]
   schedule:
-    - cron: "7,27,47 * * * *"
+    - cron: "17 */2 * * *"
   workflow_dispatch: {}
 
 concurrency:
   group: colab-watch
-  cancel-in-progress: false
+  cancel-in-progress: ${{ github.event_name == 'push' }}
 
 permissions:
   contents: write
+  actions: write  # to start its successor
 
 jobs:
   watch:
     runs-on: ubuntu-24.04
-    timeout-minutes: 18
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
-      - name: Anything to watch?
-        id: any
-        run: ls watch/*.conf >/dev/null 2>&1 && echo "yes=1" >> "$GITHUB_OUTPUT" || echo "nothing to watch"
       - uses: actions/cache@v4
-        if: steps.any.outputs.yes
         with:
           path: ~/colab-venv
           key: colab-venv-${{ runner.os }}-${{ hashFiles('bin/install.sh') }}
       - name: Install Colab CLI
-        if: steps.any.outputs.yes
         run: bin/install.sh
       - name: Sign in from secret
-        if: steps.any.outputs.yes
         env:
           COLAB_CLI_TOKEN: ${{ secrets.COLAB_CLI_TOKEN }}
         run: bin/restore-auth.sh
       - name: Check the runtimes
-        if: steps.any.outputs.yes
+        env:
+          LOOP_MIN: 300
+          EVERY: 900
         run: bin/watch.sh
+      - name: Start the next watcher
+        if: ${{ always() && !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: test -f "$RUNNER_TEMP/watch-over" || gh workflow run watch.yml --repo "$GITHUB_REPOSITORY" --ref main

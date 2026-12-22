@@ -169,7 +169,7 @@ client/colabx -s other -t 60 get /content/big ./back   # another session, 60 min
 | `bin/restore-auth.sh` | secret → runner keyring, with masking |
 | `bin/process.sh` | runs pending requests, pushes results to `outbox` |
 | `bin/finish.sh` | marks requests a cut-off job didn't finish |
-| `.github/workflows/watch.yml`, `bin/watch.sh`, `watch/*.conf` | every 20 minutes: publish the progress of the long jobs listed in `watch/` to `progress/<session>`, back them up, stop a runtime when its job is done or its time is up. Remove a session's file to stop watching it |
+| `.github/workflows/watch.yml`, `bin/watch.sh`, `watch/*.conf` | every 15 minutes: publish the progress of the long jobs listed in `watch/` to `progress/<session>`, back them up, stop a runtime when its job is done or its time is up. Remove a session's file to stop watching it |
 | `bin/redact.py` | strips tokens from output and files |
 | `bin/state.py` | carries named sessions between runs, without tokens |
 | `bin/export-token.sh` | on your computer: sign-in → `gh secret set` |
