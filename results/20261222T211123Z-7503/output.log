@@ -1,0 +1,5 @@
+{"name": "exit original 3 | no search | original 3", "algo": "exit", "share": 0.5003, "se": 0.0046}
+{"name": "exit original 3 | search | original 3", "algo": "exit", "share": 0.5075, "se": 0.01}
+456 out/results.jsonl
+67025 /usr/bin/python3 -m rootbot.train_rl --algo league --out /content/speed/out/league original 4 --init /content/speed/teach/2.pt --seed 
+[proxy] exit code 0 after 9s
