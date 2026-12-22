@@ -1,0 +1,4 @@
+{"name": "exit tuned settings 1/50 time 1 run", "algo": "exit", "seed": 1, "samples": 94808.0, "trained_minutes": 0.2, "wall": 15.9}
+{"name": "exit same settings 1/25 time 1 run", "algo": "exit", "seed": 1, "samples": 216818.0, "trained_minutes": 0.4, "wall": 28.3}
+{"name": "exit tuned settings 1/25 time 1 run", "algo": "exit", "seed": 1, "samples": 212771.0, "trained_minutes": 0.4, "wall": 27.2}
+[proxy] exit code 255 after 5s
