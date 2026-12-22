@@ -1,0 +1,35 @@
+{"teach": true, "min": 5.94, "it": 10, "games": 6590, "positions": 1635148, "new": 163159, "play": 15.3, "upd": 18.8, "pl": 1.3636, "vl": 0.504, "bl": 0.9441, "lr": 0.0009283431609471639}
+{"teach": true, "min": 8.39, "it": 14, "games": 9239, "positions": 2292169, "new": 164768, "play": 15.3, "upd": 21.6, "pl": 1.3453, "vl": 0.496, "bl": 0.9111, "lr": 0.0006889973813692729}
+{"teach": true, "min": 9.0, "it": 15, "games": 9898, "positions": 2458111, "new": 165942, "play": 15.3, "upd": 21.2, "pl": 1.3468, "vl": 0.4966, "bl": 0.9181, "lr": 0.0006643645513852437}
+{"teach": true, "min": 9.61, "it": 16, "games": 10571, "positions": 2622907, "new": 164796, "play": 15.2, "upd": 21.7, "pl": 1.3484, "vl": 0.4977, "bl": 0.924, "lr": 0.0006400409669876099}
+make: 'build/libroot.so' is up to date.
+2715 bash -c cd /content 2>/dev/null; cd /content/root; pkill -f 'cloud/[e]xit.sh'; pkill -f 'rootbot.train_[e]xit'; sleep 2; make -s build/libroot.so; tail -n 1 /content/runs/root-cpu2/run.txt; (setsid nohup bash cloud/rl.sh /content/runs/root-cpu2 256 1 "ppo league mirror" 20 480 60 > /content/runs/job.txt 2>&1 < /dev/null &) ; sleep 240; tail -n 3 /content/runs/root-cpu2/run.txt; cat /content/runs/job.txt; pgrep -af rootbot; uptime
+2771 python3 -u -m rootbot.train_exit --out /content/runs/root-cpu2/teacher --teach 1 --H 256 --L 1 --lr 1e-3 --lr-end 2e-4 --reuse 4 --buffer 1500000 --minutes 20 --total-minutes 20
+ 12:53:42 up 15 min,  0 user,  load average: 8.10, 7.13, 4.08
+[root-cpu1] m-hm-ase1a0-2ppq9qyn9b9by | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[root-cpu2] m-hm-ass1b0-r58nlai3iuek | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+root-cpu1: could not refresh backup.tgz
+root-cpu1: could not refresh big.tgz
+remote: 
+remote: Create a pull request for 'progress/root-cpu1' on GitHub by visiting:        
+remote:      https://github.com/rickyegl/colab-proxy/pull/new/progress/root-cpu1        
+remote: 
+{"teach": true, "min": 12.69, "it": 30, "games": 12349, "positions": 3061126, "new": 101367, "play": 15.3, "upd": 10.1, "pl": 1.3756, "vl": 0.525, "bl": 0.9706, "lr": 0.0007547196270624797}
+{"teach": true, "min": 13.08, "it": 31, "games": 12762, "positions": 3163986, "new": 102860, "play": 15.3, "upd": 8.0, "pl": 1.3742, "vl": 0.5261, "bl": 0.9691, "lr": 0.0007462684660752614}
+{"teach": true, "min": 13.48, "it": 32, "games": 13176, "positions": 3265924, "new": 101938, "play": 15.4, "upd": 9.1, "pl": 1.3726, "vl": 0.5264, "bl": 0.9692, "lr": 0.0007384910873572032}
+make: 'build/libroot.so' is up to date.
+ 12:53:48 up 22 min,  0 user,  load average: 8.01, 7.72, 4.95
+Mem:              50           5          43           0           3          45
+root-cpu2: could not refresh backup.tgz
+root-cpu2: could not refresh big.tgz
+remote: 
+remote: Create a pull request for 'progress/root-cpu2' on GitHub by visiting:        
+remote:      https://github.com/rickyegl/colab-proxy/pull/new/progress/root-cpu2        
+remote: 
+{"teach": true, "min": 9.0, "it": 15, "games": 9898, "positions": 2458111, "new": 165942, "play": 15.3, "upd": 21.2, "pl": 1.3468, "vl": 0.4966, "bl": 0.9181, "lr": 0.0006643645513852437}
+{"teach": true, "min": 9.61, "it": 16, "games": 10571, "positions": 2622907, "new": 164796, "play": 15.2, "upd": 21.7, "pl": 1.3484, "vl": 0.4977, "bl": 0.924, "lr": 0.0006400409669876099}
+{"teach": true, "min": 10.21, "it": 17, "games": 11222, "positions": 2786586, "new": 163679, "play": 15.3, "upd": 20.2, "pl": 1.3484, "vl": 0.4984, "bl": 0.9295, "lr": 0.0006154047929445903}
+make: 'build/libroot.so' is up to date.
+ 12:54:05 up 16 min,  0 user,  load average: 8.14, 7.21, 4.17
+Mem:              50           4          43           0           3          46
+[proxy] exit code 0 after 292s
