@@ -24,7 +24,7 @@ for conf in watch/*.conf; do
   { echo "checked $(date -u +%FT%TZ)"; echo "$usage"; if [ $ok = 1 ]; then cat "$d/status.new"; else echo "the runtime did not answer"; fi; } > "$d/progress.txt"; rm -f "$d/status.new"
   [ $ok = 1 ] && rs "test -f $DONE" && why="done"
   [ "$STOP_AT" -gt 0 ] && [ "$now" -ge "$STOP_AT" ] && why="${why:-time is up}"
-  grab() { T=600 rs "tar -czf - $1 2>/dev/null; true" > "$2.new" && [ -s "$2.new" ] && tar -tzf "$2.new" >/dev/null 2>&1 && [ "$(stat -c %s "$2.new")" -lt 95000000 ] && mv "$2.new" "$2" || { rm -f "$2.new"; echo "$S: could not refresh $(basename "$2")"; }; }
+  grab() { T=600 rs "tar -czf - $1 2>/dev/null; true" > "$2.new" && [ -s "$2.new" ] && tar -tzf "$2.new" >/dev/null 2>&1 && [ "$(stat -c %s "$2.new")" -lt 95000000 ] && mv "$2.new" "$2" || { rm -f "$2.new"; echo "$S: could not refresh $(basename "$2")"; return 1; }; }
   if [ $ok = 1 ]; then
     [ -n "$BACKUP" ] && grab "$BACKUP" "$d/backup.tgz"
     last="$(cat "$d/big.at" 2>/dev/null || echo 0)"
