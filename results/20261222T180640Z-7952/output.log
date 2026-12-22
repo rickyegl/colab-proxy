@@ -1,0 +1,7 @@
+16837 bash -c cd /content 2>/dev/null; pgrep -af speed | cut -c1-80; cat > /cont
+ok expert iteration H=64 L=2: after 8 optimiser steps the two differ by 0.001% of the distance moved
+  30 out/results.before
+  25 out/results.jsonl
+  55 total
+17007 /usr/bin/python3 -m rootbot.fast_rl --algo league --out /content/speed/out/league tuned settings 1/50 time 1 --init /content/speed/tea
+[proxy] exit code 0 after 27s
