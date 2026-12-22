@@ -1,0 +1,15 @@
+[root-cpu1] m-hm-ase1a0-2ppq9qyn9b9by | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[root-cpu2] m-hm-ass1b0-r58nlai3iuek | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+
+{"teach": true, "min": 9.93, "it": 24, "games": 9903, "positions": 2461205, "new": 102791, "play": 15.2, "upd": 10.0, "pl": 1.3759, "vl": 0.5273, "bl": 0.9687, "lr": 0.0004927720413208008}
+{"teach": true, "min": 10.35, "it": 25, "games": 10327, "positions": 2563807, "new": 102602, "play": 15.3, "upd": 10.0, "pl": 1.377, "vl": 0.5295, "bl": 0.9702, "lr": 0.000470338751051161}
+make: 'build/libroot.so' is up to date.
+ 13:07:10 up 35 min,  0 user,  load average: 8.20, 8.19, 6.85
+Mem:              50           5          43           0           3          45
+
+{"teach": true, "min": 10.46, "it": 23, "games": 15215, "positions": 3762990, "new": 163651, "play": 15.2, "upd": 12.5, "pl": 1.3718, "vl": 0.5291, "bl": 0.9705, "lr": 0.00046672301716274686}
+{"teach": true, "min": 10.92, "it": 24, "games": 15870, "positions": 3924011, "new": 161021, "play": 15.2, "upd": 12.2, "pl": 1.3719, "vl": 0.5286, "bl": 0.9696, "lr": 0.0004420850217607286}
+make: 'build/libroot.so' is up to date.
+ 13:07:21 up 29 min,  0 user,  load average: 8.21, 8.14, 6.52
+Mem:              50           5          42           0           3          45
+[proxy] exit code 0 after 29s
