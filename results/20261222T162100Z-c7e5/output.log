@@ -1,0 +1,27 @@
+hybrid-20.bin
+exit-20.bin
+league-20.bin
+mirror-20.bin
+league-15.bin
+league-10.bin
+ppo-20.bin
+exit-15.bin
+league-15.bin.stale
+mirror-15.bin
+ppo-15.bin
+exit-10.bin
+league-10.bin.stale
+mirror-10.bin
+ppo-10.bin
+exit-5.bin
+league-5.bin
+mirror-5.bin
+ppo-5.bin
+teacher.bin
+hybrid 20 min | done: 5.0 min, 31254 games, 1974933 searched positions
+16:15:18 hybrid 20 min | no search vs hand-written search: policy:/content/runs/r2/nets/hybrid-20.bin:0.3 vs 3x mcts:400: 38.6% +/- 2.8 (even is 25%), by faction [0.5, 0.23, 0.53, 0.29], ms [0.01 0.74
+16:15:33 hybrid 20 min | search vs hand-written search: tree:/content/runs/r2/nets/hybrid-20.bin:400:0.3:1:1 vs 3x mcts:400: 67.2% +/- 2.6 (even is 25%), by faction [0.76, 0.66, 0.71, 0.56], ms [2.29 
+16:16:05 hybrid 20 min | no search vs teacher with search: policy:/content/runs/r2/nets/hybrid-20.bin:0.3 vs 3x tree:/content/runs/r2/nets/teacher.bin:200:0.3:1:1: 25.3% +/- 2.5 (even is 25%), by fact
+total 7348
+-rw-r--r-- 1 runner runner 7521916 Dec 22 16:21 nets.tgz
+[proxy] exit code 0 after 6s
