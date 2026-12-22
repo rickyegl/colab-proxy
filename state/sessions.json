@@ -12,19 +12,5 @@
     "session_id": null,
     "last_execution": null,
     "running": null
-  },
-  "root-cpu2": {
-    "name": "root-cpu2",
-    "token": "",
-    "url": "https://8080-m-hm-ass1b0-r58nlai3iuek-b.asia-southeast1.prod.r.colab.dev",
-    "endpoint": "m-hm-ass1b0-r58nlai3iuek",
-    "token_expires_at": null,
-    "variant": "DEFAULT",
-    "accelerator": "NONE",
-    "machine_shape": "HIGH_RAM",
-    "kernel_id": null,
-    "session_id": null,
-    "last_execution": null,
-    "running": null
   }
 }

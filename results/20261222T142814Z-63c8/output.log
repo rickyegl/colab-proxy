@@ -1,0 +1,13 @@
+29265 bash -c cd /content 2>/dev/null; setsid nohup bash /content/chain.sh > /content/runs/job2.txt 2>&1 < /dev/null & sleep 25; pgrep -af chain.sh; cat /content/runs/job2.txt; ls /content/runs/r2b/nets; tail -n 1 /content/runs/r2/run.txt | cut -c1-200; pgrep -af "round1.sh"
+29266 bash /content/chain.sh
+teacher.bin
+{"min": 2.51, "it": 919, "steps": 30113792, "games": 130802, "sps": 199627, "play": 0.11, "win": [0.1, 0.19, 0.53, 0.37], "pl": -0.0152, "vl": 0.4599, "bl": 0.9503, "ent": 0.5594, "kl": 0.0031, "lr": 
+26917 bash cloud/round1.sh /content/runs/r2 1
+ 14:29:12 up  1:51,  0 user,  load average: 1.46, 5.36, 6.85
+[colab] Stopping session 'root-cpu2'...
+[colab] Session terminated.
+[root-cpu1] m-hm-ase1a0-2ppq9qyn9b9by | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+Current balance: 110.33 compute units
+Usage rate: 0.26/hr
+Active assignments: 1
+[proxy] exit code 0 after 41s
