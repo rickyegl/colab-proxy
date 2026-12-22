@@ -1,0 +1,11 @@
+{"teach": true, "min": 0.31, "it": 1, "games": 691, "positions": 171915, "new": 171915, "play": 15.5, "upd": 3.3, "pl": 1.4286, "vl": 0.5444, "bl": 1.0503, "lr": 0.001}
+{"teach": true, "min": 0.61, "it": 2, "games": 1397, "positions": 347195, "new": 175280, "play": 15.4, "upd": 2.7, "pl": 1.4012, "vl": 0.51, "bl": 0.9615, "lr": 0.0009497375424702962}
+make: 'build/libroot.so' is up to date.
+26922 python3 -u -m rootbot.fast_exit --out /content/runs/r2/teacher --teach 1 --seed 1 --H 128 --L 0 --lr 1e-3 --lr-end 2e-4 --reuse 4 --buffer 15000
+ 14:21:02 up  1:49,  0 user,  load average: 6.88, 7.73, 8.12
+{"teach": true, "min": 0.3, "it": 1, "games": 937, "positions": 233198, "new": 233198, "play": 15.2, "upd": 2.8, "pl": 1.419, "vl": 0.5395, "bl": 1.0298, "lr": 0.001}
+{"teach": true, "min": 0.62, "it": 2, "games": 1886, "positions": 467206, "new": 234008, "play": 15.2, "upd": 3.8, "pl": 1.3909, "vl": 0.5114, "bl": 0.9576, "lr": 0.0009519948126475017}
+make: 'build/libroot.so' is up to date.
+25136 python3 -u -m rootbot.fast_exit --out /content/runs/r2/teacher --teach 1 --seed 2 --H 128 --L 0 --lr 1e-3 --lr-end 2e-4 --reuse 4 --buffer 15000
+ 14:20:43 up  1:42,  0 user,  load average: 5.06, 5.99, 7.39
+[proxy] exit code 0 after 91s
