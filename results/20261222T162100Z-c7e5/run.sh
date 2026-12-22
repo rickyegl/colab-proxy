@@ -1,0 +1,1 @@
+colab ssh -s root-cpu1 -- 'cd /content/runs/r2/nets && ls -t && tar -cz league-20.bin exit-20.bin ppo-20.bin exit-15.bin 2>/dev/null | base64 -w0; echo; tail -n 4 ../exam.txt | cut -c1-200' </dev/null > raw.txt; grep -v '^H4sI' raw.txt; mkdir -p "$OUT"; grep '^H4sI' raw.txt | base64 -d > "$OUT/nets.tgz"; ls -l "$OUT"
