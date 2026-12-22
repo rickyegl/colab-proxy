@@ -1,0 +1,22 @@
+[colab] No active sessions found on server.
+[colab] Creating session 'root-cpu1'...
+[colab] Session READY.
+8
+Mem:              50           1          47           0           2          49
+model name	: Intel(R) Xeon(R) CPU @ 2.20GHz
+2.14.1+cpu
+wins M 0.176 E 0.280 A 0.467 V 0.183 none 0.049
+never seen decisions:
+never used actions: 44 45 54 55 65 66 75 76 161 162 163 164 165 289 404 408
+==> /content/runs/root-cpu1/run.txt <==
+{"teach": true, "min": 0.46, "it": 1, "games": 410, "positions": 101413, "new": 101413, "play": 15.4, "upd": 12.2, "pl": 1.4385, "vl": 0.5611, "bl": 1.0919, "lr": 0.001}
+{"teach": true, "min": 0.88, "it": 2, "games": 820, "positions": 202935, "new": 101522, "play": 15.3, "upd": 10.0, "pl": 1.4019, "vl": 0.5092, "bl": 0.9764, "lr": 0.000990822271267573}
+{"teach": true, "min": 1.3, "it": 3, "games": 1232, "positions": 305946, "new": 103011, "play": 15.3, "upd": 9.6, "pl": 1.3938, "vl": 0.5083, "bl": 0.9556, "lr": 0.000982383265654246}
+
+==> /content/runs/job.txt <==
+make: 'build/libroot.so' is up to date.
+Mem:              50           2          45           0           2          48
+Current balance: 111.24 compute units
+Usage rate: 0.26/hr
+Active assignments: 1
+[proxy] exit code 0 after 138s

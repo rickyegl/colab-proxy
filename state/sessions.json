@@ -1,1 +1,16 @@
-{}
+{
+  "root-cpu1": {
+    "name": "root-cpu1",
+    "token": "",
+    "url": "https://8080-m-hm-ase1a0-2ppq9qyn9b9by-a.asia-east1.prod.r.colab.dev",
+    "endpoint": "m-hm-ase1a0-2ppq9qyn9b9by",
+    "token_expires_at": null,
+    "variant": "DEFAULT",
+    "accelerator": "NONE",
+    "machine_shape": "HIGH_RAM",
+    "kernel_id": null,
+    "session_id": null,
+    "last_execution": null,
+    "running": null
+  }
+}
