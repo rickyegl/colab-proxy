@@ -22,7 +22,8 @@ live="$(colab sessions 2>&1)"; echo "$live" | "$py" -I "$here/redact.py" stream
 if ! grep -q '^\[' <<<"$live"; then echo "could not list the runtimes, trying again next time"; watched=1; return; fi
 usage="$(colab usage 2>&1)"
 for conf in watch/*.conf; do
-  S="$(basename "$conf" .conf)"; STATUS="uptime"; BACKUP=""; BIG=""; DONE="/nonexistent"; STOP_AT=0; . "$conf"
+  S="$(basename "$conf" .conf)"; ( set -u; . "$conf" ) >/dev/null 2>&1 || { echo "$S: its conf has an error, skipped"; continue; }
+  STATUS="uptime"; BACKUP=""; BIG=""; DONE="/nonexistent"; STOP_AT=0; . "$conf"
   if ! grep -q "^\[$S\]" <<<"$live"; then
     echo "$S: not running"; d="$tmp/$S"; mkdir -p "$d"
     if git fetch -q --depth=1 origin "refs/heads/progress/$S" 2>/dev/null; then git archive FETCH_HEAD | tar -x -C "$d"; if ! grep -qE "^(NOT RUNNING|stopping)" "$d/progress.txt" 2>/dev/null; then sed -i "1i NOT RUNNING at $(date -u +%FT%TZ): Colab no longer lists this runtime. Last report below." "$d/progress.txt"; publish; fi; fi

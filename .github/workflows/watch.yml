@@ -44,6 +44,9 @@ jobs:
           LOOP_MIN: 300
           EVERY: 900
         run: bin/watch.sh
+      - name: Wait before trying again
+        if: ${{ failure() }}
+        run: sleep 600
       - name: Start the next watcher
         if: ${{ always() && !cancelled() }}
         env:
