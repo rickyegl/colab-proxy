@@ -1,0 +1,16 @@
+[root-l4] gpu-l4-s-ut-ass1a0-zk89j51mbw3o | Hardware: L4 | Shape: Standard | Variant: GPU
+[root-long1] m-hm-use1d0-2ej4conc9kov4 | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[root-long2] m-hm-use4b0-1evxyn00qvreo | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+Current balance: 40.40 compute units
+Usage rate: 3.25/hr
+Active assignments: 3
+2026-12-23 12:06:31
+{"min": 691.43, "it": 687443, "games": 13492116, "positions": 470193558, "pos_s": 11862, "
+22:29:39
+2026-12-23 14:28:01
+{"teach": false, "min": 358.94, "it": 1229, "games": 2130638, "positions": 68951500, "new"
+22:29:40
+2026-12-23 14:31:29
+{"teach": false, "min": 358.79, "it": 1224, "games": 1767632, "positions": 56239965, "new"
+22:29:42
+[proxy] exit code 0 after 8s
