@@ -1,0 +1,11 @@
+[root-l4] gpu-l4-s-ut-ass1a1-265zo2ns2siw3 | Hardware: L4 | Shape: Standard | Variant: GPU
+0 %, 0 MiB
+total 42228
+drwxr-xr-x 2 root root     4096 Dec 23 02:32 .
+drwxr-xr-x 5 root root     4096 Dec 23 01:38 ..
+-rw-r--r-- 1 root root 43231727 Dec 23 02:32 a.pt
+NVIDIA L4, 580.82.07, 0 MiB, 0 %, 72.00 W
+== build (02:39:12)
+-- build: code 0 after 20 s
+== same (02:39:32)
+[proxy] exit code 0 after 58s
