@@ -1,0 +1,30 @@
+NVIDIA L4, 580.82.07, 0 MiB, 0 %, 72.00 W
+== build (02:39:12)
+-- build: code 0 after 20 s
+== same (02:39:32)
+-- same: code 0 after 50 s
+answers differ from PyTorch's by at most [0.00879, 0.00823] with 3051 references used
+positions until the games part [66, 57, 4, 55, 69, 22, 6, 51, 42, 5] never: 0 of 10 | estimates differ by at most 0.098 visit shares by 0.0625
+== parts (02:40:22)
+-- parts: code 0 after 34 s
+{"parts": {"first layer, value": 0.596, "network, value": 0.853, "first layer, policy": 0.246, "network, policy": 0.438, "game, search and inputs": 6.251}, "unit": "ms a round", "policy": 5432, "value": 10473, "changed_inputs": 43.1, "from_reference": 0.66}
+{"learn": 2048, "recorded": false, "ms": 8.89, "of_it_cpu": 8.89, "loss": [18.087, 1.061, 18.01]}
+the learning step is recorded
+{"learn": 2048, "recorded": true, "ms": 2.68, "of_it_cpu": 1.76, "loss": [17.961, 0.84, 14.713]}
+{"learn": 4096, "recorded": false, "ms": 9.02, "of_it_cpu": 9.02, "loss": [17.869, 0.759, 11.831]}
+the learning step is recorded
+{"learn": 4096, "recorded": true, "ms": 4.28, "of_it_cpu": 2.52, "loss": [17.812, 0.726, 9.445]}
+{"learn": 8192, "recorded": false, "ms": 8.97, "of_it_cpu": 8.85, "loss": [17.773, 0.711, 7.312]}
+the learning step is recorded
+{"learn": 8192, "recorded": true, "ms": 8.7, "of_it_cpu": 4.49, "loss": [17.74, 0.703, 5.415]}
+== sweep (02:40:56)
+## t1/sweep.txt
+## t1/all.txt
+the learning step is recorded
+{"learn": 4096, "recorded": true, "ms": 4.28, "of_it_cpu": 2.52, "loss": [17.812, 0.726, 9.445]}
+{"learn": 8192, "recorded": false, "ms": 8.97, "of_it_cpu": 8.85, "loss": [17.773, 0.711, 7.312]}
+the learning step is recorded
+{"learn": 8192, "recorded": true, "ms": 8.7, "of_it_cpu": 4.49, "loss": [17.74, 0.703, 5.415]}
+== sweep (02:40:56)
+100 %, 8906 MiB, 64.27 W, 1995 MHz
+[proxy] exit code 0 after 4s
