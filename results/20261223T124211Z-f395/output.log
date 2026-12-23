@@ -1,0 +1,9 @@
+78813 bash cloud/big.sh /content/runs/fix hybrid start/fix0.pt 1798009200 1798043400 1
+134311 bash cloud/big.sh /content/runs/fix hybrid start/fix0.pt 1798009200 1798043400 1
+134316 python3 -u -m rootbot.fast_exit --out /content/runs/fix/b --init /content/runs/fix/b/start.pt --seed 61 --sims 200 --minutes 569.63 -
+227878 bash cloud/then.sh /content/runs/fix hybrid start/fix0.pt 1798009200 1798043400 1
+EXTRA=--no-dominance 0.6 --rivals /content/pq/rivals/corrected.bin,/content/pq/rivals/exit1.bin,/content/pq/rivals/hybrid1.bin,/content/pq/rivals/league1.bin,/content/pq/rivals/mirror1.bin,/content/pq/rivals/original.bin,/content/pq/rivals/ppo1.bin,/content/pq/rivals/teacher-1.bin,/content/pq/rivals/tonight.bin --rival-share 0.6 --rival-seat 2,1,1,1
+END_C=1798086600
+SEED=91
+{"teach": false, "min": 342.44, "it": 1184, "games": 1156734, "positions": 64422564, "new"
+[proxy] exit code 0 after 11s
