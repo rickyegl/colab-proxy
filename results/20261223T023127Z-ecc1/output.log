@@ -1,0 +1,41 @@
+01:03:05 a: 88.91 minutes to go
+02:32:16 a: ended with code 0
+02:32:22 b: 837.63 minutes to go
+00:25:20 a: 126.66 minutes to go
+02:32:02 a: ended with code 0
+02:32:19 b: 837.67 minutes to go
+00:41:15 a: 110.74 minutes to go
+02:32:04 a: ended with code 0
+02:32:07 stopped
+{"min": 110.68, "it": 37934, "games": 442142, "positions": 25996582, "pos_s": 3686, "evals_s": 1160224, "batch": 3072, "waits_cpu": 0.38, "waits_gpu": 0.54, "pl": 0.4583, "vl": 0.63, "bl": 0.9903, "lr
+done: 110.7 min, 442142 games, 26010373 searched positions
+/content/runs/az/a:
+total 56460
+drwxr-xr-x 2 root root     4096 Dec 23 02:32 .
+drwxr-xr-x 5 root root     4096 Dec 23 01:38 ..
+-rw-r--r-- 1 root root 43231727 Dec 23 02:32 last.pt
+-rw-r--r-- 1 root root    79141 Dec 23 02:31 log.jsonl
+-rw-r--r-- 1 root root 14394108 Dec 23 02:32 net.bin
+-rw-r--r-- 1 root root    79230 Dec 23 02:32 run.txt
+-rw-r--r-- 1 root root       19 Dec 23 00:41 total
+
+/content/runs/az/keep:
+total 42228
+drwxr-xr-x 2 root root     4096 Dec 23 02:32 .
+drwxr-xr-x 5 root root     4096 Dec 23 01:38 ..
+-rw-r--r-- 1 root root 43231727 Dec 23 02:32 a.pt
+4f9d0d270459e353011510b742162aca  /content/runs/az/a/last.pt
+4f9d0d270459e353011510b742162aca  /content/runs/az/keep/a.pt
+hybrid {'H': 256, 'L': 0, 'belief': True} 88.9
+ppo {'H': 256, 'L': 0, 'belief': True} 126.7
+az {'H': 512, 'L': 2, 'belief': True} 110.7
+total 53220
+drwxr-xr-x 2 runner runner     4096 Dec 23 02:37 .
+drwxr-xr-x 5 runner runner     4096 Dec 23 02:31 ..
+-rw-r--r-- 1 runner runner 43231727 Dec 23 02:37 az-full.pt
+-rw-r--r-- 1 runner runner  7207125 Dec 23 02:37 az.pt
+-rw-r--r-- 1 runner runner  2022181 Dec 23 02:37 hybrid.pt
+-rw-r--r-- 1 runner runner  2022181 Dec 23 02:37 ppo.pt
+4f9d0d270459e353011510b742162aca  az-full.pt
+[proxy] exit code 0 after 339s
+[proxy] transfer ready: 54483214 bytes on branch xfer/20261223T023127Z-ecc1-out
