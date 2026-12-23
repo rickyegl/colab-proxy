@@ -1,0 +1,22 @@
+Wed Dec 23 03:13:22 UTC 2026
+build
+start
+rootbot
+tests
+Makefile
+README.md
+cloud
+docs
+engine
+gpu
+b
+slim
+keep
+run.txt
+a
+100 %, 16746 MiB, 72.15 W, 1605 MHz, 6251 MHz
+               total        used        free      shared  buff/cache   available
+Mem:              52           2          44           0           5          50
+root       38440  100  3.3 27491872 1877784 ?    Rl   03:07   6:19 python3 -u -m rootbot.gpu_exit --out /content/runs/az/b --init /content/runs/az/a/last.pt --H 512 --L 2 --seed 41 --minutes 802.93 --total-minutes 812.1228128870329 --farm gpu --slots 32768 --first 400000 --lr 5e-4 --lr-end 5e-5
+12
+[proxy] exit code 0 after 17s
