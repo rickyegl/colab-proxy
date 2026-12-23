@@ -1,0 +1,31 @@
+[root-long1] m-hm-euw4c0-3w0mhmipem8yu | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[root-long2] m-hm-use4b0-1hw61z6k2qxrk | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+seed 1 PPO 15 min, tuned vs old, no search: 61.18% +/- 0.68 (even is 50%)
+seed 1 PPO 15 min, tuned vs old, search: 57.69% +/- 1.73 (even is 50%)
+seed 1 expert iteration 11 min, tuned vs old, search: 54.67% +/- 1.24 (even is 50%)
+seed 1 old 11 min vs its start, search: 54.08% +/- 1.78 (even is 50%)
+seed 1 tuned 11 min vs its start, search: 54.25% +/- 1.53 (even is 50%)
+seed 1 expert iteration 22 min, tuned vs old, search: 55.85% +/- 1.36 (even is 50%)
+seed 1 old 22 min vs its start, search: 51.25% +/- 1.87 (even is 50%)
+seed 1 tuned 22 min vs its start, search: 55.22% +/- 1.60 (even is 50%)
+33485 bash -c cd /content 2>/dev/null; cat /content/runs/long/duels.txt | sed -E 's#: (tree|policy).*: #: #'; pgrep -af long.sh | head -3; cd /content/big && make -s build/libroot.so 2>&1 | grep -wi error; (FRIENDS=/content/big/start/friends setsid nohup bash cloud/big.sh /content/runs/big hybrid start/ppo-1.pt 1797993120 1798043400 45 > /content/runs/bigjob.txt 2>&1 < /dev/null &); sleep 50; cat /content/runs/big/run.txt; tail -n 1 /content/runs/big/a*/run.txt | cut -c1-220; uptime
+00:23:58 a0: 44.96 minutes to go
+{"min": 0.75, "it": 653, "steps": 21397504, "games": 89930, "sps": 474773, "play": 0.24, "win": [0.07, 0.23, 0.7, 0.55], "pl": -0.0015, "vl": 0.4702, "bl": 0.958, "ent": 0.2172, "kl": 0.0012, "lr": 0.0009849900103280486,
+ 00:24:46 up  2:10,  0 user,  load average: 6.37, 7.20, 7.82
+seed 2 PPO 15 min, tuned vs old, no search: 57.77% +/- 0.73 (even is 50%)
+seed 2 PPO 15 min, tuned vs old, search: 53.86% +/- 1.70 (even is 50%)
+seed 2 expert iteration 11 min, tuned vs old, search: 55.62% +/- 1.28 (even is 50%)
+seed 2 old 11 min vs its start, search: 52.08% +/- 1.73 (even is 50%)
+seed 2 tuned 11 min vs its start, search: 54.61% +/- 1.53 (even is 50%)
+seed 2 expert iteration 22 min, tuned vs old, search: 58.20% +/- 1.32 (even is 50%)
+seed 2 old 22 min vs its start, search: 49.97% +/- 1.76 (even is 50%)
+seed 2 tuned 22 min vs its start, search: 56.11% +/- 1.62 (even is 50%)
+32662 bash -c cd /content 2>/dev/null; cat /content/runs/long/duels.txt | sed -E 's#: (tree|policy).*: #: #'; pgrep -af long.sh | head -3; cd /content/big && make -s build/libroot.so 2>&1 | grep -wi error; (FRIENDS=/content/big/start/friends setsid nohup bash cloud/big.sh /content/runs/big mix start/ppo-1.pt 1797993120 1798043400 45 > /content/runs/bigjob.txt 2>&1 < /dev/null &); sleep 50; cat /content/runs/big/run.txt; tail -n 1 /content/runs/big/a*/run.txt | cut -c1-220; uptime
+32666 bash -c cd /content 2>/dev/null; cat /content/runs/long/duels.txt | sed -E 's#: (tree|policy).*: #: #'; pgrep -af long.sh | head -3; cd /content/big && make -s build/libroot.so 2>&1 | grep -wi error; (FRIENDS=/content/big/start/friends setsid nohup bash cloud/big.sh /content/runs/big mix start/ppo-1.pt 1797993120 1798043400 45 > /content/runs/bigjob.txt 2>&1 < /dev/null &); sleep 50; cat /content/runs/big/run.txt; tail -n 1 /content/runs/big/a*/run.txt | cut -c1-220; uptime
+00:25:20 a: 126.66 minutes to go
+{"min": 0.5, "it": 411, "steps": 13467648, "games": 56622, "sps": 447991, "play": 0.25, "win": [0.14, 0.33, 0.48, 0.42], "pl": -0.002, "vl": 0.4711, "bl": 0.9777, "ent": 0.232, "kl": 0.0009, "lr": 0.0009964482742549387, 
+ 00:25:56 up  2:07,  0 user,  load average: 5.10, 6.61, 7.63
+Current balance: 106.26 compute units
+Usage rate: 0.52/hr
+Active assignments: 2
+[proxy] exit code 0 after 143s
