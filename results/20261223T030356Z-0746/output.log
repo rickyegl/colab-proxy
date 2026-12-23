@@ -1,0 +1,20 @@
+libgpufarm.so
+libroot.so
+{"min": 9.0, "it": 2641, "games": 32379, "positions": 1902956, "pos_s": 3682, "evals_s": 1153601, "batch": 3071, "waits_cpu": 0.38, "waits_gpu": 0.53, "pl": 0.461, "vl": 0.6117, "bl": 0.9865, "lr": 0.0004950134781319033, "owed": 0.3}
+02:32:07 stopped
+02:57:52 b: 812.12 minutes to go
+03:07:04 b: 802.93 minutes to go
+answers a second, in millions: local 16x8 2.93, local 32x8 2.94, local 8x8 2.88, inplace 1x8 2.97, inplace 2x8 3.05, inplace 4x8 3.21, inplace 8x8 3.33, inplace 16x8 3.43, inplace 16x4 3.31, inplace 16x6 3.28, inplace 16x12 3.29, inplace 16x16 3.28; going on with ('inplace', 16, 8)
+{"min": 9.33, "it": 2641, "games": 31124, "positions": 1902856, "pos_s": 0, "evals_s": 3053545, "batch": 15875, "waits": 0.67, "pl": 0.0, "vl": 0.0, "bl": 0.0, "lr": 0.0005000000237487257, "owed": 0.0}
+{"min": 9.67, "it": 2641, "games": 31124, "positions": 1902856, "pos_s": 0, "evals_s": 3072876, "batch": 14459, "waits": 0.72, "pl": 0.0, "vl": 0.0, "bl": 0.0, "lr": 0.0005000000237487257, "owed": 0.0}
+{"min": 10.0, "it": 2641, "games": 31124, "positions": 1902856, "pos_s": 0, "evals_s": 3173907, "batch": 14562, "waits": 0.72, "pl": 0.0, "vl": 0.0, "bl": 0.0, "lr": 0.0005000000237487257, "owed": 0.0}
+answers a second, in millions: local 16x8 3.07, local 32x8 2.96, local 8x8 3.05, inplace 1x8 3.09, inplace 2x8 3.21, inplace 4x8 3.26, inplace 8x8 3.34, inplace 16x8 3.27, inplace 8x4 3.31, inplace 8x6 3.31, inplace 8x12 3.35, inplace 8x16 3.37; going on with ('inplace', 8, 16)
+{"min": 10.33, "it": 2641, "games": 31167, "positions": 1903859, "pos_s": 50, "evals_s": 3266447, "batch": 16930, "waits": 0.71, "pl": 0.0, "vl": 0.0, "bl": 0.0, "lr": 0.0005000000237487257, "owed": 0.0}
+{"min": 10.67, "it": 2641, "games": 31434, "positions": 1911727, "pos_s": 393, "evals_s": 3410333, "batch": 16330, "waits": 0.72, "pl": 0.0, "vl": 0.0, "bl": 0.0, "lr": 0.0005000000237487257, "owed": 0.0}
+{"min": 11.0, "it": 2641, "games": 32425, "positions": 1947917, "pos_s": 1809, "evals_s": 3389103, "batch": 16265, "waits": 0.72, "pl": 0.0, "vl": 0.0, "bl": 0.0, "lr": 0.0005000000237487257, "owed": 0.0}
+100 %, 16610 MiB, 72.07 W
+38425 bash cloud/az.sh /content/runs/az start/exit-1.pt 1797993120 1798043400
+38427 bash /content/dog.sh
+38435 bash cloud/az.sh /content/runs/az start/exit-1.pt 1797993120 1798043400
+38440 python3 -u -m rootbot.gpu_exit --out /content/runs/az/b --init /content/runs/az/a/last.pt --H 512 --L 2 --seed 41 --minutes 802.93 --t
+[proxy] exit code 0 after 315s
