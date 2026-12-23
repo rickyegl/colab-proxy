@@ -1,0 +1,2 @@
+m=$(md5sum < "$IN/new.pt" | cut -c1-32)
+for x in root-long1:/content/nx/start.pt root-long2:/content/runs/fix/b-player.pt; do S=${x%%:*}; F=${x#*:}; colab ssh -s $S -- "cat > $F.new" < "$IN/new.pt"; colab ssh -s $S -- "[ \"\$(md5sum < $F.new | cut -c1-32)\" = $m ] && mv $F.new $F && echo $S refreshed; date -u +%T; tail -n 1 /content/runs/*/run.txt; pgrep -f '^bash /content/nx/after.sh'" </dev/null; done
