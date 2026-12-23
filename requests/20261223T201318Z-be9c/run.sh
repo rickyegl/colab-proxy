@@ -1,0 +1,2 @@
+colab ssh -s root-l4 -- 'tar -xz -C /content' < "$IN/fe.tgz"
+colab ssh -s root-l4 -- 'cd /content/x5/az5; cp /content/runs/az/b/net.bin /content/fe/l4.bin; t=$SECONDS; timeout 200 python3 -m rootbot.gpu_match h2h tree:/content/fe/l4.bin:400:0.3:1:1 tree:/content/fe/best.bin:400:0.3:1:1 300 2>&1 | tail -3; echo "$((SECONDS-t)) s"; tail -n 1 /content/runs/az/b/log.jsonl | cut -c1-190; nvidia-smi --query-gpu=memory.used --format=csv,noheader' </dev/null
