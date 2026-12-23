@@ -1,32 +1,4 @@
 {
-  "root-long1": {
-    "name": "root-long1",
-    "token": "",
-    "url": "https://8080-m-hm-euw4c0-3w0mhmipem8yu-c.europe-west4.prod.r.colab.dev",
-    "endpoint": "m-hm-euw4c0-3w0mhmipem8yu",
-    "token_expires_at": null,
-    "variant": "DEFAULT",
-    "accelerator": "NONE",
-    "machine_shape": "HIGH_RAM",
-    "kernel_id": null,
-    "session_id": null,
-    "last_execution": null,
-    "running": null
-  },
-  "root-long2": {
-    "name": "root-long2",
-    "token": "",
-    "url": "https://8080-m-hm-use4b0-1hw61z6k2qxrk-b.us-east4.prod.r.colab.dev",
-    "endpoint": "m-hm-use4b0-1hw61z6k2qxrk",
-    "token_expires_at": null,
-    "variant": "DEFAULT",
-    "accelerator": "NONE",
-    "machine_shape": "HIGH_RAM",
-    "kernel_id": null,
-    "session_id": null,
-    "last_execution": null,
-    "running": null
-  },
   "root-l4": {
     "name": "root-l4",
     "token": "",

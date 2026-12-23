@@ -1,0 +1,12 @@
+[colab] Pruned 2 stale local session(s).
+[root-l4] gpu-l4-s-ut-ass1a0-zk89j51mbw3o | Hardware: L4 | Shape: Standard | Variant: GPU
+Current balance: 65.54 compute units
+Usage rate: 2.73/hr
+Active assignments: 1
+== root-long1:big
+[colab] session 'root-long1' not found. Run `colab sessions` to list active sessions.
+NO ANSWER
+== root-long2:fix
+[colab] session 'root-long2' not found. Run `colab sessions` to list active sessions.
+NO ANSWER
+[proxy] exit code 0 after 2s
