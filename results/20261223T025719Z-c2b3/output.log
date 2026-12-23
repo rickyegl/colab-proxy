@@ -1,0 +1,14 @@
+pid, process_name, used_gpu_memory [MiB]
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           7  0.2  0.1 1151040 95340 ?       Sl   00:36   0:20 /tools/node/bin/node /datalab/web/app.js
+root          81  0.2  0.0      0     0 ?        Z    00:36   0:18 [python3] <defunct>
+root         145  0.0  0.2 688900 150472 ?       Sl   00:36   0:06 /usr/bin/python3 /usr/local/bin/jupyter-server --debug --transport="ipc" --ip=172.28.0.12 --S
+root           9  0.0  0.0   7344  3508 ?        S    00:36   0:05 /bin/bash -e /usr/local/colab/bin/oom_monitor.sh
+00:41:15 a: 110.74 minutes to go
+02:32:04 a: ended with code 0
+02:32:07 stopped
+02:57:52 b: 812.12 minutes to go
+{"min": 1.0, "it": 0, "games": 344, "positions": 12451, "pos_s": 611, "evals_s": 1277936, "batch": 3072, "waits_cpu": 0.41, "waits_gpu": 0.58, "pl": 0.0, "vl": 0.0, "bl": 0.0, "lr": 0.0005, "owed": 0.0}
+{"min": 1.33, "it": 0, "games": 2128, "positions": 99376, "pos_s": 4345, "evals_s": 1265596, "batch": 3072, "waits_cpu": 0.4, "waits_gpu": 0.58, "pl": 0.0, "vl": 0.0, "bl": 0.0, "lr": 0.0005, "owed": 0.0}
+Mem:              52           6          41           0           5          46
+[proxy] exit code 0 after 103s
