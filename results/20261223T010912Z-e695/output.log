@@ -1,0 +1,13 @@
+[root-l4] gpu-l4-s-ut-ass1a1-265zo2ns2siw3 | Hardware: L4 | Shape: Standard | Variant: GPU
+[root-long1] m-hm-euw4c0-3w0mhmipem8yu | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[root-long2] m-hm-use4b0-1hw61z6k2qxrk | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[colab] Creating session 'root-fast'...
+[colab] Allocation refused (precondition failed). This can mean too many active sessions, or a temporary usage or capacity limit for the requested runtime. Run `colab stop` to free up a session, wait and retry, or try a different accelerator.
+REFUSED
+[root-l4] gpu-l4-s-ut-ass1a1-265zo2ns2siw3 | Hardware: L4 | Shape: Standard | Variant: GPU
+[root-long1] m-hm-euw4c0-3w0mhmipem8yu | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[root-long2] m-hm-use4b0-1hw61z6k2qxrk | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+Current balance: 104.53 compute units
+Usage rate: 3.25/hr
+Active assignments: 3
+[proxy] exit code 4 after 3s
