@@ -1,0 +1,8 @@
+[root-l4] gpu-l4-s-ut-ass1a1-265zo2ns2siw3 | Hardware: L4 | Shape: Standard | Variant: GPU
+[root-long1] m-hm-euw4c0-3w0mhmipem8yu | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[root-long2] m-hm-use4b0-1hw61z6k2qxrk | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+{"min": 75.01, "it": 60811, "games": 702102, "positions": 42013110, "pos_s": 10329, "evals_s": 3109670, "batch": 14105, "waits": 0.7, "pl": 0.4518, "vl": 0.6143, "bl": 1.0064, "lr": 0.00045843678526580334, "owed": 0.3}
+c70aa27fda8b828709e7b95728a83916  /content/runs/az/b/last.pt
+c70aa27fda8b828709e7b95728a83916  /home/runner/work/_temp/work/20261223T041249Z-4c8c/xfer_out/az-release.pt
+[proxy] exit code 0 after 30s
+[proxy] transfer ready: 43281007 bytes on branch xfer/20261223T041249Z-4c8c-out
