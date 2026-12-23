@@ -27,11 +27,11 @@
     "last_execution": null,
     "running": null
   },
-  "adopted-pih4f2": {
-    "name": "adopted-pih4f2",
+  "adopted-bhysmo": {
+    "name": "adopted-bhysmo",
     "token": "",
-    "url": "https://8080-gpu-t4-s-usw1b0-jhfxxspih4f2-b.us-west1.prod.r.colab.dev",
-    "endpoint": "gpu-t4-s-usw1b0-jhfxxspih4f2",
+    "url": "https://8080-gpu-t4-s-usw4b1-1coxfuzbhysmo-b.us-west4.prod.r.colab.dev",
+    "endpoint": "gpu-t4-s-usw4b1-1coxfuzbhysmo",
     "token_expires_at": null,
     "variant": "GPU",
     "accelerator": "T4",
