@@ -1,0 +1,7 @@
+/content/nx: after.sh rivals start.pt  /content/runs/big: STOP a a-player.pt a0 a0-player.pt b keep mid run.txt slim 
+3875 bash cloud/big.sh /content/runs/big hybrid x 1797993120 1798043400 45
+3957 bash cloud/big.sh /content/runs/big hybrid x 1797993120 1798043400 45
+3962 python3 -u -m rootbot.fast_exit --out /content/runs/big/b --init /content/runs/big/b/start.pt --seed 31 -
+11769 bash /content/nx/after.sh
+{"teach": false, "min": 721.77, "it": 2490, "games": 2372487, "positions": 140828924, "new
+799.3680148482322[proxy] exit code 0 after 8s
