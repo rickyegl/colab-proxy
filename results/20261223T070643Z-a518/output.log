@@ -1,0 +1,18 @@
+[adopted-b9dud7] gpu-l4-s-ut-ass1a1-1qbljixb9dud7 | Hardware: L4 | Shape: Standard | Variant: GPU
+[root-long1] m-hm-euw4c0-3w0mhmipem8yu | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[root-long2] m-hm-use4b0-1hw61z6k2qxrk | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+== root-long1:big
+01:03:05 a: 88.91 minutes to go
+02:32:16 a: ended with code 0
+02:32:22 b: 837.63 minutes to go
+{"teach": false, "min": 274.53, "it": 947, "games": 915572, "positions": 54465328, "new": 59721, "play": 15.1, "upd": 2.1, "pl": 0.3493, "vl": 0.5958, "bl": 0.9729, "lr": 0.00035266606902326336}
+67233 python3 -u -m rootbot.fast_exit --out /content/runs/big/b --init /content/runs/big/b/start.pt --seed 31 --sims 200 --minutes
+overlay         226G  553M  226G   1% /
+== root-long2:fix
+03:34:52 a: 205.12 minutes to go
+07:00:16 a: ended with code 0
+07:00:21 b: 569.63 minutes to go
+{"teach": false, "min": 6.7, "it": 23, "games": 21363, "positions": 1195125, "new": 58596, "play": 15.1, "upd": 2.2, "pl": 0.3534, "vl": 0.557, "bl": 0.9898, "lr": 0.0004949365648332802}
+134316 python3 -u -m rootbot.fast_exit --out /content/runs/fix/b --init /content/runs/fix/b/start.pt --seed 61 --sims 200 --minute
+overlay         226G  806M  226G   1% /
+[proxy] exit code 0 after 5s
