@@ -1,0 +1,2 @@
+[colab] Already-active SSH session (HTTP 429): another `colab ssh` is connected to this runtime. Disconnect it and retry. If the previous client died, retry with `--force`.
+[proxy] exit code 255 after 3s
