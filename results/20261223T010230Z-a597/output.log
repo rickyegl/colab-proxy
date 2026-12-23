@@ -1,0 +1,13 @@
+01:03:05 a: 88.91 minutes to go
+{"teach": false, "min": 0.84, "it": 3, "games": 4996, "positions": 296281, "new": 98377, "play": 15.1, "upd": 1.7, "pl": 0.4132, "vl": 0.5817, "bl": 0.9593, "lr": 0.0006962434136509696}
+{"teach": false, "min": 1.12, "it": 4, "games": 6669, "positions": 395024, "new": 98743, "play": 15.1, "upd": 1.7, "pl": 0.4174, "vl": 0.5811, "bl": 0.9581, "lr": 0.0006943551153769237}
+a
+a0
+a0-player.pt
+keep
+mid
+run.txt
+43041 bash cloud/big.sh /content/runs/big hybrid start/ppo-1.pt 1797993120 1798043400 45
+43066 bash cloud/big.sh /content/runs/big hybrid start/ppo-1.pt 1797993120 1798043400 45
+43071 python3 -u -m rootbot.fast_exit --out /content/runs/big/a --init /content/runs/big/a/start.pt --seed 31 --sims 200
+[proxy] exit code 0 after 86s
