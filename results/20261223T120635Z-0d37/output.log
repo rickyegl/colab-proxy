@@ -1,0 +1,9 @@
+[root-long1] m-hm-euw4c0-3w0mhmipem8yu | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[root-long2] m-hm-use4b0-1hw61z6k2qxrk | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[colab] Creating session 'root-l4'...
+[colab] Session READY.
+[root-l4] gpu-l4-s-ut-ass1a0-zk89j51mbw3o | Hardware: L4 | Shape: Standard | Variant: GPU
+[root-long1] m-hm-euw4c0-3w0mhmipem8yu | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[root-long2] m-hm-use4b0-1hw61z6k2qxrk | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+L4 GRANTED
+[proxy] exit code 0 after 78s
