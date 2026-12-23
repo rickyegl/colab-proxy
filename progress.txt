@@ -1,0 +1,19 @@
+checked 2026-12-23T23:44:20Z
+Current balance: 36.34 compute units
+Usage rate: 3.25/hr
+Active assignments: 3
+02:32:22 b: 837.63 minutes to go
+14:45:05 b: 104.90 minutes to go
+16:30:25 b: ended with code 0
+16:30:28 stopped
+16:30:32 the original's final version is saved and checked; stage c goes on from the best network with practice against older bots
+16:30:34 c: 719.42 minutes to go
+{"teach": false, "min": 88.8, "it": 315, "games": 502216, "positions": 29793766, "new": 84210, "play": 15.1, "upd": 1.6, "pl": 0.3655, "vl": 0.5997, "bl": 0.9651, "lr": 0.00010265239455419417}
+{"teach": false, "min": 88.92, "it": 316, "games": 502837, "positions": 29830760, "new": 36994, "play": 6.7, "upd": 0.7, "pl": 0.3653, "vl": 0.5991, "bl": 0.9674, "lr": 0.00010077568661368821}
+{"teach": false, "min": 797.9, "it": 2750, "games": 2623373, "positions": 155672001, "new": 58057, "play": 15.1, "upd": 2.8, "pl": 0.3161, "vl": 0.5821, "bl": 0.9764, "lr": 5.099470580647317e-05}
+{"teach": false, "min": 798.09, "it": 2751, "games": 2623965, "positions": 155706899, "new": 34898, "play": 9.3, "upd": 1.9, "pl": 0.3174, "vl": 0.5812, "bl": 0.9763, "lr": 5.082690069585223e-05}
+{"teach": false, "min": 429.93, "it": 1472, "games": 2509343, "positions": 81296757, "new": 47354, "play": 15.1, "upd": 2.2, "pl": 0.3666, "vl": 0.6004, "bl": 1.0237, "lr": 0.00013875448114758208}
+{"teach": false, "min": 430.22, "it": 1473, "games": 2510846, "positions": 81345131, "new": 48374, "play": 15.1, "upd": 2.4, "pl": 0.368, "vl": 0.5998, "bl": 1.0233, "lr": 0.00013864624626087332}
+g++ -std=c++17 -O3 -march=native -ffast-math -mprefer-vector-width=512 -Wall -Wno-misleading-indentation -pthread -fopenmp -shared -fPIC engine/capi.cpp -o build/libroot.so
+ 23:44:20 up  9:16,  0 user,  load average: 8.45, 8.29, 8.28
+Mem:              50           5          42           0           4          45
