@@ -1,0 +1,5 @@
+S=root-l4; colab sessions | tee s.txt; grep -q root-l4 s.txt || colab new -s $S --gpu L4 --high-mem || colab new -s $S --gpu L4 || exit 4
+for i in 1 2 3 4; do colab ssh -s $S -- 'nproc; free -g | sed -n 2p; grep -m1 "model name" /proc/cpuinfo; nvidia-smi --query-gpu=name,memory.total --format=csv,noheader' </dev/null && break; sleep 15; done
+colab ssh -s $S -- 'mkdir -p /content/az /content/runs && tar -xz -C /content/az' < "$IN/pay4.tgz"
+colab ssh -s $S -- 'cd /content/az && python3 -c "import torch;print(torch.__version__, torch.cuda.is_available())"; make -s build/libroot.so 2>&1 | grep -wi error; timeout 200 python3 -m tests.test_farm 2>&1 | tail -4; for c in "2 128" "2 384"; do set -- $c; rm -rf /tmp/t; timeout 100 python3 -u -m rootbot.gpu_exit --out /tmp/t --init start/exit-1.pt --H 512 --L 2 --first 5000 --groups $1 --fibers $2 --minutes 0.75 --total-minutes 200 2>&1 | grep evals_s | tail -1; done; nvidia-smi --query-gpu=utilization.gpu,memory.used --format=csv,noheader' </dev/null
+colab usage
