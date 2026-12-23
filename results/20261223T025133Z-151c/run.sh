@@ -1,0 +1,1 @@
+colab ssh -s root-l4 -- 'cd /content/speedtest/v4; touch engine/*.hpp; touch build/libroot.so; make -s build/libgpufarm.so; (setsid nohup timeout 60 python3 -m cloud.stages /content/runs/az/keep/a.pt > ../out/stages.txt 2>&1 < /dev/null &); sleep 38; cat ../out/stages.txt | tail -5 | cut -c1-900' < /dev/null
