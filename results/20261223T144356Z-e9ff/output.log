@@ -1,0 +1,10 @@
+[root-l4] gpu-l4-s-ut-ass1a0-zk89j51mbw3o | Hardware: L4 | Shape: Standard | Variant: GPU
+[colab] Creating session 'root-long1'...
+[colab] Session READY.
+02:32:16 a: ended with code 0
+02:32:22 b: 837.63 minutes to go
+14:45:05 b: 104.90 minutes to go
+{"teach": false, "min": 693.72, "it": 2394, "games": 2280869, "positions": 135403351, "new": 58543, "play": 15.1, "upd": 2.0, "pl": 0.3177, "vl": 0.5748, "bl": 0.9754, "lr": 0.0001096320257828578}
+{"teach": false, "min": 694.02, "it": 2395, "games": 2281849, "positions": 135461532, "new": 58181, "play": 15.1, "upd": 2.4, "pl": 0.3197, "vl": 0.575, "bl": 0.9747, "lr": 0.00010947186118243519}
+3962 python3 -u -m rootbot.fast_exit --out /content/runs/big/b --init /content/runs/big/b/start.pt --seed 31 --sims 200 
+[proxy] exit code 0 after 107s
