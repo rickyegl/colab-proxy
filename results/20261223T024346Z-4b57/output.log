@@ -1,0 +1,18 @@
+== sweep (02:40:56)
+-- sweep: code 0 after 99 s
+{"farm": "gpu", "slots": "16384", "budget": "12", "groups": "2", "block": "64", "games": 0, "evals": 1748844, "policy": 582387, "value": 1166457, "rounds": 220, "waits": 0.78, "memory": 9.0}
+{"farm": "gpu", "slots": "16384", "budget": "12", "groups": "2", "block": "32", "games": 0, "evals": 1739857, "policy": 578713, "value": 1161144, "rounds": 218, "waits": 0.8, "memory": 9.0}
+{"farm": "gpu", "slots": "16384", "budget": "12", "groups": "2", "block": "128", "games": 0, "evals": 1705495, "policy": 567629, "value": 1137866, "rounds": 214, "waits": 0.8, "memory": 9.0}
+{"farm": "gpu", "slots": "16384", "budget": "6", "groups": "2", "block": "64", "games": 0, "evals": 1681221, "policy": 559621, "value": 1121600, "rounds": 268, "waits": 0.74, "memory": 9.0}
+{"farm": "gpu", "slots": "24576", "budget": "12", "groups": "2", "block": "64", "games": 0, "evals": 2177958, "policy": 726815, "value": 1451142, "rounds": 183, "waits": 0.82, "memory": 13.0}
+{"farm": "gpu", "slots": "8192", "budget": "12", "groups": "2", "block": "64", "games": 0, "evals": 1006838, "policy": 335770, "value": 671068, "rounds": 252, "waits": 0.76, "memory": 4.9}
+== resume (02:42:35)
+-- resume: code 0 after 41 s
+resumed at 110.7 min
+{"min": 111.07, "it": 37955, "games": 442142, "positions": 26010373, "pos_s": 0, "evals_s": 1780382, "batch": 7870, "waits": 0.73, "pl": 0.0, "vl": 0.0, "bl": 0.0, "lr": 0.0005000000237487257, "owed": 0.0}
+done: 111.3 min, 442142 games, 26010373 searched positions
+== learn (02:43:16)
+{"min": 0.33, "it": 0, "games": 1, "positions": 9, "pos_s": 0, "evals_s": 2271115, "batch": 8191, "waits": 0.69, "pl": 0.0, "vl": 0.0, "bl": 0.0, "lr": 0.0010000000474974513, "owed": 0.0}
+{"min": 0.67, "it": 0, "games": 48, "positions": 719, "pos_s": 35, "evals_s": 2023281, "batch": 8190, "waits": 0.73, "pl": 0.0, "vl": 0.0, "bl": 0.0, "lr": 0.0010000000474974513, "owed": 0.0}
+{"min": 1.0, "it": 0, "games": 392, "positions": 8540, "pos_s": 391, "evals_s": 2074888, "batch": 8180, "waits": 0.73, "pl": 0.0, "vl": 0.0, "bl": 0.0, "lr": 0.0010000000474974513, "owed": 0.0}
+[proxy] exit code 255 after 8s
