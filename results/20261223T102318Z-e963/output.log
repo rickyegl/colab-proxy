@@ -1,0 +1,5 @@
+[colab] Pruned 1 stale local session(s).
+[adopted-pih4f2] gpu-t4-s-usw1b0-jhfxxspih4f2 | Hardware: T4 | Shape: Standard | Variant: GPU
+[root-long1] m-hm-euw4c0-3w0mhmipem8yu | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[root-long2] m-hm-use4b0-1hw61z6k2qxrk | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[proxy] exit code 0 after 0s

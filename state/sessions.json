@@ -27,14 +27,14 @@
     "last_execution": null,
     "running": null
   },
-  "adopted-b9dud7": {
-    "name": "adopted-b9dud7",
+  "adopted-pih4f2": {
+    "name": "adopted-pih4f2",
     "token": "",
-    "url": "https://8080-gpu-l4-s-ut-ass1a1-1qbljixb9dud7-a.asia-southeast1.prod.r.colab.dev",
-    "endpoint": "gpu-l4-s-ut-ass1a1-1qbljixb9dud7",
+    "url": "https://8080-gpu-t4-s-usw1b0-jhfxxspih4f2-b.us-west1.prod.r.colab.dev",
+    "endpoint": "gpu-t4-s-usw1b0-jhfxxspih4f2",
     "token_expires_at": null,
     "variant": "GPU",
-    "accelerator": "L4",
+    "accelerator": "T4",
     "machine_shape": "STANDARD",
     "kernel_id": null,
     "session_id": null,
