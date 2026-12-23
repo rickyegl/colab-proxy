@@ -1,0 +1,27 @@
+37d23ffd36ad2e1b38457a37fc11f552  /content/runs/az/keep/b-before-x5.pt
+{"min": 141.01, "it": 117848, "games": 1344532, "positions": 81349276, "pos_s": 9854, "evals_s": 3063253, "batch": 9919,
+handed over after 20 s
+drwxrwxrwt 3 root root  60 Dec 23 13:18 .
+drwxr-xr-x 6 root root 460 Dec 23 12:07 ..
+drwxr-xr-x 2 root root 420 Dec 23 13:19 root-games
+16G	/dev/shm/root-games
+12:12:32 b: 977.46 minutes to go
+13:19:05 b: 910.92 minutes to go
+resumed at 141.1 min
+going on with 32768 games and 1500000 positions left by the last program
+answers a second, in millions: way: ('inplace', 8, 8) 3.37, ('inplace', 16, 8) 3.34, ('wide', 8, 8) 3.84, ('wide', 4, 8) 3.95, ('wide', 16, 8) 3.62, ('wide', 32, 8) 3.48, ('stages', 8, 8) 3.31, ('local', 16, 8) 3.09 -> ('wide', 4, 8); direct: 0 3.94, 32 3.23, 8 3.38 -> 0; chunk: 4096 3.92, 1073741824 3.90, 2048 3.44, 8192 3.96 -> 8192; way: ('wide', 4, 5) 3.95, ('wide', 4, 8) 3.84, ('wide', 4, 12) 3.77 -> ('wide', 4, 5)
+ms a round of half the games: ('inplace', 8, 8) {"wait": 0.108, "inputs": 0.473, "product in": 0.459, "norms": 0.805, "products": 0.55, "head": 0.297, "rivals": 0.518, "game": 2.404, "question": 0.587, "all": 6.203, "policy": 4908, "value": 8758}
+ms a round of half the games: ('wide', 8, 8) {"wait": 0.112, "inputs": 0.474, "product in": 0.425, "norms": 0.744, "products": 0.506, "head": 0.266, "first": 0.392, "moves": 0.071, "deal": 0.329, "pick": 0.712, "order": 0.322, "go": 1.008, "question": 0.585, "rivals": 0.121, "all": 6.067, "policy": 4866, "value": 8672}
+ms a round of half the games: ('wide', 4, 5) {"wait": 0.109, "inputs": 0.351, "product in": 0.353, "norms": 0.579, "products": 0.428, "head": 0.237, "first": 0.398, "moves": 0.072, "deal": 0.185, "pick": 0.525, "order": 0.187, "go": 0.669, "question": 0.523, "all": 4.616, "policy": 4056, "value": 7279}
+ms for single steps: {"nothing": [0.034, 0.032, 0.031], "a word": [0.029, 0.03, 0.028], "position": [0.062, 0.036, 0.035], "root edges": [0.03, 0.031, 0.028], "path edges": [0.122, 0.108, 0.11], "move": [0.778, 0.274, 0.279], "one move for all": [0.784, 0.105, 0.044], "deal": [0.971, 0.191, 0.162], "inputs": [6.655, 0.807, 0.223]} 1740 MHz, 6251 MHz, 69.39 W, 0x0000000000000004
+the learning step is recorded
+{"min": 142.76, "it": 119509, "games": 1367641, "positions": 82483237, "pos_s": 14056, "evals_s": 3603630, "batch": 11247, "waits": 0.43, "pl": 0.4024, "vl": 0.5658, "bl": 1.0418, "lr": 0.0004390929243527353, "owed": 0.6}
+{"min": 143.09, "it": 119929, "games": 1375255, "positions": 82770128, "pos_s": 14344, "evals_s": 3593186, "batch": 11241, "waits": 0.44, "pl": 0.4038, "vl": 0.566, "bl": 1.0413, "lr": 0.00043895121780224144, "owed": 0.8}
+{"min": 143.42, "it": 120353, "games": 1383120, "positions": 83059147, "pos_s": 14450, "evals_s": 3579255, "batch": 11250, "waits": 0.44, "pl": 0.4042, "vl": 0.5658, "bl": 1.0396, "lr": 0.00043880834709852934, "owed": 0.2}
+100 %, 17472 MiB
+1506 bash /content/dog.sh
+19019 bash cloud/az.sh /content/runs/az /content/runs/az/a/last.pt 1797993120 1798086600
+19026 bash cloud/az.sh /content/runs/az /content/runs/az/a/last.pt 1797993120 1798086600
+37d23ffd36ad2e1b38457a37fc11f552  /home/runner/work/_temp/work/20261223T131814Z-3fa3/xfer_out/az-before-x5.pt
+[proxy] exit code 0 after 224s
+[proxy] transfer ready: 43231727 bytes on branch xfer/20261223T131814Z-3fa3-out
