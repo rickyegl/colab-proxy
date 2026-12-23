@@ -1,0 +1,3 @@
+{"slots": 16384, "questions": 13949.35, "total": 7.22, "ms": {"network": 1.189, "answer": 0.396, "begin": 0.501, "walk0": 1.033, "walk1": 0.657, "walk2": 0.614, "walk3": 0.57, "walk4": 0.515, "walk5": 0.449, "walk6": 0.376, "walk7": 0.325, "question": 0.594}}
+{"slots": 32768, "questions": 28037.2, "total": 14.8, "ms": {"network": 2.565, "answer": 0.477, "begin": 1.033, "walk0": 2.163, "walk1": 1.356, "walk2": 1.224, "walk3": 1.13, "walk4": 1.013, "walk5": 0.858, "walk6": 0.708, "walk7": 0.573, "question": 1.694}}
+[proxy] exit code 0 after 48s
