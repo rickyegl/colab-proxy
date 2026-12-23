@@ -1,0 +1,26 @@
+[root-l4] gpu-l4-s-ut-ass1a0-zk89j51mbw3o | Hardware: L4 | Shape: Standard | Variant: GPU
+[root-long1] m-hm-use1d0-2ej4conc9kov4 | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[root-long2] m-hm-use4b0-1evxyn00qvreo | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+{"teach": false, "min": 436.49, "it": 1488, "games": 2157343, "positions": 68630562, "new": 47113, "
+fd6dda0f37e7d9b82483b68b5e21b4ae  last.pt
+ac556425f9819af751289a8096f11334  log.jsonl
+e1b723472eb7168a67341b61355d929e  total
+13a3bae59033d5c980c6c0114f34178c  command.txt
+{"teach": false, "min": 436.95, "it": 1496, "games": 2544323, "positions": 82438060, "new": 46937, "
+118582f273128224644fc2d8899b79b1  last.pt
+2dcbc5910155157f24737e57682a664a  log.jsonl
+4b4f9adcff1dd35c70341d545a967b5e  total
+9b4c220e54c70a1e50ab594e0bdd1d3d  command.txt
+{"min": 770.89, "it": 768627, "games": 15220433, "positions": 525614280, "pos_s": 11657, "evals_s": 
+2d6d016eb8b3573520d8f3855252b54b  last.pt
+59d0454dde19309e2251242fcf74f0b9  log.jsonl
+7fc609a1cfc1a25373b75b6634b1a2b9  total
+f8ab9f1402629b36161f79eb082b39bb  command.txt
+total 90632
+drwxr-xr-x 2 runner runner     4096 Dec 23 23:46 .
+drwxr-xr-x 5 runner runner     4096 Dec 23 23:46 ..
+-rw-r--r-- 1 runner runner 43755520 Dec 23 23:49 root-l4.tar
+-rw-r--r-- 1 runner runner 24524800 Dec 23 23:47 root-long1.tar
+-rw-r--r-- 1 runner runner 24514560 Dec 23 23:47 root-long2.tar
+[proxy] exit code 0 after 188s
+[proxy] transfer ready: 92794880 bytes on branch xfer/20261223T234545Z-68a7-out
