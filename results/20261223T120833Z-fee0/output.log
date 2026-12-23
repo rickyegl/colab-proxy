@@ -1,0 +1,20 @@
+NVIDIA L4, 0 MiB
+checkpoint ok
+GPU TEST PASSED in 106 s
+answers differ from PyTorch's by at most [0.01128, 0.00913]
+positions until the games part [22, 57, 29, 58, 16, 22, 4, 22, 3, 2] never: 0 of 10 | estimates differ by 0.001185 in the middle and 0.1138 at most, visit shares by 0.0238
+12:12:32 b: 977.46 minutes to go
+answers a second, in millions: local 16x8 3.16, local 32x8 3.21, local 8x8 3.13, inplace 1x8 3.23, inplace 2x8 3.33, inplace 4x8 3.46, inplace 8x8 3.56, inplace 16x8 3.64, stages 32x8 2.99, stages 8x8 3.43, small:inplace 8x8 3.40, small:stages 32x8 2.49, inplace 16x4 3.53, inplace 16x6 3.42, inplace 16x12 3.44, inplace 16x16 3.44; going on with ('inplace', 16, 8)
+ms a round of half the games: ('inplace', 8, 8) {"wait": 0.079, "inputs": 0.563, "product in": 0.362, "norms": 0.635, "products": 0.432, "head": 0.139, "game": 2.271, "question": 0.554, "all": 5.036, "policy": 4482, "value": 9117} ('small:inplace', 8, 8) {"wait": 0.079, "inputs": 0.498, "product in": 0.344, "norms": 0.62, "products": 0.417, "head": 0.133, "game": 2.436, "question": 0.604, "all": 5.132, "policy": 4444
+{"min": 75.33, "it": 60802, "games": 698691, "positions": 42007336, "pos_s": 0, "evals_s": 3178644, "batch": 16927, "waits": 0.63, "pl": 0.0, "vl": 0.0, "bl": 0.0, "lr": 0.0005000000237487257, "owed": 0.0}
+{"min": 75.67, "it": 60802, "games": 698691, "positions": 42007336, "pos_s": 0, "evals_s": 3211020, "batch": 14446, "waits": 0.72, "pl": 0.0, "vl": 0.0, "bl": 0.0, "lr": 0.0005000000237487257, "owed": 0.0}
+{"min": 76.0, "it": 60802, "games": 698692, "positions": 42007357, "pos_s": 1, "evals_s": 3231704, "batch": 14491, "waits": 0.72, "pl": 0.0, "vl": 0.0, "bl": 0.0, "lr": 0.0005000000237487257, "owed": 0.0}
+answers a second, in millions: local 16x8 3.04, local 32x8 2.95, local 8x8 3.03, inplace 1x8 3.08, inplace 2x8 3.19, inplace 4x8 3.19, inplace 8x8 3.31, inplace 16x8 3.25, stages 32x8 3.05, stages 8x8 3.50, small:inplace 8x8 3.29, small:stages 32x8 2.69, stages 8x4 3.47, stages 8x6 3.46, stages 8x12 3.35, stages 8x16 3.21; going on with ('stages', 8, 8)
+ms a round of half the games: ('inplace', 8, 8) {"wait": 0.073, "inputs": 0.504, "product in": 0.375, "norms": 0.601, "products": 0.426, "head": 0.127, "game": 2.437, "question": 0.583, "all": 5.125, "policy": 5230, "value": 9480} ('small:inplace', 8, 8) {"wait": 0.077, "inputs": 0.508, "product in": 0.36, "norms": 0.657, "products": 0.421, "head": 0.122, "game": 2.42, "question": 0.615, "all": 5.179, "policy": 5210,
+{"min": 76.33, "it": 60802, "games": 698697, "positions": 42007477, "pos_s": 5, "evals_s": 3225032, "batch": 17688, "waits": 0.63, "pl": 0.0, "vl": 0.0, "bl": 0.0, "lr": 0.0005000000237487257, "owed": 0.0}
+99 %, 16612 MiB
+1504 bash cloud/az.sh /content/runs/az /content/runs/az/a/last.pt 1797993120 1798086600
+1506 bash /content/dog.sh
+1514 bash cloud/az.sh /content/runs/az /content/runs/az/a/last.pt 1797993120 1798086600
+1519 python3 -u -m rootbot.gpu_exit --out /content/runs/az/b --init /content/runs/az/a/last.pt --H 512 --L 2 --seed 41 --minutes 977.46 --total-minutes 1054.7203178064028 --farm gpu --slots 32768 --first 400000 --no-dominance 0.6 --lr 5e-4 --lr-end 5e-5
+[proxy] exit code 0 after 293s
