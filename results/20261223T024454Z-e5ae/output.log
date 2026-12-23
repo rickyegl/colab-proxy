@@ -1,0 +1,30 @@
+{"budget": 12, "block": 64, "lanes": 1, "advance_ms": 8.051}
+{"budget": 12, "block": 64, "lanes": 2, "advance_ms": 6.833}
+{"budget": 12, "block": 64, "lanes": 4, "advance_ms": 5.775}
+{"budget": 12, "block": 64, "lanes": 8, "advance_ms": 5.101}
+{"budget": 12, "block": 64, "lanes": 16, "advance_ms": 5.049}
+{"budget": 12, "block": 64, "lanes": 32, "advance_ms": 5.676}
+{"budget": 12, "block": 256, "lanes": 1, "advance_ms": 7.912}
+{"budget": 12, "block": 256, "lanes": 2, "advance_ms": 6.903}
+{"budget": 12, "block": 256, "lanes": 4, "advance_ms": 5.75}
+{"budget": 12, "block": 256, "lanes": 8, "advance_ms": 5.153}
+{"budget": 12, "block": 256, "lanes": 16, "advance_ms": 5.156}
+{"budget": 12, "block": 256, "lanes": 32, "advance_ms": 6.079}
+{"budget": 6, "block": 64, "lanes": 1, "advance_ms": 6.793}
+{"budget": 6, "block": 64, "lanes": 2, "advance_ms": 6.022}
+{"budget": 6, "block": 64, "lanes": 4, "advance_ms": 5.226}
+{"budget": 6, "block": 64, "lanes": 8, "advance_ms": 4.39}
+{"budget": 6, "block": 64, "lanes": 16, "advance_ms": 4.27}
+{"budget": 6, "block": 64, "lanes": 32, "advance_ms": 4.794}
+{"budget": 6, "block": 256, "lanes": 1, "advance_ms": 6.627}
+{"budget": 6, "block": 256, "lanes": 2, "advance_ms": 5.855}
+{"budget": 6, "block": 256, "lanes": 4, "advance_ms": 5.058}
+{"budget": 6, "block": 256, "lanes": 8, "advance_ms": 4.511}
+{"budget": 6, "block": 256, "lanes": 16, "advance_ms": 4.381}
+{"budget": 6, "block": 256, "lanes": 32, "advance_ms": 5.069}
+{"copy the state": {"1": 0.881, "2": 0.468, "4": 0.303, "32": 0.132}}
+{"+ redeal": {"1": 1.05, "2": 0.593, "4": 0.382, "32": 0.149}}
+{"+ redeal, inputs": {"1": 7.021, "2": 3.643, "4": 1.945, "32": 0.198}}
+{"+ redeal, 1 move": {"1": 1.082, "2": 0.654, "4": 0.497, "32": 0.309}}
+{"+ redeal, 2 moves": {"1": 1.205, "2": 0.827, "4": 0.755, "32": 0.517}}
+[proxy] exit code 0 after 33s
