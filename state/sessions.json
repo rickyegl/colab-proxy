@@ -26,19 +26,5 @@
     "session_id": null,
     "last_execution": null,
     "running": null
-  },
-  "adopted-bhysmo": {
-    "name": "adopted-bhysmo",
-    "token": "",
-    "url": "https://8080-gpu-t4-s-usw4b1-1coxfuzbhysmo-b.us-west4.prod.r.colab.dev",
-    "endpoint": "gpu-t4-s-usw4b1-1coxfuzbhysmo",
-    "token_expires_at": null,
-    "variant": "GPU",
-    "accelerator": "T4",
-    "machine_shape": "STANDARD",
-    "kernel_id": null,
-    "session_id": null,
-    "last_execution": null,
-    "running": null
   }
 }
