@@ -1,0 +1,24 @@
+total 61152
+drwxr-xr-x 2 root root     4096 Dec 23 00:07 .
+drwxr-xr-x 6 root root     4096 Dec 22 23:23 ..
+-rw-r--r-- 1 root root 46397986 Dec 23 00:07 buffer.npz
+-rw-r--r-- 1 root root  6075723 Dec 23 00:07 last.pt
+-rw-r--r-- 1 root root    30889 Dec 23 00:07 log.jsonl
+-rw-r--r-- 1 root root  2018556 Dec 22 23:34 net-11.bin
+-rw-r--r-- 1 root root  2018556 Dec 22 23:45 net-22.bin
+-rw-r--r-- 1 root root  2018556 Dec 22 23:56 net-33.bin
+-rw-r--r-- 1 root root  2018556 Dec 23 00:07 net.bin
+-rw-r--r-- 1 root root  2018556 Dec 23 00:07 play.bin
+total 61060
+drwxr-xr-x 2 root root     4096 Dec 23 00:08 .
+drwxr-xr-x 6 root root     4096 Dec 22 23:24 ..
+-rw-r--r-- 1 root root 46303008 Dec 23 00:08 buffer.npz
+-rw-r--r-- 1 root root  6075723 Dec 23 00:08 last.pt
+-rw-r--r-- 1 root root    30673 Dec 23 00:08 log.jsonl
+-rw-r--r-- 1 root root  2018556 Dec 22 23:35 net-11.bin
+-rw-r--r-- 1 root root  2018556 Dec 22 23:46 net-22.bin
+-rw-r--r-- 1 root root  2018556 Dec 22 23:57 net-33.bin
+-rw-r--r-- 1 root root  2018556 Dec 23 00:08 net.bin
+-rw-r--r-- 1 root root  2018556 Dec 23 00:08 play.bin
+[proxy] exit code 1 after 29s
+[proxy] transfer ready: 18882038 bytes on branch xfer/20261223T005108Z-429f-out
