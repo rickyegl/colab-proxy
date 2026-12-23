@@ -1,0 +1,2 @@
+S=root-l4; colab ssh -s $S -- 'cat > /content/az/tests/test_farm.py' < tf.py
+colab ssh -s $S -- 'cd /content/az; (ARGS="--groups 2 --fibers 256" setsid nohup bash cloud/az.sh /content/runs/az start/exit-1.pt 1797993120 1798043400 > /content/runs/azjob.txt 2>&1 < /dev/null &); sleep 170; cat /content/runs/azjob.txt /content/runs/az/run.txt; tail -n 4 /content/runs/az/a/run.txt | cut -c1-420; free -g | sed -n 2p; nvidia-smi --query-gpu=utilization.gpu,memory.used,power.draw --format=csv,noheader; ls -la /content/runs/az/a' </dev/null; colab usage
