@@ -1,0 +1,4 @@
+200 s
+{"min": 559.11, "it": 551729, "games": 10603450, "positions": 377545087, "pos_s": 10447, "evals_s": 3176964, "batch": 10972, "waits": 0.43, "pl": 0.3586, "vl": 0.5602, "bl": 1.0202, "lr": 0.
+17474 MiB
+[proxy] exit code 0 after 215s
