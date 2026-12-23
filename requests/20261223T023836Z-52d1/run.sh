@@ -1,0 +1,3 @@
+S=root-l4; colab sessions | grep "\[$S\]" || exit 3
+colab ssh -s $S -- 'pgrep -af "rootbot[.]gpu_exit|cloud/[a]z.sh"; nvidia-smi --query-gpu=utilization.gpu,memory.used --format=csv,noheader; ls -la /content/runs/az/keep/; mkdir -p /content/speedtest/out && tar -xz -C /content/speedtest' < "$IN/pay.tgz"
+colab ssh -s $S -- "pgrep -f 'rootbot[.]gpu_exit' && { echo BUSY; exit 0; }; cd /content/speedtest; (MARKS=4.39e6,7.99e6,11.55e6 setsid nohup bash cloud/trial.sh /content/speedtest/out/t1 /content/runs/az/keep/a.pt 800 > /content/speedtest/out/t1.log 2>&1 < /dev/null &); sleep 50; cat /content/speedtest/out/t1/all.txt" </dev/null
