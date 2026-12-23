@@ -1,0 +1,11 @@
+Wed Dec 23 03:28:56 UTC 2026
+Filesystem      Size  Used Avail Use% Mounted on
+shm              26G     0   26G   0% /dev/shm
+overlay         236G  589M  236G   1% /
+{"min": 30.0, "it": 19880, "games": 236775, "positions": 14070888, "pos_s": 10057, "evals_s": 3112322, "batch": 14238, "waits": 0.7, "pl": 0.4754, "vl": 0.6143, "bl": 0.9877, "lr": 0.0004833748971577734, "owed": 0.3}
+{"min": 30.34, "it": 20176, "games": 240192, "positions": 14273353, "pos_s": 10122, "evals_s": 3118667, "batch": 14238, "waits": 0.71, "pl": 0.4738, "vl": 0.6137, "bl": 0.9882, "lr": 0.0004831905534956604, "owed": 0.9}
+02:32:07 stopped
+02:57:52 b: 812.12 minutes to go
+03:07:04 b: 802.93 minutes to go
+exit-1.pt
+[proxy] exit code 0 after 39s
