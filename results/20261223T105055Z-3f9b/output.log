@@ -1,0 +1,10 @@
+[adopted-pih4f2] gpu-t4-s-usw1b0-jhfxxspih4f2 | Hardware: T4 | Shape: Standard | Variant: GPU
+[root-long1] m-hm-euw4c0-3w0mhmipem8yu | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[root-long2] m-hm-use4b0-1hw61z6k2qxrk | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[colab] Creating session 'root-l4'...
+[colab] Allocation refused (precondition failed). This can mean too many active sessions, or a temporary usage or capacity limit for the requested runtime. Run `colab stop` to free up a session, wait and retry, or try a different accelerator.
+[adopted-pih4f2] gpu-t4-s-usw1b0-jhfxxspih4f2 | Hardware: T4 | Shape: Standard | Variant: GPU
+[root-long1] m-hm-euw4c0-3w0mhmipem8yu | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[root-long2] m-hm-use4b0-1hw61z6k2qxrk | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+NO L4 FOR US
+[proxy] exit code 4 after 8s
