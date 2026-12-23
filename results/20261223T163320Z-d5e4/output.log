@@ -1,0 +1,63 @@
+[root-l4] gpu-l4-s-ut-ass1a0-zk89j51mbw3o | Hardware: L4 | Shape: Standard | Variant: GPU
+[root-long1] m-hm-use1d0-2ej4conc9kov4 | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[root-long2] m-hm-use4b0-1evxyn00qvreo | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+Current balance: 59.63 compute units
+== root-long1:big
+14:45:05 b: 104.90 minutes to go
+16:30:25 b: ended with code 0
+16:30:28 stopped
+16:30:32 the original's final version is saved and checked; stage c goes on from the best network with practice against older bots
+16:30:34 c: 719.42 minutes to go
+original saved and readable at minute 798.1
+make: 'build/libroot.so' is up to date.
+
+
+   4096 Dec 23 16:30 .
+   4096 Dec 23 16:30 ..
+2123019 Dec 23 02:32 a.pt
+4217547 Dec 23 16:30 b.pt
+4217547 Dec 23 16:30 original-final.pt
+
+
+
+  4096 Dec 23 16:30 .
+  4096 Dec 23 16:30 ..
+ 60615 Dec 23 02:32 a.log
+022181 Dec 23 02:32 a.pt
+118116 Dec 23 16:30 b.log
+037925 Dec 23 16:30 b.pt
+039125 Dec 23 16:30 original-final.pt
+{"teach": false, "min": 2.92, "it": 10, "games": 17835, "positions": 573420, "new": 55752, "play": 15.1, "upd": 2.4, "pl": 0.3792, "vl": 0.5943, "bl": 1.0135, "lr": 0.00029901216968782003}
+--out /content/runs/big/c
+--seed 101
+--minutes 719.42
+--no-dominance 0.3
+--rival-share 0.6
+== root-long2:fix
+07:00:16 a: ended with code 0
+07:00:21 b: 569.63 minutes to go
+14:47:53 b: 102.11 minutes to go
+16:30:31 b: ended with code 0
+16:30:36 c: 719.39 minutes to go
+
+
+   4096 Dec 23 16:30 .
+   4096 Dec 23 16:30 ..
+2123019 Dec 23 07:00 a.pt
+4217547 Dec 23 16:30 b.pt
+
+
+
+  4096 Dec 23 16:30 .
+  4096 Dec 23 16:30 ..
+116221 Dec 23 07:00 a.log
+022181 Dec 23 07:00 a.pt
+117617 Dec 23 16:30 b.log
+037925 Dec 23 16:30 b.pt
+{"teach": false, "min": 2.91, "it": 10, "games": 13507, "positions": 429036, "new": 41510, "play": 15.2, "upd": 2.3, "pl": 0.3654, "vl": 0.5612, "bl": 1.0185, "lr": 0.0002990184355906054}
+--out /content/runs/fix/c
+--seed 91
+--minutes 719.39
+--no-dominance 0.6
+--rival-share 0.6
+[proxy] exit code 0 after 5s
