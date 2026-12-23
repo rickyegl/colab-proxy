@@ -1,0 +1,8 @@
+[colab] Stopping session 'root-l4'...
+[colab] Session terminated.
+[root-long1] m-hm-use1d0-2ej4conc9kov4 | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[root-long2] m-hm-use4b0-1evxyn00qvreo | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+Current balance: 36.07 compute units
+Usage rate: 0.52/hr
+Active assignments: 2
+[proxy] exit code 0 after 6s

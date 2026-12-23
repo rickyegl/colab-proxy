@@ -1,18 +1,4 @@
 {
-  "root-l4": {
-    "name": "root-l4",
-    "token": "",
-    "url": "https://8080-gpu-l4-s-ut-ass1a0-zk89j51mbw3o-a.asia-southeast1.prod.r.colab.dev",
-    "endpoint": "gpu-l4-s-ut-ass1a0-zk89j51mbw3o",
-    "token_expires_at": null,
-    "variant": "GPU",
-    "accelerator": "L4",
-    "machine_shape": "STANDARD",
-    "kernel_id": null,
-    "session_id": null,
-    "last_execution": null,
-    "running": null
-  },
   "root-long1": {
     "name": "root-long1",
     "token": "",
