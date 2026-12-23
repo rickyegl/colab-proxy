@@ -1,0 +1,1 @@
+colab ssh -s root-l4 -- 'R=/content/runs/az; tail -n 3 $R/run.txt; grep -E "^(answers a second|ms a round)" $R/b/run.txt; grep -v "^{" $R/b/run.txt | tail -n 6 | cut -c1-300; tail -n 2 $R/b/log.jsonl; nvidia-smi --query-gpu=utilization.gpu,memory.used --format=csv,noheader' </dev/null; colab usage
