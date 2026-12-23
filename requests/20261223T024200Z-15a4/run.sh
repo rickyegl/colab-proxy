@@ -1,0 +1,1 @@
+colab ssh -s root-l4 -- 'cd /content/speedtest/out; tail -n 60 t1/all.txt | cut -c1-900; for f in $(ls -t t1/*.txt | head -2); do echo "## $f"; tail -n 6 $f | cut -c1-400; done; nvidia-smi --query-gpu=utilization.gpu,memory.used,power.draw,clocks.sm --format=csv,noheader' </dev/null
