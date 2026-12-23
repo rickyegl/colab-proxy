@@ -1,0 +1,2 @@
+colab sessions; colab usage | head -1
+for S in root-long1:big root-long2:fix; do echo "== $S"; colab ssh -s ${S%:*} -- "R=/content/runs/${S#*:}; tail -n 5 \$R/run.txt; cat /content/runs/after.txt 2>/dev/null; ls -la \$R/keep \$R/slim | cut -c25-; tail -n 1 \$R/c/log.jsonl | cut -c1-230; pgrep -af '[r]ootbot.fast' | grep -o '\-\-out [^ ]*\|--seed [0-9]*\|--no-dominance [0-9.]*\|--rival-share [0-9.]*\|--minutes [0-9.]*'" </dev/null; done
