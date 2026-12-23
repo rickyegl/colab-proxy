@@ -1,0 +1,20 @@
+make: 'build/libroot.so' is up to date.
+00:41:15 a: 110.74 minutes to go
+{"min": 1.67, "it": 282, "games": 5418, "positions": 292344, "pos_s": 6146, "evals_s": 1248595, "batch": 3071, "waits_cpu": 0.29, "waits_gpu": 0.58, "pl": 0.9616, "vl": 0.5717, "bl": 0.9699, "lr": 0.0009864567695268916, "owed": 0.2}
+{"min": 2.0, "it": 402, "games": 6636, "positions": 374129, "pos_s": 4089, "evals_s": 1322142, "batch": 3072, "waits_cpu": 0.29, "waits_gpu": 0.61, "pl": 0.9568, "vl": 0.5753, "bl": 0.9703, "lr": 0.00098374696388644, "owed": 0.0}
+{"min": 2.33, "it": 501, "games": 7851, "positions": 441846, "pos_s": 3384, "evals_s": 1332672, "batch": 3072, "waits_cpu": 0.3, "waits_gpu": 0.62, "pl": 0.9497, "vl": 0.5771, "bl": 0.9766, "lr": 0.0009810343660673815, "owed": 0.2}
+{"min": 2.67, "it": 630, "games": 9435, "positions": 530315, "pos_s": 4422, "evals_s": 1314543, "batch": 3071, "waits_cpu": 0.3, "waits_gpu": 0.6, "pl": 0.935, "vl": 0.5778, "bl": 0.9793, "lr": 0.0009783310596966457, "owed": 0.8}
+Mem:              52           6          42           0           4          46
+30 %, 4016 MiB, 47.37 W
+total 28152
+drwxr-xr-x 2 root root     4096 Dec 23 00:41 .
+drwxr-xr-x 5 root root     4096 Dec 23 00:41 ..
+-rw-r--r-- 1 root root 14408421 Dec 23 00:41 last.pt
+-rw-r--r-- 1 root root     1760 Dec 23 00:43 log.jsonl
+-rw-r--r-- 1 root root 14394108 Dec 23 00:41 net.bin
+-rw-r--r-- 1 root root     1790 Dec 23 00:43 run.txt
+-rw-r--r-- 1 root root       19 Dec 23 00:41 total
+Current balance: 105.89 compute units
+Usage rate: 3.25/hr
+Active assignments: 3
+[proxy] exit code 0 after 177s
