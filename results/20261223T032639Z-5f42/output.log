@@ -1,0 +1,30 @@
+answers a second, in millions: local 16x8 2.93, local 32x8 2.94, local 8x8 2.88, inplace 1x8 2.97, inplace 2x8 3.05, inplace 4x8 3.21, inplace 8x8 3.33, inplace 16x8 3.43, inplace 16x4 3.31, inplace 1
+answers a second, in millions: local 16x8 3.07, local 32x8 2.96, local 8x8 3.05, inplace 1x8 3.09, inplace 2x8 3.21, inplace 4x8 3.26, inplace 8x8 3.34, inplace 16x8 3.27, inplace 8x4 3.31, inplace 8x
+the learning step is recorded
+answers a second, in millions: local 16x8 3.04, local 32x8 2.89, local 8x8 3.02, inplace 1x8 3.06, inplace 2x8 3.17, inplace 4x8 3.22, inplace 8x8 3.30, inplace 16x8 3.23, inplace 8x4 3.19, inplace 8x
+{"min": 13.34, "it": 4809, "games": 63470, "positions": 3782630, "pos_s": 6897, "evals_s": 3211183, "batch": 16183, "waits": 0.74, "pl": 0.4752, "vl": 0.606, "bl": 0.9868, "lr": 0.0004926111432723701, "owed": 0.6}
+{"min": 14.67, "it": 5592, "games": 73444, "positions": 4317206, "pos_s": 10350, "evals_s": 3180353, "batch": 15996, "waits": 0.74, "pl": 0.4794, "vl": 0.6112, "bl": 0.9901, "lr": 0.0004918725462630391, "owed": 0.7}
+{"min": 16.0, "it": 7187, "games": 91533, "positions": 5405861, "pos_s": 12512, "evals_s": 3110608, "batch": 16002, "waits": 0.73, "pl": 0.4784, "vl": 0.611, "bl": 0.986, "lr": 0.0004911333089694381, "owed": 0.4}
+{"min": 17.34, "it": 8182, "games": 102794, "positions": 6086167, "pos_s": 8272, "evals_s": 3215939, "batch": 16089, "waits": 0.73, "pl": 0.4834, "vl": 0.6115, "bl": 0.9902, "lr": 0.0004903940134681761, "owed": 1.9}
+{"min": 18.67, "it": 9513, "games": 118431, "positions": 6994153, "pos_s": 12321, "evals_s": 3121759, "batch": 15979, "waits": 0.74, "pl": 0.4821, "vl": 0.6133, "bl": 0.9878, "lr": 0.0004896562313660979, "owed": 1.0}
+{"min": 20.0, "it": 10723, "games": 131948, "positions": 7819696, "pos_s": 9296, "evals_s": 3180922, "batch": 16075, "waits": 0.73, "pl": 0.4801, "vl": 0.611, "bl": 0.9873, "lr": 0.0004889177507720888, "owed": 0.3}
+{"min": 21.34, "it": 11917, "games": 145829, "positions": 8635213, "pos_s": 11214, "evals_s": 3152103, "batch": 15999, "waits": 0.73, "pl": 0.4819, "vl": 0.6123, "bl": 0.9893, "lr": 0.00048817816423252225, "owed": 0.9}
+{"min": 22.67, "it": 13195, "games": 160318, "positions": 9507512, "pos_s": 10152, "evals_s": 3163505, "batch": 16036, "waits": 0.73, "pl": 0.4786, "vl": 0.6116, "bl": 0.9898, "lr": 0.000487439421704039, "owed": 0.7}
+{"min": 24.0, "it": 14371, "games": 173853, "positions": 10310345, "pos_s": 10139, "evals_s": 3152568, "batch": 16032, "waits": 0.72, "pl": 0.4787, "vl": 0.6117, "bl": 0.9873, "lr": 0.0004866998933721334, "owed": 0.7}
+{"min": 25.34, "it": 15625, "games": 188192, "positions": 11166834, "pos_s": 10652, "evals_s": 3140414, "batch": 16019, "waits": 0.73, "pl": 0.4756, "vl": 0.6128, "bl": 0.9885, "lr": 0.00048596051055938005, "owed": 1.3}
+{"min": 26.67, "it": 16838, "games": 202015, "positions": 11994239, "pos_s": 10305, "evals_s": 3148023, "batch": 16026, "waits": 0.73, "pl": 0.4769, "vl": 0.6121, "bl": 0.9877, "lr": 0.00048522200086154044, "owed": 0.3}
+{"min": 28.0, "it": 18064, "games": 216087, "positions": 12830986, "pos_s": 10482, "evals_s": 3125317, "batch": 14236, "waits": 0.71, "pl": 0.4761, "vl": 0.613, "bl": 0.9875, "lr": 0.0004844839859288186, "owed": 0.0}
+02:57:52 b: 812.12 minutes to go
+03:07:04 b: 802.93 minutes to go
+100 %, 16746 MiB
+Mem:              52           2          44           0           5          50
+total 56288
+drwxr-xr-x 2 runner runner     4096 Dec 23 03:27 .
+drwxr-xr-x 5 runner runner     4096 Dec 23 03:26 ..
+-rw-r--r-- 1 runner runner 43231727 Dec 23 03:27 before.pt
+-rw-r--r-- 1 runner runner 14394108 Dec 23 03:27 new.bin
+Current balance: 96.95 compute units
+Usage rate: 3.25/hr
+Active assignments: 3
+[proxy] exit code 0 after 22s
+[proxy] transfer ready: 57625835 bytes on branch xfer/20261223T032639Z-5f42-out
