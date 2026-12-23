@@ -1,0 +1,1 @@
+colab ssh -s root-l4 -- 'date -u; ls -t /content/az2 | head -20; ls -t /content/runs/az | head; tail -n 14 /content/runs/az/*.log 2>/dev/null | cut -c1-420; nvidia-smi --query-gpu=utilization.gpu,memory.used,power.draw,clocks.sm,clocks.mem --format=csv,noheader; free -g | head -2; ps aux | grep gpu_exi[t] | cut -c1-700 | head -3; nproc' </dev/null
