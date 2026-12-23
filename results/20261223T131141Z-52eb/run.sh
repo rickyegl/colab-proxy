@@ -1,0 +1,2 @@
+S=root-l4; colab ssh -s $S -- 'mkdir -p /content/x5 && tar -xz -C /content/x5' < "$IN/x5.tgz"
+colab ssh -s $S -- 'cd /content/x5/az5; make -s build/libroot.so build/libgpufarm.so 2>&1 | grep -wi error; ls build; df -h /dev/shm | tail -1; free -g | sed -n 2p; t=$SECONDS; timeout 420 python3 -m tests.test_gpufarm > /content/test5.txt 2>&1; echo "test ended with $? after $((SECONDS-t)) s"; tail -n 12 /content/test5.txt | cut -c1-600; nvidia-smi --query-gpu=memory.used --format=csv,noheader; tail -n 1 /content/runs/az/b/log.jsonl | cut -c1-200' </dev/null
