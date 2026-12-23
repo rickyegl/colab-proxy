@@ -1,0 +1,1 @@
+colab ssh -s root-l4 -- 'date -u; ls -la /content/runs/az/b /content/runs/az/slim | head -30; tail -n 16 /content/runs/az/run.txt | cut -c1-420; nvidia-smi --query-gpu=power.draw,clocks.sm --format=csv,noheader' </dev/null
