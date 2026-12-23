@@ -1,0 +1,1 @@
+colab ssh -s root-l4 -- 'pkill -f "rootbot[.]gpu_exit"; pkill -f "cloud/[t]rial"; sleep 1; cd /content/speedtest/v2; mkdir -p build; cp ../build/*.so build/; make -s -j2 build/libgpufarm.so build/libroot.so; (setsid nohup timeout 150 python3 -m cloud.lanes /content/runs/az/keep/a.pt > ../out/lanes.txt 2>&1 < /dev/null &); sleep 28; cat ../out/lanes.txt | cut -c1-600' </dev/null
