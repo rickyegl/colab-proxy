@@ -1,0 +1,40 @@
+NVIDIA L4, 580.82.07, 0 MiB, 0 %, 72.00 W
+== build (02:39:12)
+-- build: code 0 after 20 s
+== same (02:39:32)
+-- same: code 0 after 50 s
+answers differ from PyTorch's by at most [0.00879, 0.00823] with 3051 references used
+positions until the games part [66, 57, 4, 55, 69, 22, 6, 51, 42, 5] never: 0 of 10 | estimates differ by at most 0.098 visit shares by 0.0625
+== parts (02:40:22)
+-- parts: code 0 after 34 s
+{"parts": {"first layer, value": 0.596, "network, value": 0.853, "first layer, policy": 0.246, "network, policy": 0.438, "game, search and inputs": 6.251}, "unit": "ms a round", "policy": 5432, "value": 10473, "changed_inputs": 43.1, "from_reference": 0.66}
+{"learn": 2048, "recorded": false, "ms": 8.89, "of_it_cpu": 8.89, "loss": [18.087, 1.061, 18.01]}
+the learning step is recorded
+{"learn": 2048, "recorded": true, "ms": 2.68, "of_it_cpu": 1.76, "loss": [17.961, 0.84, 14.713]}
+{"learn": 4096, "recorded": false, "ms": 9.02, "of_it_cpu": 9.02, "loss": [17.869, 0.759, 11.831]}
+the learning step is recorded
+{"learn": 4096, "recorded": true, "ms": 4.28, "of_it_cpu": 2.52, "loss": [17.812, 0.726, 9.445]}
+{"learn": 8192, "recorded": false, "ms": 8.97, "of_it_cpu": 8.85, "loss": [17.773, 0.711, 7.312]}
+the learning step is recorded
+{"learn": 8192, "recorded": true, "ms": 8.7, "of_it_cpu": 4.49, "loss": [17.74, 0.703, 5.415]}
+== sweep (02:40:56)
+-- sweep: code 0 after 99 s
+{"farm": "gpu", "slots": "16384", "budget": "12", "groups": "2", "block": "64", "games": 0, "evals": 1748844, "policy": 582387, "value": 1166457, "rounds": 220, "waits": 0.78, "memory": 9.0}
+{"farm": "gpu", "slots": "16384", "budget": "12", "groups": "2", "block": "32", "games": 0, "evals": 1739857, "policy": 578713, "value": 1161144, "rounds": 218, "waits": 0.8, "memory": 9.0}
+{"farm": "gpu", "slots": "16384", "budget": "12", "groups": "2", "block": "128", "games": 0, "evals": 1705495, "policy": 567629, "value": 1137866, "rounds": 214, "waits": 0.8, "memory": 9.0}
+{"farm": "gpu", "slots": "16384", "budget": "6", "groups": "2", "block": "64", "games": 0, "evals": 1681221, "policy": 559621, "value": 1121600, "rounds": 268, "waits": 0.74, "memory": 9.0}
+{"farm": "gpu", "slots": "24576", "budget": "12", "groups": "2", "block": "64", "games": 0, "evals": 2177958, "policy": 726815, "value": 1451142, "rounds": 183, "waits": 0.82, "memory": 13.0}
+{"farm": "gpu", "slots": "8192", "budget": "12", "groups": "2", "block": "64", "games": 0, "evals": 1006838, "policy": 335770, "value": 671068, "rounds": 252, "waits": 0.76, "memory": 4.9}
+== resume (02:42:35)
+## t1/resume.txt
+resumed at 110.7 min
+{"min": 111.07, "it": 37955, "games": 442142, "positions": 26010373, "pos_s": 0, "evals_s": 1780382, "batch": 7870, "waits": 0.73, "pl": 0.0, "vl": 0.0, "bl": 0.0, "lr": 0.0005000000237487257, "owed": 0.0}
+## t1/all.txt
+{"farm": "gpu", "slots": "16384", "budget": "12", "groups": "2", "block": "32", "games": 0, "evals": 1739857, "policy": 578713, "value": 1161144, "rounds": 218, "waits": 0.8, "memory": 9.0}
+{"farm": "gpu", "slots": "16384", "budget": "12", "groups": "2", "block": "128", "games": 0, "evals": 1705495, "policy": 567629, "value": 1137866, "rounds": 214, "waits": 0.8, "memory": 9.0}
+{"farm": "gpu", "slots": "16384", "budget": "6", "groups": "2", "block": "64", "games": 0, "evals": 1681221, "policy": 559621, "value": 1121600, "rounds": 268, "waits": 0.74, "memory": 9.0}
+{"farm": "gpu", "slots": "24576", "budget": "12", "groups": "2", "block": "64", "games": 0, "evals": 2177958, "policy": 726815, "value": 1451142, "rounds": 183, "waits": 0.82, "memory": 13.0}
+{"farm": "gpu", "slots": "8192", "budget": "12", "groups": "2", "block": "64", "games": 0, "evals": 1006838, "policy": 335770, "value": 671068, "rounds": 252, "waits": 0.76, "memory": 4.9}
+== resume (02:42:35)
+99 %, 11790 MiB, 71.14 W, 2025 MHz
+[proxy] exit code 0 after 49s
