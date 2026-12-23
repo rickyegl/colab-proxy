@@ -1,0 +1,26 @@
+Wed Dec 23 03:14:06 UTC 2026
+/content/runs/az/b:
+total 56316
+drwxr-xr-x 2 root root     4096 Dec 23 03:13 .
+drwxr-xr-x 6 root root     4096 Dec 23 02:57 ..
+-rw-r--r-- 1 root root 43231727 Dec 23 03:13 last.pt
+-rw-r--r-- 1 root root    10401 Dec 23 03:13 log.jsonl
+-rw-r--r-- 1 root root 14394108 Dec 23 03:13 net.bin
+-rw-r--r-- 1 root root    11053 Dec 23 03:13 run.txt
+-rw-r--r-- 1 root root       18 Dec 23 02:57 total
+
+/content/runs/az/slim:
+total 14180
+drwxr-xr-x 2 root root    4096 Dec 23 03:12 .
+drwxr-xr-x 6 root root    4096 Dec 23 02:57 ..
+-rw-r--r-- 1 root root   79141 Dec 23 02:57 a.log
+-rw-r--r-- 1 root root 7207125 Dec 23 02:57 a.pt
+-rw-r--r-- 1 root root    9110 Dec 23 03:12 b.log
+-rw-r--r-- 1 root root 7207125 Dec 23 03:12 b.pt
+00:41:15 a: 110.74 minutes to go
+02:32:04 a: ended with code 0
+02:32:07 stopped
+02:57:52 b: 812.12 minutes to go
+03:07:04 b: 802.93 minutes to go
+71.70 W, 1620 MHz
+[proxy] exit code 0 after 3s
