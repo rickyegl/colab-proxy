@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/content/speedtest/v4/cloud/stages.py", line 7, in <module>
+    f = GpuFarm(net.pi, net.val, slots, 200, 0.25, 0.2, 0.5, 7, "cuda", 100000, 1, budget=8, lanes=32, edges=2560, recs=128); [f.round() for _ in range(900)]; k = 64
+  File "/content/speedtest/v4/rootbot/gpufarm.py", line 70, in __init__
+    o = z(6, torch.int32); s.q.run("k_sizes", 1, 32, u64(o.data_ptr())); assert o.tolist() == list(sz), (o.tolist(), list(sz))
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ([1360, 72, 28, 632, 840, 272], [1344, 72, 28, 632, 840, 272])
+[proxy] exit code 0 after 47s
