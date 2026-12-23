@@ -1,0 +1,67 @@
+[root-long1] m-hm-euw4c0-3w0mhmipem8yu | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[root-long2] m-hm-use4b0-1hw61z6k2qxrk | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+Current balance: 73.92 compute units
+Usage rate: 0.52/hr
+Active assignments: 2
+== root-long1:big
+837.6320525129636
+02:32:16 a: ended with code 0
+02:32:22 b: 837.63 minutes to go
+{"teach": false, "min": 549.1, "it": 1894, "games": 1825391, "positions": 108493165, "new": 55844, "play": 15.1, "upd": 2.1, "pl": 0.3272, "vl": 0.5857, "bl": 0.9729, "lr": 0.00020516446475947166}
+43041 bash cloud/big.sh /content/runs/big hybrid start/ppo-1.pt 1797993120 1798043400 45
+67228 bash cloud/big.sh /content/runs/big hybrid start/ppo-1.pt 1797993120 1798043400 45
+67233 python3 -u -m rootbot.fast_exit --out /content/runs/big/b --init /content/runs/big/b/start.pt --seed 31 --sims 200 --minutes 837.63 --total-minutes 837.6320525129636 --reuse 3 --buffer 1500000 --keep 300000 --explore 0.5 --sharp 2 --qmix 0.7 --lr 5e-4 --lr-end 5e-5
+ 11:41:34 up 13:26,  0 user,  load average: 8.30, 8.36, 8.35
+Wed Dec 23 11:41:34 UTC 2026
+/content/runs/big/b:
+total 63800
+drwxr-xr-x 2 root root     4096 Dec 23 11:41 .
+drwxr-xr-x 7 root root     4096 Dec 23 02:32 ..
+-rw-r--r-- 1 root root 24217547 Dec 23 11:39 last.pt
+-rw-r--r-- 1 root root   368508 Dec 23 11:41 log.jsonl
+-rw-r--r-- 1 root root  8065788 Dec 23 11:41 net.bin
+-rw-r--r-- 1 root root  8065788 Dec 23 11:41 play.bin
+-rw-r--r-- 1 root root   368508 Dec 23 11:41 run.txt
+-rw-r--r-- 1 root root  8072285 Dec 23 02:32 start.pt
+-rw-r--r-- 1 root root  8065788 Dec 23 02:32 start.tmp.bin
+-rw-r--r-- 1 root root  8072285 Dec 23 02:32 start.tmp.pt
+-rw-r--r-- 1 root root       18 Dec 23 02:32 total
+
+/content/runs/big/keep:
+total 59152
+drwxr-xr-x 2 root root     4096 Dec 23 11:39 .
+drwxr-xr-x 7 root root     4096 Dec 23 02:32 ..
+-rw-r--r-- 1 root root 12123019 Dec 23 02:32 a.pt
+-rw-r--r-- 1 root root 24217547 Dec 23 06:54 b-safety.pt
+-rw-r--r-- 1 root root 24217547 Dec 23 11:39 b.pt
+== root-long2:fix
+569.6350297172864
+07:00:16 a: ended with code 0
+07:00:21 b: 569.63 minutes to go
+{"teach": false, "min": 280.92, "it": 971, "games": 945113, "positions": 52664868, "new": 56406, "play": 15.1, "upd": 2.0, "pl": 0.3451, "vl": 0.56, "bl": 0.9989, "lr": 0.000278305005118894}
+78813 bash cloud/big.sh /content/runs/fix hybrid start/fix0.pt 1798009200 1798043400 1
+134311 bash cloud/big.sh /content/runs/fix hybrid start/fix0.pt 1798009200 1798043400 1
+134316 python3 -u -m rootbot.fast_exit --out /content/runs/fix/b --init /content/runs/fix/b/start.pt --seed 61 --sims 200 --minutes 569.63 --total-minutes 569.6350297172864 --reuse 3 --buffer 1500000 --keep 300000 --explore 0.5 --sharp 2 --qmix 0.7 --no-dominance 0.6 --lr 5e-4 --lr-end 5e-5
+ 11:41:36 up 13:22,  0 user,  load average: 8.32, 8.34, 8.29
+Wed Dec 23 11:41:36 UTC 2026
+/content/runs/fix/b:
+total 63448
+drwxr-xr-x 2 root root     4096 Dec 23 11:41 .
+drwxr-xr-x 7 root root     4096 Dec 23 07:00 ..
+-rw-r--r-- 1 root root 24217547 Dec 23 11:40 last.pt
+-rw-r--r-- 1 root root   187479 Dec 23 11:41 log.jsonl
+-rw-r--r-- 1 root root  8065788 Dec 23 11:41 net.bin
+-rw-r--r-- 1 root root  8065788 Dec 23 11:41 play.bin
+-rw-r--r-- 1 root root   187479 Dec 23 11:41 run.txt
+-rw-r--r-- 1 root root  8072285 Dec 23 07:00 start.pt
+-rw-r--r-- 1 root root  8065788 Dec 23 07:00 start.tmp.bin
+-rw-r--r-- 1 root root  8072285 Dec 23 07:00 start.tmp.pt
+-rw-r--r-- 1 root root       18 Dec 23 07:00 total
+
+/content/runs/fix/keep:
+total 35500
+drwxr-xr-x 2 root root     4096 Dec 23 11:38 .
+drwxr-xr-x 7 root root     4096 Dec 23 07:00 ..
+-rw-r--r-- 1 root root 12123019 Dec 23 07:00 a.pt
+-rw-r--r-- 1 root root 24217547 Dec 23 11:38 b.pt
+[proxy] exit code 0 after 7s
