@@ -1,0 +1,13 @@
+checked 2026-12-23T23:44:04Z
+Current balance: 36.34 compute units
+Usage rate: 3.25/hr
+Active assignments: 3
+12:12:32 b: 977.46 minutes to go
+13:19:05 b: 910.92 minutes to go
+{"min": 765.22, "it": 762843, "games": 15097116, "positions": 521665712, "pos_s": 11586, "evals_s": 3517393, "batch": 10873, "waits": 0.41, "pl": 0.3433, "vl": 0.5654, "bl": 1.0196, "lr": 0.0001735151745378971, "owed": 0.3}
+{"min": 765.56, "it": 763195, "games": 15104498, "positions": 521906317, "pos_s": 12028, "evals_s": 3539000, "batch": 10875, "waits": 0.41, "pl": 0.343, "vl": 0.5661, "bl": 1.0215, "lr": 0.0001733729150146246, "owed": 0.7}
+make: 'build/libroot.so' is up to date.
+make: 'build/libroot.so' is up to date.
+ 23:44:04 up 11:37,  0 user,  load average: 1.32, 1.20, 1.19
+Mem:              52           2          40           0          10          49
+100 %, 17474 MiB
