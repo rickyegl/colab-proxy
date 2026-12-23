@@ -1,0 +1,6 @@
+{"slots": 32768, "budget": 8, "lanes": 16, "evals_s": 2576648, "value_s": 1715798, "rounds": 185.6, "mem": 11.6504192}
+{"slots": 49152, "budget": 8, "lanes": 16, "evals_s": 2609625, "value_s": 1742543, "rounds": 127.0, "mem": 17.337732096}
+{"slots": 49152, "budget": 12, "lanes": 32, "evals_s": 2660024, "value_s": 1774368, "rounds": 114.0, "mem": 17.337732096}
+{"lanes": 32, "ms": 4.43, "kcycles": {"answer": [165.5, 198.9], "play move": [74.8, 251.3], "new sim+load": [885.8, 1645.4], "leaf stored": [120.2, 443.0], "node check": [318.6, 937.0], "choose": [338.7, 839.2], "apply": [860.0, 2932.2], "child": [13.9, 175.0], "before ask(encode)": [1288.4, 3044.6], "diff+write": [110.1, 351.9], "rest": [264.6, 1067.0], "-": [0.0, 0.0]}}
+{"lanes": 8, "ms": 4.54, "kcycles": {"answer": [77.1, 143.6], "play move": [25.7, 216.4], "new sim+load": [670.1, 1337.0], "leaf stored": [65.0, 246.3], "node check": [104.8, 436.1], "choose": [175.3, 414.7], "apply": [514.6, 1676.6], "child": [9.9, 117.3], "before ask(encode)": [858.9, 2269.8], "diff+write": [92.2, 261.6], "rest": [150.2, 774.4], "-": [0.0, 0.0]}}
+[proxy] exit code 0 after 108s
