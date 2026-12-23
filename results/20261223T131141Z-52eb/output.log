@@ -1,0 +1,12 @@
+libgpufarm.so
+libroot.so
+shm              26G     0   26G   0% /dev/shm
+Mem:              52           2          45           0           5          50
+test ended with 0 after 273 s
+answers differ from PyTorch's by at most [0.01011, 0.00972]
+positions until the games part [22, 57, 29, 58, 16, 22, 4, 22, 3, 2] never: 0 of 10 | estimates differ by 0.001185 in the middle and 0.1138 at most, visit shares by 0.0238
+uneven tables: rivals' answers differ from their own networks' by at most 0.00953; 1505 games, 1505 with one seat kept, by faction [0.51, 0.24, 0.0, 0.25]
+44739 rival moves: log-likelihood off by -0.1 standard errors under the rival's own policy, -207 under another's; rivals drawn [0.34, 0.31, 0.35]
+16748 MiB
+{"min": 140.01, "it": 116960, "games": 1334413, "positions": 80742903, "pos_s": 8817, "evals_s": 2652933, "batch": 9910, "waits": 0.5, "pl": 0.4013, "vl": 0.5671, "bl": 1.0419, "lr": 0.000440265226643
+[proxy] exit code 0 after 341s
