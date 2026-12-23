@@ -1,0 +1,1 @@
+colab sessions; colab usage; for x in root-l4:az root-long1:big root-long2:fix; do colab ssh -s ${x%%:*} -- "uptime -s; tail -n 1 \$(ls -t /content/runs/${x#*:}/*/log.jsonl | head -1) | cut -c1-90; date -u +%T" </dev/null; done
