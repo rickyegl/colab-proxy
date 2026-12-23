@@ -1,0 +1,2 @@
+mkdir -p "$XFER_OUT"; S=root-l4; colab ssh -s $S -- 'grep -v "^{" /content/runs/az/b/run.txt | tail -4 | cut -c1-200; awk "NR%4==0" /content/runs/az/b/log.jsonl | tail -n 12 | cut -c1-300; tail -n 2 /content/runs/az/run.txt; nvidia-smi --query-gpu=utilization.gpu,memory.used --format=csv,noheader; free -g | sed -n 2p' </dev/null
+colab ssh -s $S -- 'cat /content/runs/az/b/net.bin' </dev/null > "$XFER_OUT/new.bin"; colab ssh -s $S -- 'cat /content/match/before.pt' </dev/null > "$XFER_OUT/before.pt"; ls -la "$XFER_OUT"; colab usage
