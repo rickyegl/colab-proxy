@@ -1,0 +1,12 @@
+{"min": 61.84, "it": 24083, "steps": 789151744, "games": 3334847, "sps": 212685, "play": 0.22, "win": [0.09, 0.39, 0.52,
+{"min": 62.09, "it": 24180, "steps": 792330240, "games": 3348281, "sps": 212681, "play": 0.22, "win": [0.12, 0.27, 0.6, 
+03:34:52 a: 205.12 minutes to go
+{"teach": false, "min": 0.56, "it": 2, "games": 2912, "positions": 171611, "new": 83549, "play": 15.1, "upd": 1.7, "pl": 0.3645, "vl": 0.5905, "bl": 1.0008, "lr": 0.0006991860658079679}
+{"teach": false, "min": 0.84, "it": 3, "games": 4246, "positions": 250382, "new": 78771, "play": 15.1, "upd": 2.0, "pl": 0.3671, "vl": 0.5871, "bl": 1.0001, "lr": 0.000698364544814778}
+78847 python3 -u -m rootbot.fast_exit --out /content/runs/fix/a --init /content/runs/fix/a/start.pt --seed 61 --sims 200 --minutes 205.12 --total-minutes 205.1207729736964 --reuse 3 --buffer 1500000 --keep 300000 --explore 0.5 --sharp 2 --qmix 0.7 --no-dominance 0.6 --lr 7e-4 --lr-end 1e-4
+total 31544
+drwxr-xr-x 2 runner runner     4096 Dec 23 03:35 .
+drwxr-xr-x 5 runner runner     4096 Dec 23 03:34 ..
+-rw-r--r-- 1 runner runner 32289493 Dec 23 03:35 ppo-stopped.pt
+[proxy] exit code 0 after 90s
+[proxy] transfer ready: 32289493 bytes on branch xfer/20261223T033401Z-03c2-out
