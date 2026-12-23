@@ -1,0 +1,16 @@
+[root-long1] m-hm-euw4c0-3w0mhmipem8yu | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+[root-long2] m-hm-use4b0-1hw61z6k2qxrk | Hardware: CPU | Shape: High-RAM | Variant: DEFAULT
+cat: /tmp/duels.txt: No such file or directory
+bash: line 1: cd: /content/big: No such file or directory
+cat: /content/runs/big/run.txt: No such file or directory
+tail: cannot open '/content/runs/big/a*/run.txt' for reading: No such file or directory
+ 00:21:48 up  2:07,  0 user,  load average: 8.21, 8.25, 8.22
+cat: /tmp/duels.txt: No such file or directory
+bash: line 1: cd: /content/big: No such file or directory
+cat: /content/runs/big/run.txt: No such file or directory
+tail: cannot open '/content/runs/big/a*/run.txt' for reading: No such file or directory
+ 00:22:42 up  2:03,  0 user,  load average: 8.27, 8.27, 8.27
+Current balance: 106.26 compute units
+Usage rate: 0.52/hr
+Active assignments: 2
+[proxy] exit code 0 after 109s
