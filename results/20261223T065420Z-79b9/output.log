@@ -1,0 +1,35 @@
+837.6320525129636
+01:03:05 a: 88.91 minutes to go
+02:32:16 a: ended with code 0
+02:32:22 b: 837.63 minutes to go
+803b25769212cdfe81b57615cc816ab6  /content/runs/big/keep/b-safety.pt
+/content/runs/big:
+total 5964
+drwxr-xr-x 7 root root    4096 Dec 23 02:32 .
+drwxr-xr-x 5 root root    4096 Dec 23 01:03 ..
+drwxr-xr-x 2 root root    4096 Dec 23 02:32 a
+-rw-r--r-- 1 root root 4040773 Dec 23 02:32 a-player.pt
+drwxr-xr-x 2 root root    4096 Dec 23 01:03 a0
+-rw-r--r-- 1 root root 2023957 Dec 23 01:03 a0-player.pt
+drwxr-xr-x 2 root root    4096 Dec 23 06:54 b
+drwxr-xr-x 2 root root    4096 Dec 23 06:54 keep
+-rw-r--r-- 1 root root      11 Dec 23 01:03 mid
+-rw-r--r-- 1 root root      95 Dec 23 02:32 run.txt
+drwxr-xr-x 2 root root    4096 Dec 23 06:50 slim
+
+/content/runs/big/b:
+total 63424
+drwxr-xr-x 2 root root     4096 Dec 23 06:54 .
+drwxr-xr-x 7 root root     4096 Dec 23 02:32 ..
+-rw-r--r-- 1 root root 24217547 Dec 23 06:54 last.pt
+-rw-r--r-- 1 root root   174503 Dec 23 06:54 log.jsonl
+-rw-r--r-- 1 root root  8065788 Dec 23 06:54 net.bin
+-rw-r--r-- 1 root root  8065788 Dec 23 06:54 play.bin
+-rw-r--r-- 1 root root   174503 Dec 23 06:54 run.txt
+-rw-r--r-- 1 root root  8072285 Dec 23 02:32 start.pt
+-rw-r--r-- 1 root root  8065788 Dec 23 02:32 start.tmp.bin
+-rw-r--r-- 1 root root  8072285 Dec 23 02:32 start.tmp.pt
+-rw-r--r-- 1 root root       18 Dec 23 02:32 total
+803b25769212cdfe81b57615cc816ab6  /home/runner/work/_temp/work/20261223T065420Z-79b9/xfer_out/hybrid-unchanged-full.pt
+[proxy] exit code 0 after 6s
+[proxy] transfer ready: 24392050 bytes on branch xfer/20261223T065420Z-79b9-out
