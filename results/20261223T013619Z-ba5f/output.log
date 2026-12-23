@@ -1,0 +1,7 @@
+-rw-r--r-- 1 runner runner 2022181 Dec 23 01:36 h.pt
+-rw-r--r-- 1 runner runner 2022181 Dec 23 01:36 p.pt
+hybrid {'H': 256, 'L': 0, 'belief': True} 29.4
+ppo {'H': 256, 'L': 0, 'belief': True} 70.0
+az {'H': 512, 'L': 2, 'belief': True} 54.0
+{"min": 61.67, "it": 21284, "games": 248851, "positions": 14630027, "pos_s": 3568, "evals_s": 1051412, "batch": 3072, "waits_cpu": 0.38, "waits_gpu": 0.52, "pl": 0.4964, "vl": 0.6198, "bl": 0.9886, "l
+[proxy] exit code 0 after 380s
